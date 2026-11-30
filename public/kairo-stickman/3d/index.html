@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kairo 3D Mascot</title>
+<style>
+  :root {
+    --bg: #f4f1ec; --panel: #ffffff; --ink: #1b1b1b; --muted: #6b6b6b; --line: #e3ded6;
+    --accent: #E4442E; --note: #FFE600; --chip: #f3efe8; --chip-on: #1b1b1b; --chip-on-ink: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17181b; --panel: #202226; --ink: #ececec; --muted: #9a9a9a; --line: #33363c;
+      --chip: #2b2e34; --chip-on: #ececec; --chip-on-ink: #111;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font: 14px/1.4 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .app { display: grid; grid-template-columns: 1fr 340px; height: 100vh; }
+  .stage { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  canvas#view { display: block; }
+  .hud { position: absolute; left: 14px; bottom: 12px; font-size: 12px; color: var(--muted); pointer-events: none; }
+  .panel { background: var(--panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 16px 16px 40px; }
+  h1 { font-size: 17px; margin: 0 0 2px; }
+  .sub { color: var(--muted); font-size: 12px; margin-bottom: 14px; }
+  h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 18px 0 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 999px;
+    padding: 5px 10px; font-size: 12.5px; cursor: pointer; }
+  .chip.on { background: var(--chip-on); color: var(--chip-on-ink); border-color: var(--chip-on); }
+  .grp { font-size: 11px; color: var(--muted); width: 100%; margin-top: 6px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  button.act { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 8px; padding: 7px 10px; cursor: pointer; font-size: 12.5px; }
+  .spec { font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); margin-top: 18px; padding-top: 10px; }
+  .spec b { color: var(--ink); font-weight: 600; }
+  .sheet { position: fixed; inset: 0; background: #fff; overflow: auto; z-index: 10; display: none; }
+  .sheet canvas { display: block; margin: 0 auto; }
+  @media (max-width: 760px) {
+    .app { grid-template-columns: 1fr; grid-template-rows: 58vh auto; height: auto; }
+    .panel { border-left: 0; border-top: 1px solid var(--line); }
+  }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div class="app">
+  <div class="stage" id="stage"><canvas id="view"></canvas><div class="hud" id="hud">Kéo để xoay · cuộn để zoom</div></div>
+  <div class="panel">
+    <h1>Kairo Spark — Mascot 3D</h1>
+    <div class="sub">Linh vật kênh · cà vạt đỏ + giấy nhớ vàng là dấu nhận diện</div>
+
+    <h2>Nhân vật</h2>
+    <div class="chips" id="torso"></div>
+    <div class="chips" id="shirt" style="margin-top:6px"></div>
+
+    <h2>Tư thế &amp; động tác</h2>
+    <div class="chips" id="poses"></div>
+
+    <h2>Biểu cảm</h2>
+    <div class="chips" id="exprs"></div>
+
+    <h2>Giấy nhớ</h2>
+    <div class="chips" id="notes"></div>
+
+    <h2>Nền</h2>
+    <div class="chips" id="bgs"></div>
+
+    <h2>Công cụ</h2>
+    <div class="row">
+      <button class="act" id="spin">Xoay vòng: tắt</button>
+      <button class="act" id="frame916">Khung 9:16</button>
+      <button class="act" id="talkBtn">Nói: tắt</button>
+      <button class="act" id="png">Chụp PNG</button>
+      <button class="act" id="glb">Xuất .GLB</button>
+      <button class="act" id="sheetBtn">Bảng tất cả tư thế</button>
+      <button class="act" id="faceSheetBtn">Bảng biểu cảm</button>
+    </div>
+
+    <div class="spec" id="spec"></div>
+  </div>
+</div>
+<div class="sheet" id="sheet"><canvas id="sheetCanvas"></canvas></div>
+<script>
+  if (location.protocol === 'file:') {
+    document.getElementById('stage').innerHTML =
+      '<div style="max-width:420px;padding:24px;text-align:center;line-height:1.6">' +
+      '<b>Trang này cần mở qua server local, không mở trực tiếp file.</b><br>' +
+      'Trình duyệt chặn module JS khi mở bằng <code>file://</code>.<br><br>' +
+      'Chạy trong thư mục <code>science-knowledge</code>:<br>' +
+      '<code>python3 -m http.server 8765 --directory ytb-tools/public/kairo-stickman/3d</code><br>' +
+      'rồi mở <a href="http://localhost:8765">http://localhost:8765</a></div>';
+  }
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import { createKairo, POSES, NOTE_SYMBOLS, KAIRO_SPEC, makeChair } from './kairo3d.js';
+import { createBear, BEAR_SPEC } from './mascot-bear.js';
+
+const qs = new URLSearchParams(location.search);
+const stage = document.getElementById('stage');
+const canvas = document.getElementById('view');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const scene = new THREE.Scene();
+const BGS = {
+  studio: { label: 'Studio trắng', color: '#F7F7F5' },
+  peach:  { label: 'Trời hồng đào', color: '#FDD5B1' },
+  wall:   { label: 'Tường be', color: '#F6E2C6' },
+  sky:    { label: 'Trời xanh', color: '#BFE3FA' },
+  night:  { label: 'Đêm', color: '#2A3247' },
+};
+let bgName = qs.get('bg') || 'studio';
+scene.background = new THREE.Color(BGS[bgName].color);
+
+const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 100);
+camera.position.set(1.6, 1.9, 8.6);
+const controls = new OrbitControls(camera, canvas);
+controls.target.set(0, 1.45, 0);
+controls.enableDamping = true;
+controls.minDistance = 2.5; controls.maxDistance = 20;
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0xc9ccd4, 1.25));
+const sun = new THREE.DirectionalLight(0xffffff, 2.2);
+sun.position.set(3.5, 7, 5.5);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -3, right: 3, top: 4, bottom: -2, near: 1, far: 20 });
+sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.02; sun.shadow.radius = 4;
+scene.add(sun);
+const fill = new THREE.DirectionalLight(0xffffff, 0.6);
+fill.position.set(-4, 3, 2);
+scene.add(fill);
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.16 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true;
+scene.add(ground);
+
+let torsoType = qs.get('torso') || 'stick';
+let bearFace = qs.get('face') || 'meme';
+let charType = qs.get('char') || (qs.get('torso') ? 'stick' : 'bear');
+let shirtColor = KAIRO_SPEC.colors.shirtBlue;
+let kairo, chair = makeChair();
+chair.visible = false; scene.add(chair);
+
+function build(keep) {
+  const prev = kairo && { pose: kairo.pose, ex: kairo.expression, note: kairo.note };
+  if (kairo) scene.remove(kairo.root);
+  kairo = charType === 'bear' ? createBear({ face: bearFace }) : createKairo({ torso: torsoType, shirtColor });
+  scene.add(kairo.root);
+  if (keep && prev) { kairo.setPose(prev.pose, { snap: true, applyFace: false }); kairo.setExpression(prev.ex); kairo.setNote(prev.note); }
+  else kairo.setPose(qs.get('pose') || 'idle', { snap: true });
+  kairo.setTalking(talkOn);
+  syncUI();
+}
+
+// ---------- UI ----------
+const el = (id) => document.getElementById(id);
+function chip(parent, label, on, onClick) {
+  const b = document.createElement('button');
+  b.className = 'chip' + (on ? ' on' : ''); b.textContent = label; b.onclick = onClick; parent.appendChild(b); return b;
+}
+let spin = false, talkOn = false, frame916 = qs.get('frame') === '916';
+function syncUI() {
+  const t = el('torso'); t.innerHTML = '';
+  chip(t, 'Gấu mặt meme', charType === 'bear' && bearFace === 'meme', () => { charType = 'bear'; bearFace = 'meme'; build(true); });
+  chip(t, 'Gấu mặt hoạt hình', charType === 'bear' && bearFace === 'cartoon', () => { charType = 'bear'; bearFace = 'cartoon'; build(true); });
+  chip(t, 'Người que', charType === 'stick' && torsoType === 'stick', () => { charType = 'stick'; torsoType = 'stick'; build(true); });
+  chip(t, 'Người que + áo', charType === 'stick' && torsoType === 'shirt', () => { charType = 'stick'; torsoType = 'shirt'; build(true); });
+  const s = el('shirt'); s.innerHTML = '';
+  if (charType === 'stick' && torsoType === 'shirt') {
+    for (const [k, lab] of [['shirtWhite', 'Áo trắng'], ['shirtBlue', 'Áo xanh nhạt'], ['suit', 'Vest xám']]) {
+      const c = KAIRO_SPEC.colors[k];
+      chip(s, lab, shirtColor === c, () => { shirtColor = c; build(true); });
+    }
+  }
+  const p = el('poses'); p.innerHTML = '';
+  let lastGroup = '';
+  for (const [k, v] of Object.entries(POSES)) {
+    if (v.group !== lastGroup) { const g = document.createElement('div'); g.className = 'grp'; g.textContent = v.group; p.appendChild(g); lastGroup = v.group; }
+    chip(p, v.label, kairo.pose === k, () => { kairo.setPose(k); chair.visible = kairo.root.userData.prop === 'chair'; syncUI(); });
+  }
+  const e = el('exprs'); e.innerHTML = '';
+  for (const [k, v] of Object.entries(kairo.expressions)) chip(e, v.label, kairo.expression === k, () => { kairo.setExpression(k); syncUI(); });
+  const n = el('notes'); n.innerHTML = '';
+  for (const sym of NOTE_SYMBOLS) chip(n, sym === '' ? '(trống)' : sym, kairo.note === sym, () => { kairo.setNote(sym); syncUI(); });
+  const b = el('bgs'); b.innerHTML = '';
+  for (const [k, v] of Object.entries(BGS)) chip(b, v.label, bgName === k, () => { bgName = k; scene.background.set(v.color); syncUI(); });
+  chair.visible = kairo.root.userData.prop === 'chair';
+  const S = KAIRO_SPEC;
+  if (charType === 'bear') { el('spec').innerHTML = `<b>Gấu Kairo</b><br>Cao ≈ <b>${(BEAR_SPEC.height / (BEAR_SPEC.headRadius * 2 * BEAR_SPEC.headScale[1])).toFixed(2)}</b> đầu (chibi) · đầu bẹt ngang 1.12×<br>Lông trắng + đen, mặt vẽ kiểu meme, giữ cà vạt đỏ ${S.colors.tie} và giấy nhớ ${S.colors.note}`; return; }
+  el('spec').innerHTML = `
+    <b>Tỉ lệ (đơn vị = 1 đường kính đầu)</b><br>
+    Tổng cao ≈ <b>${S.height.toFixed(2)}</b> đầu · Đầu ${(1 / S.height * 100).toFixed(0)}% chiều cao<br>
+    Thân ${S.torso} · Cổ ${S.neck} · Đùi ${S.thigh} · Cẳng chân ${S.shin}<br>
+    Cánh tay ${S.upperArm} + ${S.foreArm} (buông tới giữa đùi)<br>
+    Nét tay/chân Ø ${(S.limbRadius * 2).toFixed(3)} · Bàn tay tròn Ø ${(S.handRadius * 2).toFixed(2)}<br><br>
+    <b>Màu</b>: đầu ${S.colors.head} · nét ${S.colors.ink} · cà vạt ${S.colors.tie} · giấy nhớ ${S.colors.note}`;
+}
+
+el('spin').onclick = () => { spin = !spin; el('spin').textContent = 'Xoay vòng: ' + (spin ? 'bật' : 'tắt'); };
+el('talkBtn').onclick = () => { talkOn = !talkOn; kairo.setTalking(talkOn); el('talkBtn').textContent = 'Nói: ' + (talkOn ? 'bật' : 'tắt'); };
+el('frame916').onclick = () => { frame916 = !frame916; resize(); };
+el('png').onclick = () => {
+  renderer.render(scene, camera);
+  const a = document.createElement('a'); a.download = `kairo3d_${kairo.pose}.png`; a.href = canvas.toDataURL('image/png'); a.click();
+};
+el('glb').onclick = () => {
+  const outlines = [];
+  kairo.root.traverse((o) => { if (o.userData.outline) { outlines.push(o); o.visible = false; } });
+  new GLTFExporter().parse(kairo.root, (buf) => {
+    outlines.forEach((o) => (o.visible = true));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([buf], { type: 'model/gltf-binary' }));
+    a.download = `kairo3d_${torsoType}.glb`; a.click();
+  }, (err) => { outlines.forEach((o) => (o.visible = true)); alert(err); }, { binary: true });
+};
+
+// ---------- contact sheet of every pose ----------
+async function renderSheet(mode) {
+  const faces = mode === 'faces';
+  const prevPose = kairo.pose;
+  const names = faces ? Object.keys(kairo.expressions) : Object.keys(POSES);
+  const cols = faces ? 4 : 5, cw = faces ? 300 : 300, ch = faces ? 300 : 420, rows = Math.ceil(names.length / cols);
+  const sc = el('sheetCanvas'); sc.width = cols * cw; sc.height = rows * ch;
+  const ctx = sc.getContext('2d');
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, sc.width, sc.height);
+  const oldSize = renderer.getSize(new THREE.Vector2()), oldPR = renderer.getPixelRatio();
+  renderer.setPixelRatio(1); renderer.setSize(cw, ch, false);
+  const cam = new THREE.PerspectiveCamera(28, cw / ch, 0.1, 100);
+  const bear = charType === 'bear';
+  if (faces) { cam.fov = 22; cam.updateProjectionMatrix(); cam.position.set(0.8, bear ? 1.75 : 2.7, 4.4); cam.lookAt(0, bear ? 1.62 : 2.55, 0); kairo.setPose('idle'); }
+  else cam.position.set(4.6, 2.1, 7.0), cam.lookAt(0, bear ? 1.15 : 1.35, 0);
+  for (let i = 0; i < names.length; i++) {
+    if (faces) kairo.setExpression(names[i]); else kairo.setPose(names[i]);
+    for (let f = 0; f < 40; f++) kairo.update(1 / 30);
+    chair.visible = kairo.root.userData.prop === 'chair';
+    renderer.render(scene, cam);
+    const x = (i % cols) * cw, y = Math.floor(i / cols) * ch;
+    ctx.drawImage(canvas, 0, 0, cw, ch, x, y, cw, ch);
+    ctx.fillStyle = '#222'; ctx.font = '600 15px sans-serif'; ctx.fillText(faces ? kairo.expressions[names[i]].label : POSES[names[i]].label, x + 10, y + 22);
+    await new Promise((r) => setTimeout(r, 0));
+  }
+  kairo.setPose(prevPose);
+  renderer.setPixelRatio(oldPR); renderer.setSize(oldSize.x, oldSize.y, false);
+  el('sheet').style.display = 'block';
+  el('sheet').onclick = () => { el('sheet').style.display = 'none'; resize(); };
+  window.__sheetDone = true;
+}
+el('sheetBtn').onclick = () => renderSheet('poses');
+el('faceSheetBtn').onclick = () => renderSheet('faces');
+
+// ---------- loop ----------
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  let cw = w, ch = h;
+  if (frame916) { ch = h; cw = Math.round(h * 9 / 16); if (cw > w) { cw = w; ch = Math.round(w * 16 / 9); } }
+  renderer.setSize(cw, ch, true);
+  camera.aspect = cw / ch; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize);
+const clock = new THREE.Clock();
+function loop() {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  if (spin) kairo.root.rotation.y += dt * 0.8;
+  kairo.update(dt);
+  controls.update();
+  renderer.render(scene, camera);
+  requestAnimationFrame(loop);
+}
+build(false);
+resize();
+loop();
+window.kairoDebug = { get kairo() { return kairo; }, renderSheet, scene, camera, controls };
+if (qs.get('sheet')) renderSheet();
+</script>
+</body>
+</html>

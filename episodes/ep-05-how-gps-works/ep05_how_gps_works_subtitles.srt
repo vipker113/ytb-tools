@@ -1,0 +1,607 @@
+1
+00:00:00,000 --> 00:00:03,095
+Your phone knows exactly where you are.
+
+2
+00:00:03,095 --> 00:00:04,710
+Even in the middle of the ocean.
+
+3
+00:00:04,710 --> 00:00:06,695
+Even with airplane mode on.
+
+4
+00:00:06,695 --> 00:00:08,200
+But here's the strange part.
+
+5
+00:00:08,200 --> 00:00:11,050
+Those satellites orbiting thousands of miles above you?
+
+6
+00:00:11,050 --> 00:00:14,000
+They have absolutely no idea you exist.
+
+7
+00:00:14,000 --> 00:00:16,105
+Your phone never sends them a signal.
+
+8
+00:00:16,105 --> 00:00:17,430
+Instead, it listens
+
+9
+00:00:17,430 --> 00:00:19,970
+to invisible radio broadcasts,
+
+10
+00:00:19,970 --> 00:00:21,070
+measures time with
+
+11
+00:00:21,070 --> 00:00:23,050
+extraordinary precision,
+
+12
+00:00:23,050 --> 00:00:26,660
+and uses a theory Einstein published over a century ago.
+
+13
+00:00:26,660 --> 00:00:27,670
+And without that theory,
+
+14
+00:00:27,670 --> 00:00:30,885
+GPS would become useless within days.
+
+15
+00:00:30,885 --> 00:00:33,583
+Twelve thousand five hundred miles above your head,
+
+16
+00:00:33,583 --> 00:00:34,870
+about thirty-one GPS satellites
+
+17
+00:00:34,870 --> 00:00:37,215
+are circling the Earth twice a day.
+
+18
+00:00:37,215 --> 00:00:40,870
+They're spaced out in tilted rings so that wherever you stand—
+
+19
+00:00:40,870 --> 00:00:42,670
+a busy downtown street,
+
+20
+00:00:42,670 --> 00:00:44,190
+a remote mountain trail,
+
+21
+00:00:44,190 --> 00:00:49,380
+or the middle of the Pacific—at least four of them are always in view above the horizon.
+
+22
+00:00:49,380 --> 00:00:52,250
+Every fraction of a second, each satellite broadcasts
+
+23
+00:00:52,250 --> 00:00:55,030
+one simple message in every direction:
+
+24
+00:00:55,030 --> 00:00:59,805
+Here is where I am in space, and here is the exact time I sent this.
+
+25
+00:00:59,805 --> 00:01:01,010
+That's all it does.
+
+26
+00:01:01,010 --> 00:01:04,335
+It works just like an old FM radio station.
+
+27
+00:01:04,335 --> 00:01:08,330
+A million cars can listen to the same radio tower at once
+
+28
+00:01:08,330 --> 00:01:11,825
+without the tower knowing a single driver is tuned in.
+
+29
+00:01:11,825 --> 00:01:14,290
+Because GPS is strictly one-way,
+
+30
+00:01:14,290 --> 00:01:17,830
+billions of phones can use it at the exact same moment—
+
+31
+00:01:17,830 --> 00:01:23,045
+without overloading anything, and without needing Wi-Fi or a cell tower.
+
+32
+00:01:23,045 --> 00:01:26,450
+Turning those quiet timestamps into a blue dot on your screen
+
+33
+00:01:26,450 --> 00:01:31,650
+comes down to one simple fact: radio waves travel at the speed of light.
+
+34
+00:01:31,650 --> 00:01:34,210
+When a signal from Satellite One hits your phone,
+
+35
+00:01:34,210 --> 00:01:38,125
+your phone checks how long the message spent traveling through space.
+
+36
+00:01:38,125 --> 00:01:40,450
+Travel time multiplied by the speed of light
+
+37
+00:01:40,450 --> 00:01:44,910
+gives you one thing—your exact distance from that satellite.
+
+38
+00:01:44,910 --> 00:01:47,730
+On a map, one distance doesn't pinpoint you.
+
+39
+00:01:47,730 --> 00:01:52,475
+It just draws a giant ring of every possible spot you could be standing.
+
+40
+00:01:52,475 --> 00:01:56,590
+So your phone listens to Satellite Two. Now two rings overlap,
+
+41
+00:01:56,590 --> 00:02:00,475
+narrowing your location down to just two possible spots on Earth.
+
+42
+00:02:00,475 --> 00:02:05,240
+Add Satellite Three, and only one spot matches all three rings at once.
+
+43
+00:02:05,240 --> 00:02:07,050
+Clean, simple geometry.
+
+44
+00:02:07,050 --> 00:02:08,550
+On paper, three satellites
+
+45
+00:02:08,550 --> 00:02:11,595
+should be enough to find anyone on the planet.
+
+46
+00:02:11,595 --> 00:02:13,270
+In real life, three satellites
+
+47
+00:02:13,270 --> 00:02:16,375
+would drop your blue dot in the wrong state.
+
+48
+00:02:16,375 --> 00:02:19,430
+Here's why: light moves absurdly fast.
+
+49
+00:02:19,430 --> 00:02:21,510
+Which means one tiny timing error
+
+50
+00:02:21,510 --> 00:02:23,820
+becomes a massive location error.
+
+51
+00:02:23,820 --> 00:02:27,230
+If your phone's clock is off by just a single thousandth of a second,
+
+52
+00:02:27,230 --> 00:02:29,210
+your distance calculation misses the mark
+
+53
+00:02:29,210 --> 00:02:31,310
+by nearly two hundred miles.
+
+54
+00:02:31,310 --> 00:02:32,730
+You'd open your map in New York
+
+55
+00:02:32,730 --> 00:02:34,010
+and watch your blue dot
+
+56
+00:02:34,010 --> 00:02:35,780
+show up near Boston.
+
+57
+00:02:35,780 --> 00:02:39,790
+GPS satellites solve this by carrying atomic clocks on board—
+
+58
+00:02:39,790 --> 00:02:42,370
+instruments worth hundreds of thousands of dollars
+
+59
+00:02:42,370 --> 00:02:46,510
+that stay accurate down to a few billionths of a second.
+
+60
+00:02:46,510 --> 00:02:48,490
+Your phone? It has a cheap quartz clock
+
+61
+00:02:48,490 --> 00:02:49,910
+that costs less than a dollar
+
+62
+00:02:49,910 --> 00:02:52,130
+and drifts every single day.
+
+63
+00:02:52,130 --> 00:02:54,610
+So engineers added a fourth satellite.
+
+64
+00:02:54,610 --> 00:02:56,750
+With four satellites instead of three,
+
+65
+00:02:56,750 --> 00:03:00,030
+your phone compares all four distance rings at once.
+
+66
+00:03:00,030 --> 00:03:02,230
+If its own cheap clock is slightly off,
+
+67
+00:03:02,230 --> 00:03:06,400
+the four rings won't quite meet—there'll be an awkward gap right in the middle.
+
+68
+00:03:06,400 --> 00:03:07,910
+So your phone nudges its own clock
+
+69
+00:03:07,910 --> 00:03:08,950
+forward or backward
+
+70
+00:03:08,950 --> 00:03:11,710
+until all four rings snap cleanly
+
+71
+00:03:11,710 --> 00:03:13,340
+onto one single point.
+
+72
+00:03:13,340 --> 00:03:15,170
+Without ever carrying an atomic clock,
+
+73
+00:03:15,170 --> 00:03:17,470
+your phone borrows atomic accuracy
+
+74
+00:03:17,470 --> 00:03:19,190
+straight from space.
+
+75
+00:03:19,190 --> 00:03:21,550
+At this point, you've got four satellites,
+
+76
+00:03:21,550 --> 00:03:25,590
+pinpoint geometry, and atomic clocks synced across the sky.
+
+77
+00:03:25,590 --> 00:03:27,270
+It should work flawlessly.
+
+78
+00:03:27,270 --> 00:03:30,450
+Except time itself doesn't tick at the same speed in orbit
+
+79
+00:03:30,450 --> 00:03:32,695
+as it does down here on the ground.
+
+80
+00:03:32,695 --> 00:03:34,570
+More than a hundred years ago, Albert Einstein
+
+81
+00:03:34,570 --> 00:03:37,730
+proved two strange things about time.
+
+82
+00:03:37,730 --> 00:03:41,150
+First, moving fast slows time down.
+
+83
+00:03:41,150 --> 00:03:42,870
+GPS satellites whip around Earth
+
+84
+00:03:42,870 --> 00:03:44,055
+at nearly nine thousand miles an hour,
+
+85
+00:03:44,055 --> 00:03:47,470
+and that sheer speed makes their onboard clocks
+
+86
+00:03:47,470 --> 00:03:49,330
+tick slightly slower than clocks
+
+87
+00:03:49,330 --> 00:03:51,505
+sitting still on your kitchen counter.
+
+88
+00:03:51,505 --> 00:03:53,910
+Second, gravity slows time down too—
+
+89
+00:03:53,910 --> 00:03:57,470
+the closer you are to a massive planet, the slower your clock runs.
+
+90
+00:03:57,470 --> 00:04:02,130
+Because GPS satellites sit twelve thousand miles up in much weaker gravity,
+
+91
+00:04:02,130 --> 00:04:04,810
+their clocks actually tick faster than ours.
+
+92
+00:04:04,810 --> 00:04:07,130
+So you end up with a cosmic tug-of-war.
+
+93
+00:04:07,130 --> 00:04:10,490
+Speed pulls satellite time slightly backward.
+
+94
+00:04:10,490 --> 00:04:11,950
+Weaker gravity pushes it
+
+95
+00:04:11,950 --> 00:04:13,475
+much further forward.
+
+96
+00:04:13,475 --> 00:04:16,070
+When you add both effects together,
+
+97
+00:04:16,070 --> 00:04:19,330
+every GPS satellite clock naturally runs ahead of Earth clocks
+
+98
+00:04:19,330 --> 00:04:23,025
+by about thirty-eight millionths of a second every single day.
+
+99
+00:04:23,025 --> 00:04:26,550
+Thirty-eight millionths of a second sounds completely harmless.
+
+100
+00:04:26,550 --> 00:04:27,690
+Remember the rule, though:
+
+101
+00:04:27,690 --> 00:04:29,430
+one tiny timing error
+
+102
+00:04:29,430 --> 00:04:32,385
+becomes a massive location error.
+
+103
+00:04:32,385 --> 00:04:34,910
+Left uncorrected, that tiny daily gap
+
+104
+00:04:34,910 --> 00:04:40,230
+would push your GPS location off by six to seven miles every single day.
+
+105
+00:04:40,230 --> 00:04:41,550
+Day one, you're across town.
+
+106
+00:04:41,550 --> 00:04:43,082
+By day five, your map thinks
+
+107
+00:04:43,082 --> 00:04:45,570
+you're thirty miles off the highway.
+
+108
+00:04:45,570 --> 00:04:48,955
+Within a week, the entire system would be unusable.
+
+109
+00:04:48,955 --> 00:04:52,170
+So before a GPS satellite ever leaves the launchpad,
+
+110
+00:04:52,170 --> 00:04:54,730
+engineers deliberately tune its atomic clock
+
+111
+00:04:54,730 --> 00:04:57,510
+to tick slightly too slow on Earth.
+
+112
+00:04:57,510 --> 00:04:59,690
+The moment it settles into orbit,
+
+113
+00:04:59,690 --> 00:05:00,910
+Einstein's gravity shift
+
+114
+00:05:00,910 --> 00:05:02,610
+speeds it right back up
+
+115
+00:05:02,610 --> 00:05:04,860
+to match clocks on the ground.
+
+116
+00:05:04,860 --> 00:05:07,430
+One everyday question still throws people off:
+
+117
+00:05:07,430 --> 00:05:09,450
+if GPS doesn't need the internet,
+
+118
+00:05:09,450 --> 00:05:11,130
+why does your map screen turn blank
+
+119
+00:05:11,130 --> 00:05:13,290
+the moment you lose cell service?
+
+120
+00:05:13,290 --> 00:05:16,690
+Because GPS only hands your phone raw coordinates—
+
+121
+00:05:16,690 --> 00:05:20,610
+latitude, longitude, and elevation straight from space.
+
+122
+00:05:20,610 --> 00:05:24,610
+The roads, street names, and live traffic are separate map files
+
+123
+00:05:24,610 --> 00:05:26,650
+downloaded through your data plan.
+
+124
+00:05:26,650 --> 00:05:29,890
+If you save an offline map before a hike or a flight,
+
+125
+00:05:29,890 --> 00:05:32,430
+flip on airplane mode, and open the app,
+
+126
+00:05:32,430 --> 00:05:35,150
+that little blue dot will still glide down every road
+
+127
+00:05:35,150 --> 00:05:37,270
+without a single bar of signal.
+
+128
+00:05:37,270 --> 00:05:40,645
+And it's free for the exact same reason FM radio is free.
+
+129
+00:05:40,645 --> 00:05:45,630
+The U.S. military built the constellation starting in the seventies
+
+130
+00:05:45,630 --> 00:05:47,810
+and originally scrambled the public signal
+
+131
+00:05:47,810 --> 00:05:49,210
+on purpose
+
+132
+00:05:49,210 --> 00:05:52,540
+so civilian receivers could only get within a football field.
+
+133
+00:05:52,540 --> 00:05:53,890
+In May of 2000,
+
+134
+00:05:53,890 --> 00:05:56,330
+they turned that blur off permanently,
+
+135
+00:05:56,330 --> 00:05:59,570
+opening pinpoint accuracy to the whole world.
+
+136
+00:05:59,570 --> 00:06:00,450
+Now think about that ordinary
+
+137
+00:06:00,450 --> 00:06:01,370
+slab of glass
+
+138
+00:06:01,370 --> 00:06:03,430
+sitting in your pocket right now.
+
+139
+00:06:03,430 --> 00:06:05,650
+The next time you pull it out in a strange city,
+
+140
+00:06:05,650 --> 00:06:08,150
+or glance down at that quiet blue dot
+
+141
+00:06:08,150 --> 00:06:10,190
+while turning onto a side street,
+
+142
+00:06:10,190 --> 00:06:11,730
+remember what's actually happening
+
+143
+00:06:11,730 --> 00:06:13,075
+behind the screen.
+
+144
+00:06:13,075 --> 00:06:16,010
+Your phone isn't asking anyone where you are.
+
+145
+00:06:16,010 --> 00:06:18,616
+It's silently catching faint whispers of light
+
+146
+00:06:18,616 --> 00:06:20,981
+from thirty-one falling atomic clocks
+
+147
+00:06:20,981 --> 00:06:22,650
+twelve thousand miles overhead,
+
+148
+00:06:22,650 --> 00:06:25,470
+solving a four-way geometry puzzle in real time,
+
+149
+00:06:25,470 --> 00:06:27,210
+and correcting for the warping
+
+150
+00:06:27,210 --> 00:06:29,210
+of space and time itself—
+
+151
+00:06:29,210 --> 00:06:29,950
+all just so
+
+152
+00:06:29,950 --> 00:06:31,900
+you don't miss your left turn.

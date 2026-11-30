@@ -1,0 +1,1889 @@
+{
+  "duration": 362.33,
+  "voice_duration": 358.78,
+  "total_shots": 140,
+  "host_count": 4,
+  "avg_dur": 2.59,
+  "max_dur": 5.89,
+  "concat": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/concat_full.txt",
+  "frames": [
+    {
+      "start": 0.0,
+      "end": 2.38,
+      "dur": 2.38,
+      "sub": "You're sitting on a roaring airplane.",
+      "spec": "scene:g01_1.jpg",
+      "seg": 1,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_001.jpg"
+    },
+    {
+      "start": 2.38,
+      "end": 3.77,
+      "dur": 1.39,
+      "sub": "You put on a pair of headphones,",
+      "spec": "scene:g30_1.jpg",
+      "seg": 2,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_002.jpg"
+    },
+    {
+      "start": 3.77,
+      "end": 5.646,
+      "dur": 1.876,
+      "sub": "press one tiny button,",
+      "spec": "scene:g01_2.jpg",
+      "seg": 2,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_003.jpg"
+    },
+    {
+      "start": 5.646,
+      "end": 8.125,
+      "dur": 2.479,
+      "sub": "and suddenly\u2014the jet engines vanish.",
+      "spec": "scene:g01_3.jpg",
+      "seg": 2,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_004.jpg"
+    },
+    {
+      "start": 8.125,
+      "end": 11.355,
+      "dur": 3.23,
+      "sub": "Not muffled, not turned down\u2014almost completely gone.",
+      "spec": "scene:g01_4.jpg",
+      "seg": 3,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_005.jpg"
+    },
+    {
+      "start": 11.355,
+      "end": 12.725,
+      "dur": 1.37,
+      "sub": "But here's the strange part.",
+      "spec": "scene:g02_1.jpg",
+      "seg": 4,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_006.jpg"
+    },
+    {
+      "start": 12.725,
+      "end": 15.425,
+      "dur": 2.7,
+      "sub": "Your headphones aren't just blocking the noise out.",
+      "spec": "scene:g02_2.jpg",
+      "seg": 5,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_007.jpg"
+    },
+    {
+      "start": 15.425,
+      "end": 16.69,
+      "dur": 1.265,
+      "sub": "To give you silence,",
+      "spec": "host:01_pose_shrug_question.png",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_008.jpg"
+    },
+    {
+      "start": 16.69,
+      "end": 20.61,
+      "dur": 3.92,
+      "sub": "they're actually pumping more noise straight into your ears\u2014",
+      "spec": "scene:g02_3.jpg",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_009.jpg"
+    },
+    {
+      "start": 20.61,
+      "end": 25.815,
+      "dur": 5.205,
+      "sub": "built from real-time mirror waves that cancel the outside world mid-air.",
+      "spec": "scene:g02_4.jpg",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_010.jpg"
+    },
+    {
+      "start": 25.815,
+      "end": 31.71,
+      "dur": 5.895,
+      "sub": "And once you see how that trick works, you'll also understand why your headphones can erase a jet engine,",
+      "spec": "scene:g03_1.jpg",
+      "seg": 7,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_011.jpg"
+    },
+    {
+      "start": 31.71,
+      "end": 34.415,
+      "dur": 2.705,
+      "sub": "yet still can't mute the guy talking next to you.",
+      "spec": "scene:g32_3.jpg",
+      "seg": 7,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_012.jpg"
+    },
+    {
+      "start": 34.415,
+      "end": 38.66,
+      "dur": 4.245,
+      "sub": "To erase a sound, you first have to picture what sound actually is.",
+      "spec": "host:06_pose_thinking_lookup.png",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_013.jpg"
+    },
+    {
+      "start": 38.66,
+      "end": 41.71,
+      "dur": 3.05,
+      "sub": "Sound isn't an invisible cloud floating around you.",
+      "spec": "scene:g03_2.jpg",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_014.jpg"
+    },
+    {
+      "start": 41.71,
+      "end": 44.97,
+      "dur": 3.26,
+      "sub": "It's just air getting shoved back and forth in ripples\u2014",
+      "spec": "scene:g03_4.jpg",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_015.jpg"
+    },
+    {
+      "start": 44.97,
+      "end": 47.3,
+      "dur": 2.33,
+      "sub": "like waves rolling across a pond.",
+      "spec": "scene:g03_3.jpg",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_016.jpg"
+    },
+    {
+      "start": 47.3,
+      "end": 50.19,
+      "dur": 2.89,
+      "sub": "Every ripple has a high crest pushing air inward,",
+      "spec": "scene:g04_1.jpg",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_017.jpg"
+    },
+    {
+      "start": 50.19,
+      "end": 52.71,
+      "dur": 2.52,
+      "sub": "followed by a low valley pulling air back out.",
+      "spec": "scene:g30_2.jpg",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_018.jpg"
+    },
+    {
+      "start": 52.71,
+      "end": 56.435,
+      "dur": 3.725,
+      "sub": "When those ripples hit your eardrum, your brain hears a sound.",
+      "spec": "scene:g04_2.jpg",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_019.jpg"
+    },
+    {
+      "start": 56.435,
+      "end": 60.25,
+      "dur": 3.815,
+      "sub": "Ordinary headphones try to block those ripples the brute-force way:",
+      "spec": "host:02_pose_walk_idea.png",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_020.jpg"
+    },
+    {
+      "start": 60.25,
+      "end": 64.67,
+      "dur": 4.42,
+      "sub": "thick foam cushions and plastic shells. That's passive isolation.",
+      "spec": "scene:g04_3.jpg",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_021.jpg"
+    },
+    {
+      "start": 64.67,
+      "end": 67.053,
+      "dur": 2.383,
+      "sub": "It handles sharp, rapid sounds pretty well\u2014",
+      "spec": "scene:g30_3.jpg",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_022.jpg"
+    },
+    {
+      "start": 67.053,
+      "end": 69.615,
+      "dur": 2.562,
+      "sub": "like clacking keyboards or clinking cups.",
+      "spec": "scene:g04_4.jpg",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_023.jpg"
+    },
+    {
+      "start": 69.615,
+      "end": 72.01,
+      "dur": 2.395,
+      "sub": "Deep rumbles are a different story.",
+      "spec": "scene:g30_4.jpg",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_024.jpg"
+    },
+    {
+      "start": 72.01,
+      "end": 75.97,
+      "dur": 3.96,
+      "sub": "An airplane engine creates huge, lazy sound waves several feet wide",
+      "spec": "scene:g05_1.jpg",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_025.jpg"
+    },
+    {
+      "start": 75.97,
+      "end": 79.865,
+      "dur": 3.895,
+      "sub": "that roll right through thin foam as if it weren't even there.",
+      "spec": "scene:g05_2.jpg",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_026.jpg"
+    },
+    {
+      "start": 79.865,
+      "end": 82.07,
+      "dur": 2.205,
+      "sub": "To block a jet engine with foam alone,",
+      "spec": "scene:g05_3.jpg",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_027.jpg"
+    },
+    {
+      "start": 82.07,
+      "end": 85.265,
+      "dur": 3.195,
+      "sub": "you'd have to strap two giant pillows to your head.",
+      "spec": "scene:g05_4.jpg",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_028.jpg"
+    },
+    {
+      "start": 85.265,
+      "end": 88.99,
+      "dur": 3.725,
+      "sub": "So engineers tried something that sounds completely backwards:",
+      "spec": "scene:g06_1.jpg",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_029.jpg"
+    },
+    {
+      "start": 88.99,
+      "end": 91.34,
+      "dur": 2.35,
+      "sub": "using waves against themselves.",
+      "spec": "scene:g31_3.jpg",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_030.jpg"
+    },
+    {
+      "start": 91.34,
+      "end": 96.065,
+      "dur": 4.725,
+      "sub": "Picture two ripples rolling toward each other across a calm pool.",
+      "spec": "scene:g06_2.jpg",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_031.jpg"
+    },
+    {
+      "start": 96.065,
+      "end": 99.29,
+      "dur": 3.225,
+      "sub": "If two high crests collide at the exact same moment,",
+      "spec": "host:04_pose_eureka_point_up.png",
+      "seg": 17,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_032.jpg"
+    },
+    {
+      "start": 99.29,
+      "end": 102.745,
+      "dur": 3.455,
+      "sub": "they stack together into one splash twice as tall.",
+      "spec": "scene:g06_3.jpg",
+      "seg": 17,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_033.jpg"
+    },
+    {
+      "start": 102.745,
+      "end": 104.795,
+      "dur": 2.05,
+      "sub": "Now flip one wave upside down.",
+      "spec": "scene:g06_4.jpg",
+      "seg": 18,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_034.jpg"
+    },
+    {
+      "start": 104.795,
+      "end": 107.33,
+      "dur": 2.535,
+      "sub": "When a high crest meets an identical deep valley,",
+      "spec": "scene:g07_1.jpg",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_035.jpg"
+    },
+    {
+      "start": 107.33,
+      "end": 110.35,
+      "dur": 3.02,
+      "sub": "they push in opposite directions with equal force.",
+      "spec": "scene:g07_2.jpg",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_036.jpg"
+    },
+    {
+      "start": 110.35,
+      "end": 111.67,
+      "dur": 1.32,
+      "sub": "The crest fills the valley\u2014",
+      "spec": "scene:g07_3.jpg",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_037.jpg"
+    },
+    {
+      "start": 111.67,
+      "end": 113.44,
+      "dur": 1.77,
+      "sub": "and the water goes flat.",
+      "spec": "scene:g31_1.jpg",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_038.jpg"
+    },
+    {
+      "start": 113.44,
+      "end": 118.15,
+      "dur": 4.71,
+      "sub": "Active noise cancelling pulls off that exact collision inside your headphones.",
+      "spec": "scene:g08_1.jpg",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_039.jpg"
+    },
+    {
+      "start": 118.15,
+      "end": 120.25,
+      "dur": 2.1,
+      "sub": "First, tiny microphones on the outside",
+      "spec": "scene:g31_2.jpg",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_040.jpg"
+    },
+    {
+      "start": 120.25,
+      "end": 123.505,
+      "dur": 3.255,
+      "sub": "listen to the engine roar heading toward your ear.",
+      "spec": "scene:g08_2.jpg",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_041.jpg"
+    },
+    {
+      "start": 123.505,
+      "end": 125.87,
+      "dur": 2.365,
+      "sub": "Second, a miniature chip reads that wave",
+      "spec": "scene:g08_3.jpg",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_042.jpg"
+    },
+    {
+      "start": 125.87,
+      "end": 128.59,
+      "dur": 2.72,
+      "sub": "and builds its exact upside-down twin\u2014",
+      "spec": "scene:g08_4.jpg",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_043.jpg"
+    },
+    {
+      "start": 128.59,
+      "end": 133.095,
+      "dur": 4.505,
+      "sub": "every crest flipped into a valley, every valley into a crest.",
+      "spec": "scene:g07_4.jpg",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_044.jpg"
+    },
+    {
+      "start": 133.095,
+      "end": 135.99,
+      "dur": 2.895,
+      "sub": "Third, the speaker plays that anti-noise wave",
+      "spec": "scene:g09_1.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_045.jpg"
+    },
+    {
+      "start": 135.99,
+      "end": 139.19,
+      "dur": 3.2,
+      "sub": "right as the real rumble slips through the cushion.",
+      "spec": "scene:g09_2.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_046.jpg"
+    },
+    {
+      "start": 139.19,
+      "end": 140.23,
+      "dur": 1.04,
+      "sub": "Crest meets valley.",
+      "spec": "scene:g09_3.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_047.jpg"
+    },
+    {
+      "start": 140.23,
+      "end": 141.01,
+      "dur": 0.78,
+      "sub": "Plus one",
+      "spec": "scene:g10_1.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_048.jpg"
+    },
+    {
+      "start": 141.01,
+      "end": 142.39,
+      "dur": 1.38,
+      "sub": "meets minus one.",
+      "spec": "scene:g10_2.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_049.jpg"
+    },
+    {
+      "start": 142.39,
+      "end": 143.45,
+      "dur": 1.06,
+      "sub": "The air stops moving\u2014",
+      "spec": "scene:g10_3.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_050.jpg"
+    },
+    {
+      "start": 143.45,
+      "end": 145.34,
+      "dur": 1.89,
+      "sub": "and you hear quiet.",
+      "spec": "scene:g09_4.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_051.jpg"
+    },
+    {
+      "start": 145.34,
+      "end": 147.77,
+      "dur": 2.43,
+      "sub": "On paper, flipping a wave looks easy.",
+      "spec": "scene:g11_1.jpg",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_052.jpg"
+    },
+    {
+      "start": 147.77,
+      "end": 151.745,
+      "dur": 3.975,
+      "sub": "In real life, it's an absurdly tight race against time.",
+      "spec": "scene:g11_2.jpg",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_053.jpg"
+    },
+    {
+      "start": 151.745,
+      "end": 155.53,
+      "dur": 3.785,
+      "sub": "Remember the golden rule: if the mirror wave arrives even a hair too late,",
+      "spec": "scene:g11_3.jpg",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_054.jpg"
+    },
+    {
+      "start": 155.53,
+      "end": 156.63,
+      "dur": 1.1,
+      "sub": "silence turns into",
+      "spec": "scene:g11_4.jpg",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_055.jpg"
+    },
+    {
+      "start": 156.63,
+      "end": 157.925,
+      "dur": 1.295,
+      "sub": "double the noise.",
+      "spec": "scene:g32_1.jpg",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_056.jpg"
+    },
+    {
+      "start": 157.925,
+      "end": 161.89,
+      "dur": 3.965,
+      "sub": "Sound travels through air at over seven hundred miles an hour.",
+      "spec": "scene:g12_1.jpg",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_057.jpg"
+    },
+    {
+      "start": 161.89,
+      "end": 164.11,
+      "dur": 2.22,
+      "sub": "From the outer microphone on your earbud",
+      "spec": "scene:g12_2.jpg",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_058.jpg"
+    },
+    {
+      "start": 164.11,
+      "end": 167.58,
+      "dur": 3.47,
+      "sub": "to your eardrum is only about half an inch.",
+      "spec": "scene:g31_4.jpg",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_059.jpg"
+    },
+    {
+      "start": 167.58,
+      "end": 169.15,
+      "dur": 1.57,
+      "sub": "In that microscopic blink,",
+      "spec": "scene:g12_4.jpg",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_060.jpg"
+    },
+    {
+      "start": 169.15,
+      "end": 171.03,
+      "dur": 1.88,
+      "sub": "your headphones have to record the noise,",
+      "spec": "scene:g13_1.jpg",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_061.jpg"
+    },
+    {
+      "start": 171.03,
+      "end": 172.69,
+      "dur": 1.66,
+      "sub": "analyze its wave,",
+      "spec": "scene:g13_2.jpg",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_062.jpg"
+    },
+    {
+      "start": 172.69,
+      "end": 174.01,
+      "dur": 1.32,
+      "sub": "flip it upside down,",
+      "spec": "scene:g13_3.jpg",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_063.jpg"
+    },
+    {
+      "start": 174.01,
+      "end": 175.67,
+      "dur": 1.66,
+      "sub": "and fire it out of the speaker\u2014",
+      "spec": "scene:g13_4.jpg",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_064.jpg"
+    },
+    {
+      "start": 175.67,
+      "end": 178.92,
+      "dur": 3.25,
+      "sub": "before the real sound crosses the width of your thumb.",
+      "spec": "scene:g12_3.jpg",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_065.jpg"
+    },
+    {
+      "start": 178.92,
+      "end": 182.63,
+      "dur": 3.71,
+      "sub": "And your music? It plays through the exact same speaker",
+      "spec": "scene:g14_1.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_066.jpg"
+    },
+    {
+      "start": 182.63,
+      "end": 184.67,
+      "dur": 2.04,
+      "sub": "at the exact same instant.",
+      "spec": "scene:g32_2.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_067.jpg"
+    },
+    {
+      "start": 184.67,
+      "end": 189.07,
+      "dur": 4.4,
+      "sub": "The chip blends your song and the invisible anti-noise into one signal\u2014",
+      "spec": "scene:g14_2.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_068.jpg"
+    },
+    {
+      "start": 189.07,
+      "end": 190.61,
+      "dur": 1.54,
+      "sub": "so you hear the music,",
+      "spec": "scene:g14_3.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_069.jpg"
+    },
+    {
+      "start": 190.61,
+      "end": 193.255,
+      "dur": 2.645,
+      "sub": "while the rumble erases itself.",
+      "spec": "scene:g14_4.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_070.jpg"
+    },
+    {
+      "start": 193.255,
+      "end": 197.81,
+      "dur": 4.555,
+      "sub": "That's also why some people feel a weird cabin pressure feeling in a quiet room.",
+      "spec": "scene:g15_1.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_071.jpg"
+    },
+    {
+      "start": 197.81,
+      "end": 199.23,
+      "dur": 1.42,
+      "sub": "No air pressure is changing\u2014",
+      "spec": "scene:g15_2.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_072.jpg"
+    },
+    {
+      "start": 199.23,
+      "end": 201.09,
+      "dur": 1.86,
+      "sub": "your brain is just confused",
+      "spec": "scene:g15_3.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_073.jpg"
+    },
+    {
+      "start": 201.09,
+      "end": 204.415,
+      "dur": 3.325,
+      "sub": "when low vibrations suddenly disappear.",
+      "spec": "scene:g15_4.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_074.jpg"
+    },
+    {
+      "start": 204.415,
+      "end": 209.59,
+      "dur": 5.175,
+      "sub": "Which brings us back to that annoying mystery: if these tiny chips can wipe out a jet engine,",
+      "spec": "scene:g10_4.jpg",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_075.jpg"
+    },
+    {
+      "start": 209.59,
+      "end": 213.15,
+      "dur": 3.56,
+      "sub": "why can you still hear someone chatting two rows behind you,",
+      "spec": "scene:g16_1.jpg",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_076.jpg"
+    },
+    {
+      "start": 213.15,
+      "end": 215.8,
+      "dur": 2.65,
+      "sub": "or a plate crashing in a caf\u00e9?",
+      "spec": "scene:g16_2.jpg",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_077.jpg"
+    },
+    {
+      "start": 215.8,
+      "end": 216.83,
+      "dur": 1.03,
+      "sub": "Two reasons\u2014",
+      "spec": "scene:g16_3.jpg",
+      "seg": 31,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_078.jpg"
+    },
+    {
+      "start": 216.83,
+      "end": 220.375,
+      "dur": 3.545,
+      "sub": "both tied to that exact same timing rule.",
+      "spec": "scene:g16_4.jpg",
+      "seg": 31,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_079.jpg"
+    },
+    {
+      "start": 220.375,
+      "end": 223.09,
+      "dur": 2.715,
+      "sub": "First, steady rumbles like engines,",
+      "spec": "scene:g17_1.jpg",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_080.jpg"
+    },
+    {
+      "start": 223.09,
+      "end": 226.37,
+      "dur": 3.28,
+      "sub": "air conditioners, and train tracks are predictable.",
+      "spec": "scene:g17_2.jpg",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_081.jpg"
+    },
+    {
+      "start": 226.37,
+      "end": 227.73,
+      "dur": 1.36,
+      "sub": "Their waves repeat smoothly,",
+      "spec": "scene:g32_4.jpg",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_082.jpg"
+    },
+    {
+      "start": 227.73,
+      "end": 229.63,
+      "dur": 1.9,
+      "sub": "giving the chip an easy pattern",
+      "spec": "scene:g17_3.jpg",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_083.jpg"
+    },
+    {
+      "start": 229.63,
+      "end": 231.06,
+      "dur": 1.43,
+      "sub": "to lock onto.",
+      "spec": "scene:g17_4.jpg",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_084.jpg"
+    },
+    {
+      "start": 231.06,
+      "end": 232.19,
+      "dur": 1.13,
+      "sub": "Human voices and",
+      "spec": "scene:g18_1.jpg",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_085.jpg"
+    },
+    {
+      "start": 232.19,
+      "end": 234.25,
+      "dur": 2.06,
+      "sub": "sudden claps are chaotic.",
+      "spec": "scene:g18_2.jpg",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_086.jpg"
+    },
+    {
+      "start": 234.25,
+      "end": 237.85,
+      "dur": 3.6,
+      "sub": "They jump wildly in pitch and volume from moment to moment\u2014",
+      "spec": "scene:g18_3.jpg",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_087.jpg"
+    },
+    {
+      "start": 237.85,
+      "end": 241.16,
+      "dur": 3.31,
+      "sub": "leaving almost no time to predict the next ripple.",
+      "spec": "scene:g18_4.jpg",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_088.jpg"
+    },
+    {
+      "start": 241.16,
+      "end": 246.47,
+      "dur": 5.31,
+      "sub": "Second, higher-pitched sounds pack hundreds of tiny ripples tightly together.",
+      "spec": "scene:g19_1.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_089.jpg"
+    },
+    {
+      "start": 246.47,
+      "end": 248.25,
+      "dur": 1.78,
+      "sub": "When ripples are that narrow,",
+      "spec": "scene:g19_2.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_090.jpg"
+    },
+    {
+      "start": 248.25,
+      "end": 252.97,
+      "dur": 4.72,
+      "sub": "arriving even a hair too late turns silence into extra noise.",
+      "spec": "scene:g19_3.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_091.jpg"
+    },
+    {
+      "start": 252.97,
+      "end": 255.91,
+      "dur": 2.94,
+      "sub": "So engineers tell the chip to back off on sharp highs",
+      "spec": "scene:g19_4.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_092.jpg"
+    },
+    {
+      "start": 255.91,
+      "end": 259.49,
+      "dur": 3.58,
+      "sub": "and let the physical ear tips block those instead.",
+      "spec": "scene:g33_1.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_093.jpg"
+    },
+    {
+      "start": 259.49,
+      "end": 260.81,
+      "dur": 1.32,
+      "sub": "Modern headphones even hide",
+      "spec": "scene:g20_1.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_094.jpg"
+    },
+    {
+      "start": 260.81,
+      "end": 263.03,
+      "dur": 2.22,
+      "sub": "a second microphone on the inside,",
+      "spec": "scene:g21_2.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_095.jpg"
+    },
+    {
+      "start": 263.03,
+      "end": 264.57,
+      "dur": 1.54,
+      "sub": "right next to your ear canal\u2014",
+      "spec": "scene:g20_2.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_096.jpg"
+    },
+    {
+      "start": 264.57,
+      "end": 265.915,
+      "dur": 1.345,
+      "sub": "listening for whatever stray",
+      "spec": "scene:g33_2.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_097.jpg"
+    },
+    {
+      "start": 265.915,
+      "end": 267.15,
+      "dur": 1.235,
+      "sub": "rumble slipped through",
+      "spec": "scene:g20_3.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_098.jpg"
+    },
+    {
+      "start": 267.15,
+      "end": 268.45,
+      "dur": 1.3,
+      "sub": "and tweaking the mirror wave",
+      "spec": "scene:g21_3.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_099.jpg"
+    },
+    {
+      "start": 268.45,
+      "end": 269.83,
+      "dur": 1.38,
+      "sub": "thousands of times a second",
+      "spec": "scene:g21_1.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_100.jpg"
+    },
+    {
+      "start": 269.83,
+      "end": 271.74,
+      "dur": 1.91,
+      "sub": "to mop up the leftovers.",
+      "spec": "scene:g20_4.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_101.jpg"
+    },
+    {
+      "start": 271.74,
+      "end": 274.13,
+      "dur": 2.39,
+      "sub": "For tech that feels straight out of sci-fi,",
+      "spec": "scene:g22_1.jpg",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_102.jpg"
+    },
+    {
+      "start": 274.13,
+      "end": 275.35,
+      "dur": 1.22,
+      "sub": "active noise cancelling",
+      "spec": "scene:g21_4.jpg",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_103.jpg"
+    },
+    {
+      "start": 275.35,
+      "end": 277.955,
+      "dur": 2.605,
+      "sub": "began with one frustrated passenger.",
+      "spec": "scene:g22_2.jpg",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_104.jpg"
+    },
+    {
+      "start": 277.955,
+      "end": 280.99,
+      "dur": 3.035,
+      "sub": "In 1978, MIT professor Amar Bose",
+      "spec": "scene:g22_3.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_105.jpg"
+    },
+    {
+      "start": 280.99,
+      "end": 283.53,
+      "dur": 2.54,
+      "sub": "boarded a flight from Zurich to Boston.",
+      "spec": "scene:g33_3.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_106.jpg"
+    },
+    {
+      "start": 283.53,
+      "end": 285.11,
+      "dur": 1.58,
+      "sub": "Excited to try the airline's",
+      "spec": "scene:g22_4.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_107.jpg"
+    },
+    {
+      "start": 285.11,
+      "end": 287.55,
+      "dur": 2.44,
+      "sub": "new electronic headphones, he put them on\u2014",
+      "spec": "scene:g23_1.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_108.jpg"
+    },
+    {
+      "start": 287.55,
+      "end": 291.01,
+      "dur": 3.46,
+      "sub": "and couldn't hear a quiet note of his classical music",
+      "spec": "scene:g23_2.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_109.jpg"
+    },
+    {
+      "start": 291.01,
+      "end": 293.825,
+      "dur": 2.815,
+      "sub": "over the screaming cabin roar.",
+      "spec": "scene:g23_3.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_110.jpg"
+    },
+    {
+      "start": 293.825,
+      "end": 295.45,
+      "dur": 1.625,
+      "sub": "So Bose pulled out a pen,",
+      "spec": "scene:g23_4.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_111.jpg"
+    },
+    {
+      "start": 295.45,
+      "end": 297.01,
+      "dur": 1.56,
+      "sub": "started scribbling wave equations",
+      "spec": "scene:g24_1.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_112.jpg"
+    },
+    {
+      "start": 297.01,
+      "end": 298.15,
+      "dur": 1.14,
+      "sub": "on a paper napkin,",
+      "spec": "scene:g33_4.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_113.jpg"
+    },
+    {
+      "start": 298.15,
+      "end": 300.29,
+      "dur": 2.14,
+      "sub": "and worked out how a headphone could erase",
+      "spec": "scene:g24_2.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_114.jpg"
+    },
+    {
+      "start": 300.29,
+      "end": 302.845,
+      "dur": 2.555,
+      "sub": "cabin noise with an opposite sound wave.",
+      "spec": "scene:g24_3.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_115.jpg"
+    },
+    {
+      "start": 302.845,
+      "end": 306.76,
+      "dur": 3.915,
+      "sub": "By the time the plane landed in Boston, he had the blueprint.",
+      "spec": "scene:g24_4.jpg",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_116.jpg"
+    },
+    {
+      "start": 306.76,
+      "end": 308.07,
+      "dur": 1.31,
+      "sub": "It still took over a decade",
+      "spec": "scene:g25_1.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_117.jpg"
+    },
+    {
+      "start": 308.07,
+      "end": 309.57,
+      "dur": 1.5,
+      "sub": "of clunky prototypes,",
+      "spec": "scene:g25_2.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_118.jpg"
+    },
+    {
+      "start": 309.57,
+      "end": 313.93,
+      "dur": 4.36,
+      "sub": "and the first headsets weren't built for commuters\u2014they were built for pilots,",
+      "spec": "scene:g25_3.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_119.jpg"
+    },
+    {
+      "start": 313.93,
+      "end": 316.71,
+      "dur": 2.78,
+      "sub": "including the historic non-stop Voyager flight",
+      "spec": "scene:g25_4.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_120.jpg"
+    },
+    {
+      "start": 316.71,
+      "end": 319.37,
+      "dur": 2.66,
+      "sub": "around the world in 1986,",
+      "spec": "scene:g34_1.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_121.jpg"
+    },
+    {
+      "start": 319.37,
+      "end": 320.83,
+      "dur": 1.46,
+      "sub": "where engine roar could permanently",
+      "spec": "scene:g26_1.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_122.jpg"
+    },
+    {
+      "start": 320.83,
+      "end": 322.185,
+      "dur": 1.355,
+      "sub": "damage hearing.",
+      "spec": "scene:g26_2.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_123.jpg"
+    },
+    {
+      "start": 322.185,
+      "end": 324.23,
+      "dur": 2.045,
+      "sub": "Decades of shrinking microchips later,",
+      "spec": "scene:g26_3.jpg",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_124.jpg"
+    },
+    {
+      "start": 324.23,
+      "end": 327.39,
+      "dur": 3.16,
+      "sub": "that entire cockpit survival system shrank down",
+      "spec": "scene:g34_2.jpg",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_125.jpg"
+    },
+    {
+      "start": 327.39,
+      "end": 330.22,
+      "dur": 2.83,
+      "sub": "until it weighed less than a single nickel.",
+      "spec": "scene:g26_4.jpg",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_126.jpg"
+    },
+    {
+      "start": 330.22,
+      "end": 332.61,
+      "dur": 2.39,
+      "sub": "So the next time you slip an earbud into your ear",
+      "spec": "scene:g27_1.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_127.jpg"
+    },
+    {
+      "start": 332.61,
+      "end": 334.05,
+      "dur": 1.44,
+      "sub": "on a crowded train,",
+      "spec": "scene:g27_2.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_128.jpg"
+    },
+    {
+      "start": 334.05,
+      "end": 336.11,
+      "dur": 2.06,
+      "sub": "a noisy coffee shop, or a packed flight\u2014",
+      "spec": "scene:g27_3.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_129.jpg"
+    },
+    {
+      "start": 336.11,
+      "end": 340.245,
+      "dur": 4.135,
+      "sub": "and watch the room drop into sudden calm\u2014pause for a second.",
+      "spec": "scene:g27_4.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_130.jpg"
+    },
+    {
+      "start": 340.245,
+      "end": 342.16,
+      "dur": 1.915,
+      "sub": "That quiet isn't empty space.",
+      "spec": "scene:g28_1.jpg",
+      "seg": 43,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_131.jpg"
+    },
+    {
+      "start": 342.16,
+      "end": 343.57,
+      "dur": 1.41,
+      "sub": "Half an inch from your eardrum,",
+      "spec": "scene:g28_2.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_132.jpg"
+    },
+    {
+      "start": 343.57,
+      "end": 348.43,
+      "dur": 4.86,
+      "sub": "two tiny microphones and a silicon chip are locked in a nonstop speed race\u2014",
+      "spec": "scene:g28_3.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_133.jpg"
+    },
+    {
+      "start": 348.43,
+      "end": 351.69,
+      "dur": 3.26,
+      "sub": "sculpting thousands of invisible mirror waves every second,",
+      "spec": "scene:g28_4.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_134.jpg"
+    },
+    {
+      "start": 351.69,
+      "end": 352.93,
+      "dur": 1.24,
+      "sub": "fighting chaos with math,",
+      "spec": "scene:g29_1.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_135.jpg"
+    },
+    {
+      "start": 352.93,
+      "end": 355.612,
+      "dur": 2.682,
+      "sub": "and turning roaring noise into silence\u2014",
+      "spec": "scene:g34_4.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_136.jpg"
+    },
+    {
+      "start": 355.612,
+      "end": 358.78,
+      "dur": 3.168,
+      "sub": "all so you can finally hear your thoughts in peace.",
+      "spec": "scene:g34_3.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_137.jpg"
+    },
+    {
+      "start": 358.78,
+      "end": 359.93,
+      "dur": 1.15,
+      "sub": "",
+      "spec": "scene:g29_2.jpg",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_138.jpg"
+    },
+    {
+      "start": 359.93,
+      "end": 361.03,
+      "dur": 1.1,
+      "sub": "",
+      "spec": "scene:g29_3.jpg",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_139.jpg"
+    },
+    {
+      "start": 361.03,
+      "end": 362.33,
+      "dur": 1.3,
+      "sub": "",
+      "spec": "scene:g29_4.jpg",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-06-how-noise-cancelling-works/frames_full/f_140.jpg"
+    }
+  ],
+  "sfx": [
+    {
+      "time": 0.07,
+      "file": "136_airplane_cabin_drone.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 4.3,
+      "reason": "Subtle -37dBFS jet cabin roar across opening airplane shots"
+    },
+    {
+      "time": 4.22,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.13,
+      "reason": "Crisp CLICK! as finger presses tiny ANC power button"
+    },
+    {
+      "time": 5.896,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.13,
+      "max_dur": 0.72,
+      "reason": "Smooth mute drop as roaring red waves dissolve to cyan calm"
+    },
+    {
+      "time": 13.075,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Red X slamming over brick wall NOT JUST BLOCKING"
+    },
+    {
+      "time": 16.94,
+      "file": "05_record_scratch.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.06,
+      "max_dur": 0.52,
+      "reason": "Plot-twist PUMPING MORE NOISE?! cutaway inside earcup"
+    },
+    {
+      "time": 20.96,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.75,
+      "reason": "Glowing red and cyan MIRROR WAVES colliding cleanly mid-air"
+    },
+    {
+      "time": 28.365,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.05,
+      "max_dur": 0.55,
+      "reason": "Green JET ENGINE ERASED checkmark split against chatter"
+    },
+    {
+      "time": 34.435,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act II chapter transition to Sticky-Note Exec thinking pose"
+    },
+    {
+      "time": 39.01,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Red cross over cartoon SOUND? cloud floating in air"
+    },
+    {
+      "time": 45.32,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Pebble splash ripples spreading across calm blue pond"
+    },
+    {
+      "time": 53.56,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Vibrating eardrum transmitting crisp sound signal to brain"
+    },
+    {
+      "time": 60.7,
+      "file": "113_go_stone_woodblock.mp3",
+      "tier": "t1",
+      "trim_start": 0.38,
+      "max_dur": 0.42,
+      "reason": "Solid thick cushion foam shell diagram PASSIVE ISOLATION"
+    },
+    {
+      "time": 67.203,
+      "file": "10_keyboard_type.mp3",
+      "tier": "t1",
+      "trim_start": 0.25,
+      "max_dur": 1.15,
+      "reason": "Mechanical keyboard clacks bouncing off passive earcup foam"
+    },
+    {
+      "time": 69.795,
+      "file": "34_bass_drop.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.9,
+      "reason": "Giant towering red bass tsunami wave dwarfing tiny headphones"
+    },
+    {
+      "time": 72.11,
+      "file": "136_airplane_cabin_drone.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 5.2,
+      "reason": "Subtle -37dBFS jet drone under huge lazy engine waves"
+    },
+    {
+      "time": 82.42,
+      "file": "129_cartoon_pop_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.4,
+      "max_dur": 0.45,
+      "reason": "Comedic stickman wearing giant white PILLOW HEADPHONES?!"
+    },
+    {
+      "time": 85.285,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act III chapter transition to upside-down BACKWARDS IDEA"
+    },
+    {
+      "time": 89.24,
+      "file": "02_whoosh_card.mp3",
+      "tier": "t1",
+      "trim_start": 0.05,
+      "max_dur": 0.45,
+      "reason": "Golden curved arrows flipping red crest 180 degrees to cyan"
+    },
+    {
+      "time": 91.79,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Two smooth blue pool ripples rolling inward toward center"
+    },
+    {
+      "time": 99.64,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.25,
+      "max_dur": 0.5,
+      "reason": "Two blue crests stacking dramatically into 2x SPLASH!"
+    },
+    {
+      "time": 102.945,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Glowing flip arrow inverting sine wave cleanly upside down"
+    },
+    {
+      "time": 111.77,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t1",
+      "trim_start": 0.13,
+      "max_dur": 0.65,
+      "reason": "Pool snapping completely mirror-flat under motionless green leaf"
+    },
+    {
+      "time": 113.99,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Sleek cutaway diagram revealing ACTIVE NOISE CANCELLING internals"
+    },
+    {
+      "time": 118.5,
+      "file": "meme_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.05,
+      "max_dur": 0.3,
+      "reason": "Macro magnifying ring locking onto golden outer earbud mic"
+    },
+    {
+      "time": 123.755,
+      "file": "103_computer_data_process.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Miniature cyan silicon chip analyzing incoming red roar wave"
+    },
+    {
+      "time": 129.14,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.1,
+      "max_dur": 0.65,
+      "reason": "Glowing green +1 + (-1) = 0 wave cancellation formula"
+    },
+    {
+      "time": 139.44,
+      "file": "119_deadbolt_lock_snap.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.1,
+      "max_dur": 0.42,
+      "reason": "Aligned red crest and cyan valley snapping into phase lock"
+    },
+    {
+      "time": 143.7,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.05,
+      "max_dur": 0.6,
+      "reason": "Flat green QUIET checkmark reaching peaceful pink eardrum"
+    },
+    {
+      "time": 145.42,
+      "file": "52_paper_slide.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Act IV neat green whiteboard sliding in ON PAPER"
+    },
+    {
+      "time": 148.12,
+      "file": "87_stopwatch_beep.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.42,
+      "max_dur": 0.45,
+      "reason": "Frantic racing track stopwatch exploding SPEED RACE!"
+    },
+    {
+      "time": 155.78,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Misaligned red waves stacking up shaking stickman's head"
+    },
+    {
+      "time": 158.475,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Blazing 700+ MPH sonic sound wave streaking rightward"
+    },
+    {
+      "time": 164.41,
+      "file": "102_digital_watch_beep.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Red sound rocket racing cyan chip toward 0.5 IN finish flag"
+    },
+    {
+      "time": 169.4,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Step 1 red microphone icon snapping RECORD"
+    },
+    {
+      "time": 172.84,
+      "file": "02_whoosh_card.mp3",
+      "tier": "t1",
+      "trim_start": 0.05,
+      "max_dur": 0.38,
+      "reason": "Step 3 cyan wave flipping vertically FLIP"
+    },
+    {
+      "time": 176.02,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Thumb held right next to tiny earbud WIDTH OF A THUMB"
+    },
+    {
+      "time": 179.37,
+      "file": "74_bell_desk_ding.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Cheerful golden musical notes entering headphone speaker"
+    },
+    {
+      "time": 184.97,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.75,
+      "reason": "Mixer chip blending colorful music and cyan anti-noise wave"
+    },
+    {
+      "time": 194.155,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t1",
+      "trim_start": 0.18,
+      "max_dur": 0.45,
+      "reason": "Puzzled Sticky-Note Exec touching ears asking CABIN PRESSURE?"
+    },
+    {
+      "time": 201.34,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t1",
+      "trim_start": 0.13,
+      "max_dur": 0.65,
+      "reason": "Low rumbling vibration lines vanishing around confused brain"
+    },
+    {
+      "time": 204.435,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act V chapter transition to blissful quiet stickman in clouds"
+    },
+    {
+      "time": 209.79,
+      "file": "05_record_scratch.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.06,
+      "max_dur": 0.52,
+      "reason": "Annoyed airplane passenger glaring back WHY CAN I HEAR HIM?!"
+    },
+    {
+      "time": 213.5,
+      "file": "121_glass_shatter_small.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.68,
+      "reason": "Cafe waiter dropping ceramic plate CRASH! shattering silence"
+    },
+    {
+      "time": 217.18,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t1",
+      "trim_start": 0.25,
+      "max_dur": 0.45,
+      "reason": "Callback card stamping TIMING RULE! onto screen"
+    },
+    {
+      "time": 220.425,
+      "file": "137_ac_hum_room_noise.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 4.4,
+      "reason": "Subtle -37dBFS steady low room hum under predictable rumbles"
+    },
+    {
+      "time": 226.52,
+      "file": "07_clock_ticking.mp3",
+      "tier": "t1",
+      "trim_start": 1.1,
+      "max_dur": 0.95,
+      "reason": "Steady wooden metronome ticking over smooth repeating wave"
+    },
+    {
+      "time": 227.98,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Cyan target crosshair locking cleanly onto EASY LOCK pattern"
+    },
+    {
+      "time": 232.44,
+      "file": "126_hand_claps_applause.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.32,
+      "max_dur": 0.55,
+      "reason": "Sudden sharp hand CLAP! blasting erratic vertical wave spike"
+    },
+    {
+      "time": 238.3,
+      "file": "130_cartoon_deflate_fail.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.33,
+      "max_dur": 0.65,
+      "reason": "Overwhelmed sweating microchip waving TOO UNPREDICTABLE flag"
+    },
+    {
+      "time": 249.6,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Narrow purple waves stacking out of phase into EXTRA NOISE!"
+    },
+    {
+      "time": 253.52,
+      "file": "110_radio_dial_clicks.mp3",
+      "tier": "t1",
+      "trim_start": 0.5,
+      "max_dur": 0.65,
+      "reason": "Engineer stickman turning frequency knob BACK OFF HIGHS"
+    },
+    {
+      "time": 256.26,
+      "file": "132_suction_pop_pull.mp3",
+      "tier": "t1",
+      "trim_start": 0.05,
+      "max_dur": 0.35,
+      "reason": "Snug white silicone ear tip sealing canal against sharp darts"
+    },
+    {
+      "time": 259.84,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.1,
+      "max_dur": 0.55,
+      "reason": "Secret golden dot spotlighted deep inside earbud MIC #2"
+    },
+    {
+      "time": 264.72,
+      "file": "106_sonar_satellite_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Emerald inner mic emitting concentric green sonar rings"
+    },
+    {
+      "time": 267.3,
+      "file": "103_computer_data_process.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "FINE-TUNED oscilloscope smoothing stray rumble into flat line"
+    },
+    {
+      "time": 270.18,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.05,
+      "max_dur": 0.6,
+      "reason": "Microchip mopping up leftover stray noise cleanly"
+    },
+    {
+      "time": 275.8,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Vintage 1978 sepia calendar page flipping crisply open"
+    },
+    {
+      "time": 278.105,
+      "file": "94_projector_film.mp3",
+      "tier": "t1",
+      "trim_start": 0.32,
+      "max_dur": 1.15,
+      "reason": "Warm vintage 1978 film flashback as Professor Bose boards jet"
+    },
+    {
+      "time": 283.73,
+      "file": "136_airplane_cabin_drone.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 6.2,
+      "reason": "Subtle -37dBFS vintage 1978 cabin engine roar on flight"
+    },
+    {
+      "time": 286.21,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.13,
+      "reason": "Bose clicking clunky 1978 electronic airline headphones on"
+    },
+    {
+      "time": 291.36,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Frustrated Bose ripping headphones off CAN'T HEAR A NOTE!"
+    },
+    {
+      "time": 293.925,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.1,
+      "max_dur": 0.65,
+      "reason": "Bright golden eureka lightbulb flashing above Bose mid-flight"
+    },
+    {
+      "time": 297.11,
+      "file": "11_pencil_write.mp3",
+      "tier": "t1",
+      "trim_start": 0.18,
+      "max_dur": 1.05,
+      "reason": "Fountain pen nib scribbling ink sine wave equations on napkin"
+    },
+    {
+      "time": 303.795,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.05,
+      "max_dur": 0.65,
+      "reason": "Bose holding finished napkin on Boston sunset runway BLUEPRINT DONE"
+    },
+    {
+      "time": 307.01,
+      "file": "09_page_flip.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "10+ YEARS calendar pages flying across electronics workbench"
+    },
+    {
+      "time": 311.02,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Split card locking green checkmark on BUILT FOR PILOTS"
+    },
+    {
+      "time": 314.23,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Twin-boom 1986 VOYAGER aircraft soaring high above Earth"
+    },
+    {
+      "time": 320.98,
+      "file": "119_deadbolt_lock_snap.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.1,
+      "max_dur": 0.42,
+      "reason": "Green ear shield locking safely HEARING SAVED"
+    },
+    {
+      "time": 324.68,
+      "file": "132_suction_pop_pull.mp3",
+      "tier": "t1",
+      "trim_start": 0.05,
+      "max_dur": 0.35,
+      "reason": "Microscopic black-and-gold ANC chip resting on fingertip"
+    },
+    {
+      "time": 327.84,
+      "file": "116_coins_jingle_shuffle.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "US nickel clinking onto balance scale outweighing wireless earbud"
+    },
+    {
+      "time": 330.24,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Gentle Act VII finale transition as earbud slips into ear"
+    },
+    {
+      "time": 332.66,
+      "file": "138_subway_train_motion.mp3",
+      "tier": "t3",
+      "trim_start": 0.06,
+      "max_dur": 2.2,
+      "reason": "Subtle -37dBFS crowded commuter train motion bed"
+    },
+    {
+      "time": 334.1,
+      "file": "96_crowd_murmur_cafe.mp3",
+      "tier": "t3",
+      "trim_start": 0.15,
+      "max_dur": 2.3,
+      "reason": "Subtle -37dBFS cafe murmur strictly under speech"
+    },
+    {
+      "time": 336.46,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.13,
+      "max_dur": 0.75,
+      "reason": "Calm pale-blue ripple freezing noisy room into serene stillness"
+    },
+    {
+      "time": 344.02,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.85,
+      "reason": "Dual glowing mics and pulsing silicon chip NONSTOP SPEED RACE"
+    },
+    {
+      "time": 351.94,
+      "file": "133_tympani_bing_reveal.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.18,
+      "max_dur": 0.78,
+      "reason": "Red chaos bolts colliding with golden math curves into stardust"
+    },
+    {
+      "time": 361.11,
+      "file": "100_calm_chime_end.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.1,
+      "max_dur": 1.35,
+      "reason": "Starry KAIRO SPARK outro card with glowing headphones sparkle"
+    }
+  ]
+}

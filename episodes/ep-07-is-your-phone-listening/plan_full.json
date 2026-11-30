@@ -1,0 +1,1815 @@
+{
+  "duration": 363.14,
+  "voice_duration": 359.59,
+  "total_shots": 140,
+  "total_progressive_frames": 1016,
+  "host_count": 4,
+  "avg_dur": 2.59,
+  "min_dur": 0.84,
+  "max_dur": 5.87,
+  "concat": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-07-is-your-phone-listening/concat_full.txt",
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 0.93,
+      "dur": 0.93,
+      "sub": "Is your phone really",
+      "spec": "scene:g00_1.jpg",
+      "seg": 1
+    },
+    {
+      "start": 0.93,
+      "end": 2.23,
+      "dur": 1.3,
+      "sub": "listening to you?",
+      "spec": "scene:g00_2.jpg",
+      "seg": 1
+    },
+    {
+      "start": 2.23,
+      "end": 4.65,
+      "dur": 2.42,
+      "sub": "Ever mention something random to a friend,",
+      "spec": "scene:g01_1.jpg",
+      "seg": 1
+    },
+    {
+      "start": 4.65,
+      "end": 7.67,
+      "dur": 3.02,
+      "sub": "and ten minutes later it pops up in your feed as an ad?",
+      "spec": "scene:g01_4.jpg",
+      "seg": 1
+    },
+    {
+      "start": 7.67,
+      "end": 10.35,
+      "dur": 2.68,
+      "sub": "Your phone stayed face down on the coffee table\u2014",
+      "spec": "scene:g01_2.jpg",
+      "seg": 1
+    },
+    {
+      "start": 10.35,
+      "end": 12.51,
+      "dur": 2.16,
+      "sub": "you never searched a single word.",
+      "spec": "host:01_pose_shrug_question.png",
+      "seg": 1
+    },
+    {
+      "start": 12.51,
+      "end": 17.27,
+      "dur": 4.76,
+      "sub": "You scroll three posts, and there's that exact espresso machine, on sale.",
+      "spec": "scene:g01_3.jpg",
+      "seg": 1
+    },
+    {
+      "start": 17.27,
+      "end": 18.95,
+      "dur": 1.68,
+      "sub": "Most of us blame the microphone.",
+      "spec": "scene:g02_1.jpg",
+      "seg": 1
+    },
+    {
+      "start": 18.95,
+      "end": 20.19,
+      "dur": 1.24,
+      "sub": "Turns out, your phone didn't need",
+      "spec": "scene:g02_2.jpg",
+      "seg": 1
+    },
+    {
+      "start": 20.19,
+      "end": 21.39,
+      "dur": 1.2,
+      "sub": "to hear a word.",
+      "spec": "scene:g02_3.jpg",
+      "seg": 1
+    },
+    {
+      "start": 21.39,
+      "end": 23.54,
+      "dur": 2.15,
+      "sub": "Start with simple engineering.",
+      "spec": "scene:g03_1.jpg",
+      "seg": 6
+    },
+    {
+      "start": 23.54,
+      "end": 28.87,
+      "dur": 5.33,
+      "sub": "If major apps were quietly recording and uploading conversations from billions of phones all day,",
+      "spec": "scene:g03_2.jpg",
+      "seg": 7
+    },
+    {
+      "start": 28.87,
+      "end": 31.755,
+      "dur": 2.885,
+      "sub": "it would be almost impossible to hide.",
+      "spec": "scene:g07_1.jpg",
+      "seg": 7
+    },
+    {
+      "start": 31.755,
+      "end": 34.69,
+      "dur": 2.935,
+      "sub": "Constant audio recording drains batteries,",
+      "spec": "scene:g00_3.jpg",
+      "seg": 8
+    },
+    {
+      "start": 34.69,
+      "end": 37.19,
+      "dur": 2.5,
+      "sub": "burns noticeable amounts of mobile data,",
+      "spec": "scene:g03_3.jpg",
+      "seg": 8
+    },
+    {
+      "start": 37.19,
+      "end": 39.17,
+      "dur": 1.98,
+      "sub": "triggers the microphone indicator dots",
+      "spec": "scene:g03_4.jpg",
+      "seg": 8
+    },
+    {
+      "start": 39.17,
+      "end": 41.03,
+      "dur": 1.86,
+      "sub": "built into modern phones,",
+      "spec": "scene:g28_2.jpg",
+      "seg": 8
+    },
+    {
+      "start": 41.03,
+      "end": 44.09,
+      "dur": 3.06,
+      "sub": "and leaves a giant trail for any security researcher",
+      "spec": "scene:g28_1.jpg",
+      "seg": 8
+    },
+    {
+      "start": 44.09,
+      "end": 46.055,
+      "dur": 1.965,
+      "sub": "watching network traffic.",
+      "spec": "scene:g04_1.jpg",
+      "seg": 8
+    },
+    {
+      "start": 46.055,
+      "end": 49.47,
+      "dur": 3.415,
+      "sub": "In 2018, computer scientists at Northeastern University",
+      "spec": "scene:g04_2.jpg",
+      "seg": 9
+    },
+    {
+      "start": 49.47,
+      "end": 51.65,
+      "dur": 2.18,
+      "sub": "decided to check anyway.",
+      "spec": "host:06_pose_thinking_lookup.png",
+      "seg": 9
+    },
+    {
+      "start": 51.65,
+      "end": 53.39,
+      "dur": 1.74,
+      "sub": "They built an automated testing system",
+      "spec": "scene:g04_3.jpg",
+      "seg": 10
+    },
+    {
+      "start": 53.39,
+      "end": 57.35,
+      "dur": 3.96,
+      "sub": "and monitored more than seventeen thousand popular Android apps\u2014",
+      "spec": "scene:g04_4.jpg",
+      "seg": 10
+    },
+    {
+      "start": 57.35,
+      "end": 62.15,
+      "dur": 4.8,
+      "sub": "including over nine thousand that already had microphone permission\u2014",
+      "spec": "scene:g05_1.jpg",
+      "seg": 10
+    },
+    {
+      "start": 62.15,
+      "end": 64.985,
+      "dur": 2.835,
+      "sub": "watching every stream of data leaving the phones.",
+      "spec": "scene:g05_2.jpg",
+      "seg": 10
+    },
+    {
+      "start": 64.985,
+      "end": 69.41,
+      "dur": 4.425,
+      "sub": "They looked specifically for apps secretly recording background conversations",
+      "spec": "scene:g05_3.jpg",
+      "seg": 11
+    },
+    {
+      "start": 69.41,
+      "end": 71.915,
+      "dur": 2.505,
+      "sub": "and sending audio to advertisers.",
+      "spec": "scene:g28_3.jpg",
+      "seg": 11
+    },
+    {
+      "start": 71.915,
+      "end": 72.99,
+      "dur": 1.075,
+      "sub": "They found zero\u2014",
+      "spec": "scene:g05_4.jpg",
+      "seg": 12
+    },
+    {
+      "start": 72.99,
+      "end": 73.945,
+      "dur": 0.955,
+      "sub": "not one.",
+      "spec": "scene:g07_2.jpg",
+      "seg": 12
+    },
+    {
+      "start": 73.945,
+      "end": 76.79,
+      "dur": 2.845,
+      "sub": "They did catch a handful of apps quietly recording people's screens",
+      "spec": "scene:g06_1.jpg",
+      "seg": 13
+    },
+    {
+      "start": 76.79,
+      "end": 77.95,
+      "dur": 1.16,
+      "sub": "without telling them,",
+      "spec": "scene:g28_4.jpg",
+      "seg": 13
+    },
+    {
+      "start": 77.95,
+      "end": 80.11,
+      "dur": 2.16,
+      "sub": "so privacy leaks are very real\u2014",
+      "spec": "scene:g06_2.jpg",
+      "seg": 13
+    },
+    {
+      "start": 80.11,
+      "end": 83.235,
+      "dur": 3.125,
+      "sub": "just not the microphone wiretap everyone suspects.",
+      "spec": "scene:g06_3.jpg",
+      "seg": 13
+    },
+    {
+      "start": 83.235,
+      "end": 85.65,
+      "dur": 2.415,
+      "sub": "So if your phone isn't eavesdropping through the mic,",
+      "spec": "scene:g06_4.jpg",
+      "seg": 14
+    },
+    {
+      "start": 85.65,
+      "end": 90.915,
+      "dur": 5.265,
+      "sub": "how does an ad for your exact conversation land on your screen ten minutes later?",
+      "spec": "scene:g02_4.jpg",
+      "seg": 14
+    },
+    {
+      "start": 90.915,
+      "end": 93.13,
+      "dur": 2.215,
+      "sub": "Pause and think about how that espresso machine",
+      "spec": "scene:g08_1.jpg",
+      "seg": 15
+    },
+    {
+      "start": 93.13,
+      "end": 95.02,
+      "dur": 1.89,
+      "sub": "even entered the conversation.",
+      "spec": "scene:g29_3.jpg",
+      "seg": 15
+    },
+    {
+      "start": 95.02,
+      "end": 100.21,
+      "dur": 5.19,
+      "sub": "Topics rarely drop out of thin air. If your friend brought up a specific model at coffee,",
+      "spec": "host:02_pose_walk_idea.png",
+      "seg": 16
+    },
+    {
+      "start": 100.21,
+      "end": 102.59,
+      "dur": 2.38,
+      "sub": "there's a good chance they were already looking at it\u2014",
+      "spec": "scene:g08_2.jpg",
+      "seg": 16
+    },
+    {
+      "start": 102.59,
+      "end": 104.63,
+      "dur": 2.04,
+      "sub": "googling reviews the night before,",
+      "spec": "scene:g07_3.jpg",
+      "seg": 16
+    },
+    {
+      "start": 104.63,
+      "end": 106.21,
+      "dur": 1.58,
+      "sub": "watching a short clip about it,",
+      "spec": "scene:g08_3.jpg",
+      "seg": 16
+    },
+    {
+      "start": 106.21,
+      "end": 107.17,
+      "dur": 0.96,
+      "sub": "or leaving it sitting",
+      "spec": "scene:g07_4.jpg",
+      "seg": 16
+    },
+    {
+      "start": 107.17,
+      "end": 109.085,
+      "dur": 1.915,
+      "sub": "in an online shopping cart.",
+      "spec": "scene:g29_1.jpg",
+      "seg": 16
+    },
+    {
+      "start": 109.085,
+      "end": 111.07,
+      "dur": 1.985,
+      "sub": "You never searched for it\u2014they did.",
+      "spec": "scene:g08_4.jpg",
+      "seg": 17
+    },
+    {
+      "start": 111.07,
+      "end": 112.83,
+      "dur": 1.76,
+      "sub": "Now look at the table between you.",
+      "spec": "scene:g09_1.jpg",
+      "seg": 18
+    },
+    {
+      "start": 112.83,
+      "end": 116.47,
+      "dur": 3.64,
+      "sub": "Both of your phones are connected to the same coffee shop Wi-Fi,",
+      "spec": "scene:g09_2.jpg",
+      "seg": 18
+    },
+    {
+      "start": 116.47,
+      "end": 119.705,
+      "dur": 3.235,
+      "sub": "sharing the exact same public IP address.",
+      "spec": "scene:g09_3.jpg",
+      "seg": 18
+    },
+    {
+      "start": 119.705,
+      "end": 123.83,
+      "dur": 4.125,
+      "sub": "Both phones are reporting nearly identical GPS coordinates.",
+      "spec": "scene:g09_4.jpg",
+      "seg": 19
+    },
+    {
+      "start": 123.83,
+      "end": 126.25,
+      "dur": 2.42,
+      "sub": "And you're probably already linked in app databases",
+      "spec": "scene:g13_2.jpg",
+      "seg": 19
+    },
+    {
+      "start": 126.25,
+      "end": 127.91,
+      "dur": 1.66,
+      "sub": "through saved contacts,",
+      "spec": "scene:g10_1.jpg",
+      "seg": 19
+    },
+    {
+      "start": 127.91,
+      "end": 128.79,
+      "dur": 0.88,
+      "sub": "tagged photos,",
+      "spec": "scene:g10_2.jpg",
+      "seg": 19
+    },
+    {
+      "start": 128.79,
+      "end": 130.135,
+      "dur": 1.345,
+      "sub": "and mutual messages.",
+      "spec": "scene:g10_3.jpg",
+      "seg": 19
+    },
+    {
+      "start": 130.135,
+      "end": 134.15,
+      "dur": 4.015,
+      "sub": "Ad networks spend billions maintaining massive identity graphs\u2014",
+      "spec": "scene:g10_4.jpg",
+      "seg": 20
+    },
+    {
+      "start": 134.15,
+      "end": 137.45,
+      "dur": 3.3,
+      "sub": "giant maps linking devices that live in the same home,",
+      "spec": "scene:g11_1.jpg",
+      "seg": 20
+    },
+    {
+      "start": 137.45,
+      "end": 138.89,
+      "dur": 1.44,
+      "sub": "work in the same office,",
+      "spec": "scene:g11_2.jpg",
+      "seg": 20
+    },
+    {
+      "start": 138.89,
+      "end": 141.18,
+      "dur": 2.29,
+      "sub": "or sit next to each other for an hour.",
+      "spec": "scene:g11_3.jpg",
+      "seg": 20
+    },
+    {
+      "start": 141.18,
+      "end": 143.43,
+      "dur": 2.25,
+      "sub": "When one phone shows strong buying interest",
+      "spec": "scene:g11_4.jpg",
+      "seg": 21
+    },
+    {
+      "start": 143.43,
+      "end": 146.61,
+      "dur": 3.18,
+      "sub": "and spends an afternoon beside a second phone,",
+      "spec": "scene:g29_2.jpg",
+      "seg": 21
+    },
+    {
+      "start": 146.61,
+      "end": 149.4,
+      "dur": 2.79,
+      "sub": "the algorithm doesn't treat it as a coincidence.",
+      "spec": "scene:g12_1.jpg",
+      "seg": 21
+    },
+    {
+      "start": 149.4,
+      "end": 153.01,
+      "dur": 3.61,
+      "sub": "It assumes you share tastes or might be shopping for the same thing\u2014",
+      "spec": "scene:g12_2.jpg",
+      "seg": 22
+    },
+    {
+      "start": 153.01,
+      "end": 155.89,
+      "dur": 2.88,
+      "sub": "so it pushes that product onto your feed too.",
+      "spec": "scene:g12_3.jpg",
+      "seg": 22
+    },
+    {
+      "start": 155.89,
+      "end": 158.95,
+      "dur": 3.06,
+      "sub": "Your phone didn't hear your friend mention the espresso machine.",
+      "spec": "scene:g13_1.jpg",
+      "seg": 23
+    },
+    {
+      "start": 158.95,
+      "end": 160.83,
+      "dur": 1.88,
+      "sub": "It just knew who you were sitting with\u2014",
+      "spec": "scene:g12_4.jpg",
+      "seg": 23
+    },
+    {
+      "start": 160.83,
+      "end": 162.915,
+      "dur": 2.085,
+      "sub": "and what they searched last night.",
+      "spec": "scene:g29_4.jpg",
+      "seg": 23
+    },
+    {
+      "start": 162.915,
+      "end": 167.03,
+      "dur": 4.115,
+      "sub": "Of course, sometimes you swear neither of you searched for the product at all.",
+      "spec": "scene:g13_3.jpg",
+      "seg": 24
+    },
+    {
+      "start": 167.03,
+      "end": 169.995,
+      "dur": 2.965,
+      "sub": "That's where the quieter layer of tracking takes over.",
+      "spec": "scene:g13_4.jpg",
+      "seg": 24
+    },
+    {
+      "start": 169.995,
+      "end": 175.35,
+      "dur": 5.355,
+      "sub": "Almost every major website and shopping app contains tiny invisible pieces of tracking code\u2014",
+      "spec": "scene:g18_1.jpg",
+      "seg": 25
+    },
+    {
+      "start": 175.35,
+      "end": 178.445,
+      "dur": 3.095,
+      "sub": "often called pixels or embedded trackers.",
+      "spec": "scene:g14_1.jpg",
+      "seg": 25
+    },
+    {
+      "start": 178.445,
+      "end": 180.63,
+      "dur": 2.185,
+      "sub": "They follow which pages you visit,",
+      "spec": "scene:g14_2.jpg",
+      "seg": 26
+    },
+    {
+      "start": 180.63,
+      "end": 181.89,
+      "dur": 1.26,
+      "sub": "what you hover over,",
+      "spec": "scene:g14_3.jpg",
+      "seg": 26
+    },
+    {
+      "start": 181.89,
+      "end": 183.73,
+      "dur": 1.84,
+      "sub": "and what you abandon in a cart,",
+      "spec": "scene:g14_4.jpg",
+      "seg": 26
+    },
+    {
+      "start": 183.73,
+      "end": 184.75,
+      "dur": 1.02,
+      "sub": "tying your phone and laptop",
+      "spec": "scene:g30_1.jpg",
+      "seg": 26
+    },
+    {
+      "start": 184.75,
+      "end": 187.865,
+      "dur": 3.115,
+      "sub": "back to one anonymous advertising ID.",
+      "spec": "scene:g15_1.jpg",
+      "seg": 26
+    },
+    {
+      "start": 187.865,
+      "end": 189.59,
+      "dur": 1.725,
+      "sub": "Even without clicking a single link,",
+      "spec": "scene:g18_2.jpg",
+      "seg": 27
+    },
+    {
+      "start": 189.59,
+      "end": 191.39,
+      "dur": 1.8,
+      "sub": "apps measure dwell time:",
+      "spec": "scene:g15_2.jpg",
+      "seg": 27
+    },
+    {
+      "start": 191.39,
+      "end": 193.85,
+      "dur": 2.46,
+      "sub": "how many tenths of a second your thumb slows down",
+      "spec": "scene:g15_3.jpg",
+      "seg": 27
+    },
+    {
+      "start": 193.85,
+      "end": 197.715,
+      "dur": 3.865,
+      "sub": "as you scroll past a video of someone pouring latte art.",
+      "spec": "scene:g30_2.jpg",
+      "seg": 27
+    },
+    {
+      "start": 197.715,
+      "end": 199.81,
+      "dur": 2.095,
+      "sub": "You forget you paused for two seconds.",
+      "spec": "host:04_pose_eureka_point_up.png",
+      "seg": 28
+    },
+    {
+      "start": 199.81,
+      "end": 201.605,
+      "dur": 1.795,
+      "sub": "The algorithm writes it down.",
+      "spec": "scene:g15_4.jpg",
+      "seg": 28
+    },
+    {
+      "start": 201.605,
+      "end": 205.29,
+      "dur": 3.685,
+      "sub": "On top of that, offline data brokers legally buy and merge",
+      "spec": "scene:g16_1.jpg",
+      "seg": 29
+    },
+    {
+      "start": 205.29,
+      "end": 206.89,
+      "dur": 1.6,
+      "sub": "loyalty card records,",
+      "spec": "scene:g16_2.jpg",
+      "seg": 29
+    },
+    {
+      "start": 206.89,
+      "end": 208.07,
+      "dur": 1.18,
+      "sub": "store receipts,",
+      "spec": "scene:g16_3.jpg",
+      "seg": 29
+    },
+    {
+      "start": 208.07,
+      "end": 209.57,
+      "dur": 1.5,
+      "sub": "neighborhood buying trends,",
+      "spec": "scene:g16_4.jpg",
+      "seg": 29
+    },
+    {
+      "start": 209.57,
+      "end": 211.075,
+      "dur": 1.505,
+      "sub": "and seasonal patterns.",
+      "spec": "scene:g17_1.jpg",
+      "seg": 29
+    },
+    {
+      "start": 211.075,
+      "end": 213.59,
+      "dur": 2.515,
+      "sub": "Put enough of those tiny signals together,",
+      "spec": "scene:g30_3.jpg",
+      "seg": 30
+    },
+    {
+      "start": 213.59,
+      "end": 217.19,
+      "dur": 3.6,
+      "sub": "and an ad engine doesn't need to wait until you search for something.",
+      "spec": "scene:g17_2.jpg",
+      "seg": 30
+    },
+    {
+      "start": 217.19,
+      "end": 221.77,
+      "dur": 4.58,
+      "sub": "By comparing you to millions of people with similar ages, cities, routines,",
+      "spec": "scene:g17_3.jpg",
+      "seg": 31
+    },
+    {
+      "start": 221.77,
+      "end": 223.11,
+      "dur": 1.34,
+      "sub": "and browsing habits,",
+      "spec": "scene:g18_3.jpg",
+      "seg": 31
+    },
+    {
+      "start": 223.11,
+      "end": 225.65,
+      "dur": 2.54,
+      "sub": "it can predict what you're about to get interested in\u2014",
+      "spec": "scene:g30_4.jpg",
+      "seg": 31
+    },
+    {
+      "start": 225.65,
+      "end": 228.17,
+      "dur": 2.52,
+      "sub": "sometimes days before you say it out loud.",
+      "spec": "scene:g17_4.jpg",
+      "seg": 31
+    },
+    {
+      "start": 228.17,
+      "end": 230.01,
+      "dur": 1.84,
+      "sub": "All of that data turns into an ad",
+      "spec": "scene:g21_3.jpg",
+      "seg": 32
+    },
+    {
+      "start": 230.01,
+      "end": 231.815,
+      "dur": 1.805,
+      "sub": "faster than you can blink.",
+      "spec": "scene:g18_4.jpg",
+      "seg": 32
+    },
+    {
+      "start": 231.815,
+      "end": 234.51,
+      "dur": 2.695,
+      "sub": "The instant you open an app or load a webpage,",
+      "spec": "scene:g19_1.jpg",
+      "seg": 33
+    },
+    {
+      "start": 234.51,
+      "end": 240.38,
+      "dur": 5.87,
+      "sub": "a silent automated marketplace kicks off behind the screen. It's called Real-Time Bidding.",
+      "spec": "scene:g19_2.jpg",
+      "seg": 33
+    },
+    {
+      "start": 240.38,
+      "end": 244.39,
+      "dur": 4.01,
+      "sub": "Before the page even finishes appearing, your advertising profile\u2014",
+      "spec": "scene:g19_3.jpg",
+      "seg": 34
+    },
+    {
+      "start": 244.39,
+      "end": 248.23,
+      "dur": 3.84,
+      "sub": "your rough location, recent browsing trails, dwell signals,",
+      "spec": "scene:g00_4.jpg",
+      "seg": 34
+    },
+    {
+      "start": 248.23,
+      "end": 250.61,
+      "dur": 2.38,
+      "sub": "and nearby friend or household clusters\u2014",
+      "spec": "scene:g20_1.jpg",
+      "seg": 34
+    },
+    {
+      "start": 250.61,
+      "end": 254.82,
+      "dur": 4.21,
+      "sub": "gets broadcast to hundreds of automated ad buyers at once.",
+      "spec": "scene:g19_4.jpg",
+      "seg": 34
+    },
+    {
+      "start": 254.82,
+      "end": 257.27,
+      "dur": 2.45,
+      "sub": "Each buyer's software checks your profile,",
+      "spec": "scene:g20_2.jpg",
+      "seg": 35
+    },
+    {
+      "start": 257.27,
+      "end": 259.67,
+      "dur": 2.4,
+      "sub": "calculates what your attention is worth right now,",
+      "spec": "scene:g31_2.jpg",
+      "seg": 35
+    },
+    {
+      "start": 259.67,
+      "end": 261.51,
+      "dur": 1.84,
+      "sub": "and fires back a bid.",
+      "spec": "scene:g20_3.jpg",
+      "seg": 35
+    },
+    {
+      "start": 261.51,
+      "end": 263.15,
+      "dur": 1.64,
+      "sub": "The highest bidder wins,",
+      "spec": "scene:g31_3.jpg",
+      "seg": 35
+    },
+    {
+      "start": 263.15,
+      "end": 265.315,
+      "dur": 2.165,
+      "sub": "and their ad drops into your feed.",
+      "spec": "scene:g20_4.jpg",
+      "seg": 35
+    },
+    {
+      "start": 265.315,
+      "end": 266.51,
+      "dur": 1.195,
+      "sub": "A human eye blink takes",
+      "spec": "scene:g31_4.jpg",
+      "seg": 36
+    },
+    {
+      "start": 266.51,
+      "end": 268.33,
+      "dur": 1.82,
+      "sub": "about three hundred milliseconds.",
+      "spec": "scene:g21_2.jpg",
+      "seg": 36
+    },
+    {
+      "start": 268.33,
+      "end": 269.69,
+      "dur": 1.36,
+      "sub": "That entire global auction\u2014",
+      "spec": "scene:g21_4.jpg",
+      "seg": 36
+    },
+    {
+      "start": 269.69,
+      "end": 271.61,
+      "dur": 1.92,
+      "sub": "from page tap to winning ad\u2014",
+      "spec": "scene:g21_1.jpg",
+      "seg": 36
+    },
+    {
+      "start": 271.61,
+      "end": 274.745,
+      "dur": 3.135,
+      "sub": "finishes in under a hundred milliseconds.",
+      "spec": "scene:g31_1.jpg",
+      "seg": 36
+    },
+    {
+      "start": 274.745,
+      "end": 278.81,
+      "dur": 4.065,
+      "sub": "There's one last piece of the puzzle, and it doesn't live in a server farm.",
+      "spec": "scene:g22_1.jpg",
+      "seg": 37
+    },
+    {
+      "start": 278.81,
+      "end": 280.95,
+      "dur": 2.14,
+      "sub": "It lives in your own attention.",
+      "spec": "scene:g24_4.jpg",
+      "seg": 37
+    },
+    {
+      "start": 280.95,
+      "end": 285.45,
+      "dur": 4.5,
+      "sub": "Every week, you scroll past hundreds\u2014sometimes thousands\u2014of targeted ads.",
+      "spec": "scene:g22_2.jpg",
+      "seg": 38
+    },
+    {
+      "start": 285.45,
+      "end": 287.11,
+      "dur": 1.66,
+      "sub": "You ignore nearly all of them.",
+      "spec": "scene:g32_1.jpg",
+      "seg": 38
+    },
+    {
+      "start": 287.11,
+      "end": 292.27,
+      "dur": 5.16,
+      "sub": "Your eyes glide right over mattresses, sneakers, kitchen gadgets, and travel bags",
+      "spec": "scene:g22_3.jpg",
+      "seg": 38
+    },
+    {
+      "start": 292.27,
+      "end": 294.55,
+      "dur": 2.28,
+      "sub": "without storing a single memory.",
+      "spec": "scene:g22_4.jpg",
+      "seg": 38
+    },
+    {
+      "start": 294.55,
+      "end": 298.45,
+      "dur": 3.9,
+      "sub": "That espresso machine might have already flashed across your screen on Tuesday,",
+      "spec": "scene:g23_1.jpg",
+      "seg": 39
+    },
+    {
+      "start": 298.45,
+      "end": 300.22,
+      "dur": 1.77,
+      "sub": "completely unnoticed.",
+      "spec": "scene:g32_2.jpg",
+      "seg": 39
+    },
+    {
+      "start": 300.22,
+      "end": 304.17,
+      "dur": 3.95,
+      "sub": "Then on Friday, your friend mentions espresso machines over coffee.",
+      "spec": "scene:g23_2.jpg",
+      "seg": 40
+    },
+    {
+      "start": 304.17,
+      "end": 308.19,
+      "dur": 4.02,
+      "sub": "Suddenly, your brain flags that object as relevant.",
+      "spec": "scene:g23_3.jpg",
+      "seg": 40
+    },
+    {
+      "start": 308.19,
+      "end": 310.97,
+      "dur": 2.78,
+      "sub": "Psychologists call this the frequency illusion:",
+      "spec": "scene:g32_3.jpg",
+      "seg": 41
+    },
+    {
+      "start": 310.97,
+      "end": 314.59,
+      "dur": 3.62,
+      "sub": "once something enters your awareness, you start spotting it everywhere\u2014",
+      "spec": "scene:g23_4.jpg",
+      "seg": 41
+    },
+    {
+      "start": 314.59,
+      "end": 318.605,
+      "dur": 4.015,
+      "sub": "even though it was already showing up at the exact same rate.",
+      "spec": "scene:g24_3.jpg",
+      "seg": 41
+    },
+    {
+      "start": 318.605,
+      "end": 322.91,
+      "dur": 4.305,
+      "sub": "You vividly remember the one uncanny hit that matched your conversation.",
+      "spec": "scene:g24_1.jpg",
+      "seg": 42
+    },
+    {
+      "start": 322.91,
+      "end": 325.03,
+      "dur": 2.12,
+      "sub": "You completely forget the nine hundred and ninety-nine",
+      "spec": "scene:g24_2.jpg",
+      "seg": 42
+    },
+    {
+      "start": 325.03,
+      "end": 327.35,
+      "dur": 2.32,
+      "sub": "random ads that missed.",
+      "spec": "scene:g32_4.jpg",
+      "seg": 42
+    },
+    {
+      "start": 327.35,
+      "end": 329.57,
+      "dur": 2.22,
+      "sub": "So the next time you mention a pair of boots,",
+      "spec": "scene:g25_1.jpg",
+      "seg": 43
+    },
+    {
+      "start": 329.57,
+      "end": 330.41,
+      "dur": 0.84,
+      "sub": "a hotel,",
+      "spec": "scene:g25_2.jpg",
+      "seg": 43
+    },
+    {
+      "start": 330.41,
+      "end": 332.69,
+      "dur": 2.28,
+      "sub": "or an espresso machine to a friend\u2014",
+      "spec": "scene:g25_3.jpg",
+      "seg": 43
+    },
+    {
+      "start": 332.69,
+      "end": 335.53,
+      "dur": 2.84,
+      "sub": "and watch it appear on your screen a few minutes later\u2014",
+      "spec": "scene:g33_1.jpg",
+      "seg": 43
+    },
+    {
+      "start": 335.53,
+      "end": 338.735,
+      "dur": 3.205,
+      "sub": "you probably don't have a secret wiretap in your pocket.",
+      "spec": "scene:g25_4.jpg",
+      "seg": 43
+    },
+    {
+      "start": 338.735,
+      "end": 341.07,
+      "dur": 2.335,
+      "sub": "What's happening is both less dramatic",
+      "spec": "scene:g33_3.jpg",
+      "seg": 44
+    },
+    {
+      "start": 341.07,
+      "end": 343.07,
+      "dur": 2.0,
+      "sub": "and far more revealing.",
+      "spec": "scene:g33_2.jpg",
+      "seg": 44
+    },
+    {
+      "start": 343.07,
+      "end": 348.69,
+      "dur": 5.62,
+      "sub": "Ad networks don't need to listen to your conversations, because they've already mapped who sits across from you,",
+      "spec": "scene:g26_1.jpg",
+      "seg": 45
+    },
+    {
+      "start": 348.69,
+      "end": 349.71,
+      "dur": 1.02,
+      "sub": "where you go,",
+      "spec": "scene:g26_2.jpg",
+      "seg": 45
+    },
+    {
+      "start": 349.71,
+      "end": 352.09,
+      "dur": 2.38,
+      "sub": "what slows your thumb down for two seconds,",
+      "spec": "scene:g26_3.jpg",
+      "seg": 45
+    },
+    {
+      "start": 352.09,
+      "end": 355.08,
+      "dur": 2.99,
+      "sub": "and what people just like you tend to buy next.",
+      "spec": "scene:g26_4.jpg",
+      "seg": 45
+    },
+    {
+      "start": 355.08,
+      "end": 356.47,
+      "dur": 1.39,
+      "sub": "They don't have to hear what you say\u2014",
+      "spec": "scene:g33_4.jpg",
+      "seg": 46
+    },
+    {
+      "start": 356.47,
+      "end": 359.59,
+      "dur": 3.12,
+      "sub": "when your everyday footprints already say it for you.",
+      "spec": "scene:g27_1.jpg",
+      "seg": 46
+    },
+    {
+      "start": 359.59,
+      "end": 360.74,
+      "dur": 1.15,
+      "sub": "",
+      "spec": "scene:g27_2.jpg",
+      "seg": 47
+    },
+    {
+      "start": 360.74,
+      "end": 361.84,
+      "dur": 1.1,
+      "sub": "",
+      "spec": "scene:g27_3.jpg",
+      "seg": 47
+    },
+    {
+      "start": 361.84,
+      "end": 363.14,
+      "dur": 1.3,
+      "sub": "",
+      "spec": "scene:g27_4.jpg",
+      "seg": 47
+    }
+  ],
+  "sfx": [
+    {
+      "time": 0.98,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 0.48,
+      "reason": "Comedic snap as Sticky-Note Exec catches phone playing innocent"
+    },
+    {
+      "time": 2.28,
+      "file": "96_crowd_murmur_cafe.mp3",
+      "tier": "t3",
+      "trim_start": 0.15,
+      "max_dur": 5.1,
+      "reason": "Subtle -37dBFS warm coffee shop chatter under cafe story"
+    },
+    {
+      "time": 5.7,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Crisp smartphone notification ding as espresso ad pops up"
+    },
+    {
+      "time": 8.12,
+      "file": "120_glass_set_on_table.mp3",
+      "tier": "t1",
+      "trim_start": 0.44,
+      "max_dur": 0.48,
+      "reason": "Soft ceramic coffee cup resting on wooden cafe table"
+    },
+    {
+      "time": 14.46,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "ON SALE! espresso machine ad popping up on phone feed"
+    },
+    {
+      "time": 18.95,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Bold red X slamming across microphone NO MIC NEEDED"
+    },
+    {
+      "time": 20.31,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.72,
+      "reason": "Glowing cyan Wi-Fi and GPS HIDDEN SIGNALS arc between phones"
+    },
+    {
+      "time": 21.67,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act II chapter transition to SIMPLE ENGINEERING phone blueprint"
+    },
+    {
+      "time": 29.17,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.25,
+      "max_dur": 0.5,
+      "reason": "Heavy stack of red MASSIVE AUDIO FILES folders slamming down"
+    },
+    {
+      "time": 32.205,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t1",
+      "trim_start": 0.13,
+      "max_dur": 0.65,
+      "reason": "Power-down drain sweep as smartphone battery hits red 5%"
+    },
+    {
+      "time": 39.32,
+      "file": "102_digital_watch_beep.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Crisp indicator alert beep as green status-bar mic dot lights up"
+    },
+    {
+      "time": 44.24,
+      "file": "103_computer_data_process.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Telemetry data stream blips on researcher NETWORK TRAFFIC laptop"
+    },
+    {
+      "time": 46.155,
+      "file": "52_paper_slide.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Research study chapter card revealing NORTHEASTERN 2018 campus"
+    },
+    {
+      "time": 52.0,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Precision lab snap as row of test Android phones powers on"
+    },
+    {
+      "time": 57.8,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Red microphone badge pop highlighting 9,000+ MIC ACCESS apps"
+    },
+    {
+      "time": 62.6,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Magnifying glass scanning cyan binary stream EVERY DATA STREAM"
+    },
+    {
+      "time": 65.435,
+      "file": "106_sonar_satellite_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Green radar sweep ping scanning for SECRET AUDIO?"
+    },
+    {
+      "time": 72.065,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.6,
+      "reason": "Clean positive chime for ZERO FOUND checkmark display"
+    },
+    {
+      "time": 74.495,
+      "file": "17_camera_shutter.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.42,
+      "reason": "Camera flash shutter snap on cheeky SCREEN RECORDING app icon"
+    },
+    {
+      "time": 78.25,
+      "file": "09_page_flip.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Screenshots slipping into outgoing mail PRIVACY LEAKS ARE REAL"
+    },
+    {
+      "time": 80.51,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Bold red X over vintage reel-to-reel tape NOT A WIRETAP"
+    },
+    {
+      "time": 83.835,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t1",
+      "trim_start": 0.19,
+      "max_dur": 0.45,
+      "reason": "Puzzled Sticky-Note Exec wondering THEN HOW?!"
+    },
+    {
+      "time": 86.45,
+      "file": "133_tympani_bing_reveal.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.2,
+      "max_dur": 0.7,
+      "reason": "Dramatic intrigue reveal on glowing HOW IT KNOWS espresso hologram"
+    },
+    {
+      "time": 90.935,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act III chapter transition to OUT OF THIN AIR? thought cloud"
+    },
+    {
+      "time": 93.43,
+      "file": "122_glass_toast_clink.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Friendly coffee cups clinking in @CAFE photo between two friends"
+    },
+    {
+      "time": 102.74,
+      "file": "10_keyboard_type.mp3",
+      "tier": "t1",
+      "trim_start": 0.27,
+      "max_dur": 1.05,
+      "reason": "Late-night 11:42 PM typing and browsing 5-star espresso reviews"
+    },
+    {
+      "time": 106.46,
+      "file": "meme_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.07,
+      "max_dur": 0.3,
+      "reason": "Sharp mouse click pressing orange ADD TO CART espresso button"
+    },
+    {
+      "time": 109.535,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.14,
+      "max_dur": 0.6,
+      "reason": "Split-screen reveal ding 0 SEARCHES vs FRIEND: SEARCHED IT!"
+    },
+    {
+      "time": 111.12,
+      "file": "96_crowd_murmur_cafe.mp3",
+      "tier": "t3",
+      "trim_start": 0.15,
+      "max_dur": 6.2,
+      "reason": "Subtle -37dBFS cafe table ambience as phones sit side by side"
+    },
+    {
+      "time": 116.82,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.72,
+      "reason": "Glowing cyan SAME IP ADDRESS 192.0.2.1 link across both phones"
+    },
+    {
+      "time": 120.155,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Twin red map pins pinging SAME GPS coordinates at the cafe"
+    },
+    {
+      "time": 127.93,
+      "file": "17_camera_shutter.mp3",
+      "tier": "t1",
+      "trim_start": 0.07,
+      "max_dur": 0.38,
+      "reason": "Polaroid shutter snap for TAGGED PHOTOS location pins"
+    },
+    {
+      "time": 129.34,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.48,
+      "reason": "Message notification ping between phones MUTUAL MESSAGES"
+    },
+    {
+      "time": 130.685,
+      "file": "103_computer_data_process.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Glowing cyan IDENTITY GRAPH network connecting homes and phones"
+    },
+    {
+      "time": 139.24,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t1",
+      "trim_start": 0.36,
+      "max_dur": 0.9,
+      "reason": "Analog wall clock ticking steadily above HOUR TOGETHER cafe table"
+    },
+    {
+      "time": 143.78,
+      "file": "106_sonar_satellite_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Cyan Wi-Fi proximity ring enclosing both stickmen at cafe table"
+    },
+    {
+      "time": 147.16,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Robot slapping bold red X onto COINCIDENCE? card"
+    },
+    {
+      "time": 149.75,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Robot thought cloud popping up SHARED TASTES coffee friends"
+    },
+    {
+      "time": 153.31,
+      "file": "02_whoosh_card.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.48,
+      "reason": "Espresso ad card whooshing from friend phone AD SPILLOVER!"
+    },
+    {
+      "time": 161.08,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.6,
+      "reason": "Clean resolution chime bridging FRIEND'S SEARCH to YOUR FEED"
+    },
+    {
+      "time": 162.935,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act IV chapter transition to NEITHER OF US SEARCHED! oath pose"
+    },
+    {
+      "time": 167.48,
+      "file": "119_deadbolt_lock_snap.mp3",
+      "tier": "t1",
+      "trim_start": 0.13,
+      "max_dur": 0.42,
+      "reason": "Red curtain opening to reveal hidden QUIETER TRACKING gears"
+    },
+    {
+      "time": 175.8,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Magnifying glass zooming into glowing red TRACKING PIXEL"
+    },
+    {
+      "time": 178.695,
+      "file": "32_footsteps.mp3",
+      "tier": "t1",
+      "trim_start": 0.28,
+      "max_dur": 0.85,
+      "reason": "Cyan digital footsteps trailing browser tabs PAGES VISITED"
+    },
+    {
+      "time": 182.24,
+      "file": "120_glass_set_on_table.mp3",
+      "tier": "t1",
+      "trim_start": 0.44,
+      "max_dur": 0.48,
+      "reason": "Cart resting quietly under spotlight ABANDONED CART"
+    },
+    {
+      "time": 185.2,
+      "file": "101_scanner_beep_clean.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.06,
+      "max_dur": 0.38,
+      "reason": "Barcode scanner beep locking onto ADVERTISING ID #8492 tag"
+    },
+    {
+      "time": 189.89,
+      "file": "87_stopwatch_beep.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.44,
+      "max_dur": 0.45,
+      "reason": "Stopwatch click measuring thumb slowdown DWELL TIME"
+    },
+    {
+      "time": 194.3,
+      "file": "24_coffee_pour.mp3",
+      "tier": "t1",
+      "trim_start": 0.05,
+      "max_dur": 1.05,
+      "reason": "Warm latte art milk pour playing inside vertical phone video"
+    },
+    {
+      "time": 200.01,
+      "file": "11_pencil_write.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 0.9,
+      "reason": "Robot scribbling NOTED checkmark on clipboard behind oblivious walker"
+    },
+    {
+      "time": 201.705,
+      "file": "135_factory_assembly_bed.mp3",
+      "tier": "t3",
+      "trim_start": 0.27,
+      "max_dur": 5.8,
+      "reason": "Subtle -37dBFS conveyor factory hum under DATA BROKERS merger"
+    },
+    {
+      "time": 205.64,
+      "file": "101_scanner_beep_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.06,
+      "max_dur": 0.38,
+      "reason": "Checkout red laser scanning blue LOYALTY CARD"
+    },
+    {
+      "time": 209.82,
+      "file": "09_page_flip.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Autumn calendar flipping pages for SEASONAL PATTERNS"
+    },
+    {
+      "time": 211.325,
+      "file": "125_desk_papers_shuffle.mp3",
+      "tier": "t1",
+      "trim_start": 1.75,
+      "max_dur": 0.7,
+      "reason": "Paper receipts and folders bursting out of DATA BROKER cabinet"
+    },
+    {
+      "time": 223.51,
+      "file": "86_marker_draw.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.75,
+      "reason": "Upward green prediction arrow drawing from TODAY into TOMORROW"
+    },
+    {
+      "time": 226.2,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.14,
+      "max_dur": 0.6,
+      "reason": "Sparkling crystal-ball prediction chime PREDICTED EARLY!"
+    },
+    {
+      "time": 228.19,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act V chapter transition to SEAMLESS espresso card loading"
+    },
+    {
+      "time": 230.21,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "High-speed streak across FASTER THAN A BLINK stopwatch"
+    },
+    {
+      "time": 232.265,
+      "file": "meme_click.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.3,
+      "reason": "Crisp finger TAP! launching smartphone app icon"
+    },
+    {
+      "time": 235.06,
+      "file": "88_spotlight_turn_on.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.08,
+      "max_dur": 0.75,
+      "reason": "Stage spotlight clunk opening crimson REAL-TIME BIDDING curtains"
+    },
+    {
+      "time": 241.08,
+      "file": "02_whoosh_card.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.45,
+      "reason": "Glowing YOUR PROFILE envelope rocketing out of smartphone"
+    },
+    {
+      "time": 244.74,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.72,
+      "reason": "Cyan Wi-Fi and GPS cloud telemetry streaming upward from phone"
+    },
+    {
+      "time": 250.96,
+      "file": "103_computer_data_process.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Digital broadcast fanning out across HUNDREDS OF BUYERS robot grid"
+    },
+    {
+      "time": 257.82,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Competing coffee, shoe, and travel brands firing dollar rockets"
+    },
+    {
+      "time": 259.87,
+      "file": "06_cash_register.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.06,
+      "max_dur": 0.65,
+      "reason": "Crisp cha-ching as competing robot bidders raise $0.09! paddle"
+    },
+    {
+      "time": 263.35,
+      "file": "113_go_stone_woodblock.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.4,
+      "max_dur": 0.42,
+      "reason": "Wooden auction gavel striking SOLD! beside winning espresso card"
+    },
+    {
+      "time": 266.76,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t1",
+      "trim_start": 0.19,
+      "max_dur": 0.42,
+      "reason": "Blink comparison 300 ms human eye vs < 100 ms neon gavel"
+    },
+    {
+      "time": 270.04,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Winning espresso ad parachuting cleanly down into phone feed"
+    },
+    {
+      "time": 272.06,
+      "file": "87_stopwatch_beep.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.44,
+      "max_dur": 0.45,
+      "reason": "Glowing cyan stopwatch locking sharply at 098 ms"
+    },
+    {
+      "time": 274.765,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act VI chapter transition to IN YOUR HEAD server vs brain split"
+    },
+    {
+      "time": 279.16,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.6,
+      "reason": "Four glowing THE FULL PICTURE puzzle tiles locking together"
+    },
+    {
+      "time": 285.7,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Fast upward thumb flick blurring past generic gray ad cards"
+    },
+    {
+      "time": 287.41,
+      "file": "32_footsteps.mp3",
+      "tier": "t1",
+      "trim_start": 0.28,
+      "max_dur": 0.9,
+      "reason": "Stickman strolling casually past IGNORED mattress and shoe billboards"
+    },
+    {
+      "time": 298.7,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.13,
+      "reason": "Sharp contrast switch between dim TUE gray card and glowing FRI card"
+    },
+    {
+      "time": 300.27,
+      "file": "96_crowd_murmur_cafe.mp3",
+      "tier": "t3",
+      "trim_start": 0.15,
+      "max_dur": 4.6,
+      "reason": "Subtle -37dBFS Friday cafe ambience under friends talking espresso"
+    },
+    {
+      "time": 304.62,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.14,
+      "max_dur": 0.6,
+      "reason": "Hard-hat brain worker raising glowing yellow ESPRESSO! flag"
+    },
+    {
+      "time": 311.62,
+      "file": "129_cartoon_pop_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.41,
+      "max_dur": 0.45,
+      "reason": "Pop-up espresso billboards lighting up around shocked stickman"
+    },
+    {
+      "time": 319.055,
+      "file": "88_spotlight_turn_on.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.08,
+      "max_dur": 0.7,
+      "reason": "Golden stage spotlight illuminating 1 HIT! espresso card"
+    },
+    {
+      "time": 325.28,
+      "file": "85_paper_rip.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.55,
+      "reason": "Crumpled gray ad flyers overflowing giant 999 trash bin"
+    },
+    {
+      "time": 328.05,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Hiking boots ad card popping cleanly onto smartphone screen"
+    },
+    {
+      "time": 335.98,
+      "file": "132_suction_pop_pull.mp3",
+      "tier": "t1",
+      "trim_start": 0.07,
+      "max_dur": 0.35,
+      "reason": "Laughing stickman peeling gray duct tape off mic NO WIRETAP"
+    },
+    {
+      "time": 341.37,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Cyan city blueprint lighting up everyday home, cafe, and shop paths"
+    },
+    {
+      "time": 348.94,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Map pin snapping along Home-Office-Cafe route WHERE YOU GO"
+    },
+    {
+      "time": 352.39,
+      "file": "32_footsteps.mp3",
+      "tier": "t1",
+      "trim_start": 0.28,
+      "max_dur": 0.9,
+      "reason": "Three matching shoppers walking toward glowing bags WHAT YOU BUY NEXT"
+    },
+    {
+      "time": 356.82,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.72,
+      "reason": "Glowing cyan YOUR FOOTPRINTS dissolving into floating digital data dots"
+    },
+    {
+      "time": 359.67,
+      "file": "100_calm_chime_end.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.13,
+      "max_dur": 3.2,
+      "reason": "Warm peaceful wind-chime sign-off across quiet cafe and KAIRO SPARK outro"
+    }
+  ]
+}

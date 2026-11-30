@@ -1,0 +1,292 @@
+{
+  "duration": 371.545,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 28.425,
+      "pause": 0.3,
+      "text": "Does eating at night, really cause weight gain? It's eleven forty-five at night. You're hungry, you grab a snack from the fridge, and suddenly a voice in your head whispers: don't do it\u2014after eight P.M., everything turns straight into fat. Almost everyone has heard that rule. And for years, nutritionists said it was pure myth. A calorie is a calorie, no matter what the clock says. Turns out, both sides missed half the story."
+    },
+    {
+      "id": 6,
+      "start": 28.725,
+      "end": 30.095,
+      "pause": 0.38,
+      "text": "Start with simple physics."
+    },
+    {
+      "id": 7,
+      "start": 30.475,
+      "end": 37.87,
+      "pause": 0.38,
+      "text": "Your body does not have a magical trapdoor that slams shut at eight o'clock and dumps every late-night bite straight into body fat."
+    },
+    {
+      "id": 8,
+      "start": 38.25,
+      "end": 48.08,
+      "pause": 0.36,
+      "text": "Even when you're fast asleep, your heart is still pumping, your lungs are still drawing breath, your brain is busy sorting memories, and trillions of cells are repairing tissue."
+    },
+    {
+      "id": 9,
+      "start": 48.44,
+      "end": 53.93,
+      "pause": 0.38,
+      "text": "Sleeping burns roughly forty to sixty calories every single hour\u2014just to keep the lights on."
+    },
+    {
+      "id": 10,
+      "start": 54.31,
+      "end": 66.82,
+      "pause": 0.38,
+      "text": "And your stomach doesn't clock out either. If you eat a bowl of rice at ten P.M., your digestive tract still breaks it down, absorbs the nutrients, and feeds your cells the exact same energy it would have at noon."
+    },
+    {
+      "id": 11,
+      "start": 67.2,
+      "end": 77.99,
+      "pause": 0.38,
+      "text": "In strict controlled trials where people eat the exact same total daily calories\u2014just shifted earlier or later\u2014weight loss looks remarkably similar on the scale."
+    },
+    {
+      "id": 12,
+      "start": 78.37,
+      "end": 85.095,
+      "pause": 0.44,
+      "text": "So if midnight calories aren't secretly worth double, why do late-night eaters consistently gain more weight in real life?"
+    },
+    {
+      "id": 13,
+      "start": 85.535,
+      "end": 93.56,
+      "pause": 0.36,
+      "text": "In 2022, researchers at Harvard and Brigham and Women's Hospital put that exact question under a microscope."
+    },
+    {
+      "id": 14,
+      "start": 93.92,
+      "end": 102.855,
+      "pause": 0.36,
+      "text": "They brought volunteers into a tightly controlled sleep lab\u2014same rooms, same light, same exercise, and the exact same meals down to the gram."
+    },
+    {
+      "id": 15,
+      "start": 103.215,
+      "end": 114.775,
+      "pause": 0.38,
+      "text": "The only variable was timing. One week, volunteers ate their meals on a normal daytime schedule. Another week, they ate the exact same food four hours later into the evening."
+    },
+    {
+      "id": 16,
+      "start": 115.155,
+      "end": 117.17,
+      "pause": 0.38,
+      "text": "The results were surprisingly clear."
+    },
+    {
+      "id": 17,
+      "start": 117.55,
+      "end": 124.595,
+      "pause": 0.38,
+      "text": "Eating late didn't bend the laws of thermodynamics\u2014but it nudged three quiet biological switches inside the body."
+    },
+    {
+      "id": 18,
+      "start": 124.975,
+      "end": 135.46,
+      "pause": 0.38,
+      "text": "First, late eaters woke up measurably hungrier the next morning. Their levels of leptin\u2014the hormone that tells your brain you're full\u2014dropped significantly across twenty-four hours."
+    },
+    {
+      "id": 19,
+      "start": 135.84,
+      "end": 147.91,
+      "pause": 0.38,
+      "text": "Second, they burned calories slightly slower. Digesting food takes energy\u2014called the thermic effect of food\u2014and your body simply runs that furnace a little cooler late at night than in the morning."
+    },
+    {
+      "id": 20,
+      "start": 148.29,
+      "end": 154.89,
+      "pause": 0.38,
+      "text": "Third, fat tissue biopsies showed gene pathways gently tilting away from burning fat and toward storing it."
+    },
+    {
+      "id": 21,
+      "start": 155.27,
+      "end": 161.405,
+      "pause": 0.44,
+      "text": "Not a huge overnight explosion\u2014just a quiet biological nudge, stacking up week after week."
+    },
+    {
+      "id": 22,
+      "start": 161.845,
+      "end": 164.85,
+      "pause": 0.36,
+      "text": "Still, biology is only the smaller piece of the puzzle."
+    },
+    {
+      "id": 23,
+      "start": 165.21,
+      "end": 174.295,
+      "pause": 0.38,
+      "text": "The much bigger reason late-night eating shows up on the scale has nothing to do with magic clocks\u2014and everything to do with what happens in your kitchen at eleven P.M."
+    },
+    {
+      "id": 24,
+      "start": 174.675,
+      "end": 180.855,
+      "pause": 0.38,
+      "text": "Think honestly about your last midnight snack. Was it a balanced plate of steamed broccoli and grilled chicken?"
+    },
+    {
+      "id": 25,
+      "start": 181.235,
+      "end": 182.24,
+      "pause": 0.4,
+      "text": "Probably not."
+    },
+    {
+      "id": 26,
+      "start": 182.64,
+      "end": 195.655,
+      "pause": 0.38,
+      "text": "Late at night, almost nobody snacks because they missed dinner. Those midnight bowls of noodles, chips, cookies, and ice cream are usually pure bonus calories\u2014stacked right on top of a full day's meals."
+    },
+    {
+      "id": 27,
+      "start": 196.035,
+      "end": 206.665,
+      "pause": 0.38,
+      "text": "Worse, willpower behaves like a phone battery. After twelve hours of work, decisions, and stress, the decision-making part of your brain is running on five percent."
+    },
+    {
+      "id": 28,
+      "start": 207.045,
+      "end": 219.315,
+      "pause": 0.38,
+      "text": "When you're tired, your brain stops caring about next month's health goals and reaches straight for fast sugar, salt, and fat\u2014often while staring at a glowing screen so you don't even notice half the bag disappearing."
+    },
+    {
+      "id": 29,
+      "start": 219.695,
+      "end": 229.27,
+      "pause": 0.44,
+      "text": "Eating five hundred extra calories at midnight doesn't make you gain weight because it's midnight. It makes you gain weight because you just ate five hundred extra calories."
+    },
+    {
+      "id": 30,
+      "start": 229.71,
+      "end": 235.16,
+      "pause": 0.38,
+      "text": "There's a second domino nobody talks about: what a heavy late meal does to your pillow."
+    },
+    {
+      "id": 31,
+      "start": 235.54,
+      "end": 244.92,
+      "pause": 0.38,
+      "text": "Normally, as bedtime approaches, your core body temperature drops by about one degree Celsius\u2014a signal telling your brain it's time for deep sleep."
+    },
+    {
+      "id": 32,
+      "start": 245.3,
+      "end": 253.785,
+      "pause": 0.36,
+      "text": "Drop a heavy, greasy meal into your stomach right before bed, and digestion cranks internal heat right back up while forcing blood flow to your gut."
+    },
+    {
+      "id": 33,
+      "start": 254.145,
+      "end": 261.985,
+      "pause": 0.36,
+      "text": "Lying flat too soon also makes stomach acid much more likely to creep upward, triggering heartburn or restless tossing and turning."
+    },
+    {
+      "id": 34,
+      "start": 262.345,
+      "end": 266.205,
+      "pause": 0.38,
+      "text": "Even if you still fall asleep, your deep restorative sleep gets choppier."
+    },
+    {
+      "id": 35,
+      "start": 266.585,
+      "end": 280.625,
+      "pause": 0.38,
+      "text": "And here's the sneaky chain reaction: just one rough night of broken sleep spikes your hunger hormone ghrelin the very next morning, blunts your sense of fullness, and makes high-calorie snacks look twice as tempting by three P.M."
+    },
+    {
+      "id": 36,
+      "start": 281.005,
+      "end": 287.735,
+      "pause": 0.44,
+      "text": "One heavy midnight meal doesn't just add calories tonight\u2014it quietly sabotages your appetite tomorrow."
+    },
+    {
+      "id": 37,
+      "start": 288.175,
+      "end": 292.575,
+      "pause": 0.38,
+      "text": "So does that mean you have to starve yourself if you work late or hit the gym at nine P.M.?"
+    },
+    {
+      "id": 38,
+      "start": 292.955,
+      "end": 293.76,
+      "pause": 0.38,
+      "text": "Not at all."
+    },
+    {
+      "id": 39,
+      "start": 294.14,
+      "end": 304.605,
+      "pause": 0.38,
+      "text": "If you genuinely haven't hit your daily calories, eating a late dinner won't magically betray you. Going to bed with your stomach growling can wreck your sleep just as badly as overeating."
+    },
+    {
+      "id": 40,
+      "start": 304.985,
+      "end": 319.98,
+      "pause": 0.38,
+      "text": "What researchers actually recommend is far simpler than a strict eight P.M. curfew: align most of your calories with daylight when your metabolism and insulin sensitivity peak, and aim to finish heavy meals two to three hours before bed."
+    },
+    {
+      "id": 41,
+      "start": 320.36,
+      "end": 336.835,
+      "pause": 0.44,
+      "text": "If genuine hunger hits late anyway, skip the endless bag of chips and go for something small, light, and high in protein or fiber\u2014like Greek yogurt, a handful of nuts, or a banana. Enough to quiet your stomach without keeping your digestive system working the night shift."
+    },
+    {
+      "id": 42,
+      "start": 337.275,
+      "end": 345.0,
+      "pause": 0.38,
+      "text": "So the next time the fridge light hits your face at midnight, you don't need to panic about an imaginary eight P.M. curse."
+    },
+    {
+      "id": 43,
+      "start": 345.38,
+      "end": 353.28,
+      "pause": 0.38,
+      "text": "Food doesn't suddenly turn toxic when the sun goes down. Total daily calories still drive the bus\u2014always have, always will."
+    },
+    {
+      "id": 44,
+      "start": 353.66,
+      "end": 365.345,
+      "pause": 0.4,
+      "text": "Late-night eating just makes it much easier to accidentally step on the gas: a slightly slower internal furnace, choppier sleep, tired decision-making, and a kitchen full of easy snacks."
+    },
+    {
+      "id": 45,
+      "start": 365.745,
+      "end": 371.245,
+      "pause": 0.3,
+      "text": "It's not the clock on the wall that changes the food. It's what the late hour quietly changes in you."
+    }
+  ]
+}

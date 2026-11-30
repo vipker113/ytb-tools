@@ -1,0 +1,299 @@
+{
+  "duration": 359.59,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 21.35,
+      "pause": 0.04,
+      "text": "Is your phone really listening to you? Ever mention something random to a friend, and ten minutes later it pops up in your feed as an ad? Your phone stayed face down on the coffee table\u2014you never searched a single word. You scroll three posts, and there's that exact espresso machine, on sale. Most of us blame the microphone. Turns out, your phone didn't need to hear a word."
+    },
+    {
+      "id": 6,
+      "start": 21.39,
+      "end": 23.34,
+      "pause": 0.2,
+      "text": "Start with simple engineering."
+    },
+    {
+      "id": 7,
+      "start": 23.54,
+      "end": 31.575,
+      "pause": 0.18,
+      "text": "If major apps were quietly recording and uploading conversations from billions of phones all day, it would be almost impossible to hide."
+    },
+    {
+      "id": 8,
+      "start": 31.755,
+      "end": 45.855,
+      "pause": 0.2,
+      "text": "Constant audio recording drains batteries, burns noticeable amounts of mobile data, triggers the microphone indicator dots built into modern phones, and leaves a giant trail for any security researcher watching network traffic."
+    },
+    {
+      "id": 9,
+      "start": 46.055,
+      "end": 51.47,
+      "pause": 0.18,
+      "text": "In 2018, computer scientists at Northeastern University decided to check anyway."
+    },
+    {
+      "id": 10,
+      "start": 51.65,
+      "end": 64.805,
+      "pause": 0.18,
+      "text": "They built an automated testing system and monitored more than seventeen thousand popular Android apps\u2014including over nine thousand that already had microphone permission\u2014watching every stream of data leaving the phones."
+    },
+    {
+      "id": 11,
+      "start": 64.985,
+      "end": 71.695,
+      "pause": 0.22,
+      "text": "They looked specifically for apps secretly recording background conversations and sending audio to advertisers."
+    },
+    {
+      "id": 12,
+      "start": 71.915,
+      "end": 73.705,
+      "pause": 0.24,
+      "text": "They found zero\u2014not one."
+    },
+    {
+      "id": 13,
+      "start": 73.945,
+      "end": 83.035,
+      "pause": 0.2,
+      "text": "They did catch a handful of apps quietly recording people's screens without telling them, so privacy leaks are very real\u2014just not the microphone wiretap everyone suspects."
+    },
+    {
+      "id": 14,
+      "start": 83.235,
+      "end": 90.615,
+      "pause": 0.3,
+      "text": "So if your phone isn't eavesdropping through the mic, how does an ad for your exact conversation land on your screen ten minutes later?"
+    },
+    {
+      "id": 15,
+      "start": 90.915,
+      "end": 94.84,
+      "pause": 0.18,
+      "text": "Pause and think about how that espresso machine even entered the conversation."
+    },
+    {
+      "id": 16,
+      "start": 95.02,
+      "end": 108.905,
+      "pause": 0.18,
+      "text": "Topics rarely drop out of thin air. If your friend brought up a specific model at coffee, there's a good chance they were already looking at it\u2014googling reviews the night before, watching a short clip about it, or leaving it sitting in an online shopping cart."
+    },
+    {
+      "id": 17,
+      "start": 109.085,
+      "end": 110.85,
+      "pause": 0.22,
+      "text": "You never searched for it\u2014they did."
+    },
+    {
+      "id": 18,
+      "start": 111.07,
+      "end": 119.525,
+      "pause": 0.18,
+      "text": "Now look at the table between you. Both of your phones are connected to the same coffee shop Wi-Fi, sharing the exact same public IP address."
+    },
+    {
+      "id": 19,
+      "start": 119.705,
+      "end": 129.955,
+      "pause": 0.18,
+      "text": "Both phones are reporting nearly identical GPS coordinates. And you're probably already linked in app databases through saved contacts, tagged photos, and mutual messages."
+    },
+    {
+      "id": 20,
+      "start": 130.135,
+      "end": 141.0,
+      "pause": 0.18,
+      "text": "Ad networks spend billions maintaining massive identity graphs\u2014giant maps linking devices that live in the same home, work in the same office, or sit next to each other for an hour."
+    },
+    {
+      "id": 21,
+      "start": 141.18,
+      "end": 149.22,
+      "pause": 0.18,
+      "text": "When one phone shows strong buying interest and spends an afternoon beside a second phone, the algorithm doesn't treat it as a coincidence."
+    },
+    {
+      "id": 22,
+      "start": 149.4,
+      "end": 155.69,
+      "pause": 0.2,
+      "text": "It assumes you share tastes or might be shopping for the same thing\u2014so it pushes that product onto your feed too."
+    },
+    {
+      "id": 23,
+      "start": 155.89,
+      "end": 162.615,
+      "pause": 0.3,
+      "text": "Your phone didn't hear your friend mention the espresso machine. It just knew who you were sitting with\u2014and what they searched last night."
+    },
+    {
+      "id": 24,
+      "start": 162.915,
+      "end": 169.815,
+      "pause": 0.18,
+      "text": "Of course, sometimes you swear neither of you searched for the product at all. That's where the quieter layer of tracking takes over."
+    },
+    {
+      "id": 25,
+      "start": 169.995,
+      "end": 178.265,
+      "pause": 0.18,
+      "text": "Almost every major website and shopping app contains tiny invisible pieces of tracking code\u2014often called pixels or embedded trackers."
+    },
+    {
+      "id": 26,
+      "start": 178.445,
+      "end": 187.685,
+      "pause": 0.18,
+      "text": "They follow which pages you visit, what you hover over, and what you abandon in a cart, tying your phone and laptop back to one anonymous advertising ID."
+    },
+    {
+      "id": 27,
+      "start": 187.865,
+      "end": 197.535,
+      "pause": 0.18,
+      "text": "Even without clicking a single link, apps measure dwell time: how many tenths of a second your thumb slows down as you scroll past a video of someone pouring latte art."
+    },
+    {
+      "id": 28,
+      "start": 197.715,
+      "end": 201.405,
+      "pause": 0.2,
+      "text": "You forget you paused for two seconds. The algorithm writes it down."
+    },
+    {
+      "id": 29,
+      "start": 201.605,
+      "end": 210.895,
+      "pause": 0.18,
+      "text": "On top of that, offline data brokers legally buy and merge loyalty card records, store receipts, neighborhood buying trends, and seasonal patterns."
+    },
+    {
+      "id": 30,
+      "start": 211.075,
+      "end": 217.01,
+      "pause": 0.18,
+      "text": "Put enough of those tiny signals together, and an ad engine doesn't need to wait until you search for something."
+    },
+    {
+      "id": 31,
+      "start": 217.19,
+      "end": 227.87,
+      "pause": 0.3,
+      "text": "By comparing you to millions of people with similar ages, cities, routines, and browsing habits, it can predict what you're about to get interested in\u2014sometimes days before you say it out loud."
+    },
+    {
+      "id": 32,
+      "start": 228.17,
+      "end": 231.635,
+      "pause": 0.18,
+      "text": "All of that data turns into an ad faster than you can blink."
+    },
+    {
+      "id": 33,
+      "start": 231.815,
+      "end": 240.2,
+      "pause": 0.18,
+      "text": "The instant you open an app or load a webpage, a silent automated marketplace kicks off behind the screen. It's called Real-Time Bidding."
+    },
+    {
+      "id": 34,
+      "start": 240.38,
+      "end": 254.64,
+      "pause": 0.18,
+      "text": "Before the page even finishes appearing, your advertising profile\u2014your rough location, recent browsing trails, dwell signals, and nearby friend or household clusters\u2014gets broadcast to hundreds of automated ad buyers at once."
+    },
+    {
+      "id": 35,
+      "start": 254.82,
+      "end": 265.135,
+      "pause": 0.18,
+      "text": "Each buyer's software checks your profile, calculates what your attention is worth right now, and fires back a bid. The highest bidder wins, and their ad drops into your feed."
+    },
+    {
+      "id": 36,
+      "start": 265.315,
+      "end": 274.445,
+      "pause": 0.3,
+      "text": "A human eye blink takes about three hundred milliseconds. That entire global auction\u2014from page tap to winning ad\u2014finishes in under a hundred milliseconds."
+    },
+    {
+      "id": 37,
+      "start": 274.745,
+      "end": 280.77,
+      "pause": 0.18,
+      "text": "There's one last piece of the puzzle, and it doesn't live in a server farm. It lives in your own attention."
+    },
+    {
+      "id": 38,
+      "start": 280.95,
+      "end": 294.37,
+      "pause": 0.18,
+      "text": "Every week, you scroll past hundreds\u2014sometimes thousands\u2014of targeted ads. You ignore nearly all of them. Your eyes glide right over mattresses, sneakers, kitchen gadgets, and travel bags without storing a single memory."
+    },
+    {
+      "id": 39,
+      "start": 294.55,
+      "end": 300.04,
+      "pause": 0.18,
+      "text": "That espresso machine might have already flashed across your screen on Tuesday, completely unnoticed."
+    },
+    {
+      "id": 40,
+      "start": 300.22,
+      "end": 308.01,
+      "pause": 0.18,
+      "text": "Then on Friday, your friend mentions espresso machines over coffee. Suddenly, your brain flags that object as relevant."
+    },
+    {
+      "id": 41,
+      "start": 308.19,
+      "end": 318.425,
+      "pause": 0.18,
+      "text": "Psychologists call this the frequency illusion: once something enters your awareness, you start spotting it everywhere\u2014even though it was already showing up at the exact same rate."
+    },
+    {
+      "id": 42,
+      "start": 318.605,
+      "end": 327.05,
+      "pause": 0.3,
+      "text": "You vividly remember the one uncanny hit that matched your conversation. You completely forget the nine hundred and ninety-nine random ads that missed."
+    },
+    {
+      "id": 43,
+      "start": 327.35,
+      "end": 338.555,
+      "pause": 0.18,
+      "text": "So the next time you mention a pair of boots, a hotel, or an espresso machine to a friend\u2014and watch it appear on your screen a few minutes later\u2014you probably don't have a secret wiretap in your pocket."
+    },
+    {
+      "id": 44,
+      "start": 338.735,
+      "end": 342.87,
+      "pause": 0.2,
+      "text": "What's happening is both less dramatic and far more revealing."
+    },
+    {
+      "id": 45,
+      "start": 343.07,
+      "end": 354.88,
+      "pause": 0.2,
+      "text": "Ad networks don't need to listen to your conversations, because they've already mapped who sits across from you, where you go, what slows your thumb down for two seconds, and what people just like you tend to buy next."
+    },
+    {
+      "id": 46,
+      "start": 355.08,
+      "end": 359.31,
+      "pause": 0.28,
+      "text": "They don't have to hear what you say\u2014when your everyday footprints already say it for you."
+    }
+  ]
+}

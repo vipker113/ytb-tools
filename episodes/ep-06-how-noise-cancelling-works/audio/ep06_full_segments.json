@@ -1,0 +1,313 @@
+{
+  "duration": 358.78,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.02,
+      "end": 2.2,
+      "pause": 0.18,
+      "text": "You're sitting on a roaring airplane."
+    },
+    {
+      "id": 2,
+      "start": 2.38,
+      "end": 7.925,
+      "pause": 0.2,
+      "text": "You put on a pair of headphones, press one tiny button, and suddenly\u2014the jet engines vanish."
+    },
+    {
+      "id": 3,
+      "start": 8.125,
+      "end": 11.135,
+      "pause": 0.22,
+      "text": "Not muffled, not turned down\u2014almost completely gone."
+    },
+    {
+      "id": 4,
+      "start": 11.355,
+      "end": 12.525,
+      "pause": 0.2,
+      "text": "But here's the strange part."
+    },
+    {
+      "id": 5,
+      "start": 12.725,
+      "end": 15.225,
+      "pause": 0.2,
+      "text": "Your headphones aren't just blocking the noise out."
+    },
+    {
+      "id": 6,
+      "start": 15.425,
+      "end": 25.635,
+      "pause": 0.18,
+      "text": "To give you silence, they're actually pumping more noise straight into your ears\u2014built from real-time mirror waves that cancel the outside world mid-air."
+    },
+    {
+      "id": 7,
+      "start": 25.815,
+      "end": 34.115,
+      "pause": 0.3,
+      "text": "And once you see how that trick works, you'll also understand why your headphones can erase a jet engine, yet still can't mute the guy talking next to you."
+    },
+    {
+      "id": 8,
+      "start": 34.415,
+      "end": 38.48,
+      "pause": 0.18,
+      "text": "To erase a sound, you first have to picture what sound actually is."
+    },
+    {
+      "id": 9,
+      "start": 38.66,
+      "end": 47.12,
+      "pause": 0.18,
+      "text": "Sound isn't an invisible cloud floating around you. It's just air getting shoved back and forth in ripples\u2014like waves rolling across a pond."
+    },
+    {
+      "id": 10,
+      "start": 47.3,
+      "end": 56.255,
+      "pause": 0.18,
+      "text": "Every ripple has a high crest pushing air inward, followed by a low valley pulling air back out. When those ripples hit your eardrum, your brain hears a sound."
+    },
+    {
+      "id": 11,
+      "start": 56.435,
+      "end": 64.49,
+      "pause": 0.18,
+      "text": "Ordinary headphones try to block those ripples the brute-force way: thick foam cushions and plastic shells. That's passive isolation."
+    },
+    {
+      "id": 12,
+      "start": 64.67,
+      "end": 69.435,
+      "pause": 0.18,
+      "text": "It handles sharp, rapid sounds pretty well\u2014like clacking keyboards or clinking cups."
+    },
+    {
+      "id": 13,
+      "start": 69.615,
+      "end": 79.685,
+      "pause": 0.18,
+      "text": "Deep rumbles are a different story. An airplane engine creates huge, lazy sound waves several feet wide that roll right through thin foam as if it weren't even there."
+    },
+    {
+      "id": 14,
+      "start": 79.865,
+      "end": 84.965,
+      "pause": 0.3,
+      "text": "To block a jet engine with foam alone, you'd have to strap two giant pillows to your head."
+    },
+    {
+      "id": 15,
+      "start": 85.265,
+      "end": 91.16,
+      "pause": 0.18,
+      "text": "So engineers tried something that sounds completely backwards: using waves against themselves."
+    },
+    {
+      "id": 16,
+      "start": 91.34,
+      "end": 95.905,
+      "pause": 0.16,
+      "text": "Picture two ripples rolling toward each other across a calm pool."
+    },
+    {
+      "id": 17,
+      "start": 96.065,
+      "end": 102.565,
+      "pause": 0.18,
+      "text": "If two high crests collide at the exact same moment, they stack together into one splash twice as tall."
+    },
+    {
+      "id": 18,
+      "start": 102.745,
+      "end": 104.595,
+      "pause": 0.2,
+      "text": "Now flip one wave upside down."
+    },
+    {
+      "id": 19,
+      "start": 104.795,
+      "end": 113.24,
+      "pause": 0.2,
+      "text": "When a high crest meets an identical deep valley, they push in opposite directions with equal force. The crest fills the valley\u2014and the water goes flat."
+    },
+    {
+      "id": 20,
+      "start": 113.44,
+      "end": 117.97,
+      "pause": 0.18,
+      "text": "Active noise cancelling pulls off that exact collision inside your headphones."
+    },
+    {
+      "id": 21,
+      "start": 118.15,
+      "end": 123.345,
+      "pause": 0.16,
+      "text": "First, tiny microphones on the outside listen to the engine roar heading toward your ear."
+    },
+    {
+      "id": 22,
+      "start": 123.505,
+      "end": 132.935,
+      "pause": 0.16,
+      "text": "Second, a miniature chip reads that wave and builds its exact upside-down twin\u2014every crest flipped into a valley, every valley into a crest."
+    },
+    {
+      "id": 23,
+      "start": 133.095,
+      "end": 145.04,
+      "pause": 0.3,
+      "text": "Third, the speaker plays that anti-noise wave right as the real rumble slips through the cushion. Crest meets valley. Plus one meets minus one. The air stops moving\u2014and you hear quiet."
+    },
+    {
+      "id": 24,
+      "start": 145.34,
+      "end": 151.565,
+      "pause": 0.18,
+      "text": "On paper, flipping a wave looks easy. In real life, it's an absurdly tight race against time."
+    },
+    {
+      "id": 25,
+      "start": 151.745,
+      "end": 157.725,
+      "pause": 0.2,
+      "text": "Remember the golden rule: if the mirror wave arrives even a hair too late, silence turns into double the noise."
+    },
+    {
+      "id": 26,
+      "start": 157.925,
+      "end": 167.4,
+      "pause": 0.18,
+      "text": "Sound travels through air at over seven hundred miles an hour. From the outer microphone on your earbud to your eardrum is only about half an inch."
+    },
+    {
+      "id": 27,
+      "start": 167.58,
+      "end": 178.74,
+      "pause": 0.18,
+      "text": "In that microscopic blink, your headphones have to record the noise, analyze its wave, flip it upside down, and fire it out of the speaker\u2014before the real sound crosses the width of your thumb."
+    },
+    {
+      "id": 28,
+      "start": 178.92,
+      "end": 193.075,
+      "pause": 0.18,
+      "text": "And your music? It plays through the exact same speaker at the exact same instant. The chip blends your song and the invisible anti-noise into one signal\u2014so you hear the music, while the rumble erases itself."
+    },
+    {
+      "id": 29,
+      "start": 193.255,
+      "end": 204.115,
+      "pause": 0.3,
+      "text": "That's also why some people feel a weird cabin pressure feeling in a quiet room. No air pressure is changing\u2014your brain is just confused when low vibrations suddenly disappear."
+    },
+    {
+      "id": 30,
+      "start": 204.415,
+      "end": 215.62,
+      "pause": 0.18,
+      "text": "Which brings us back to that annoying mystery: if these tiny chips can wipe out a jet engine, why can you still hear someone chatting two rows behind you, or a plate crashing in a caf\u00e9?"
+    },
+    {
+      "id": 31,
+      "start": 215.8,
+      "end": 220.195,
+      "pause": 0.18,
+      "text": "Two reasons\u2014both tied to that exact same timing rule."
+    },
+    {
+      "id": 32,
+      "start": 220.375,
+      "end": 230.88,
+      "pause": 0.18,
+      "text": "First, steady rumbles like engines, air conditioners, and train tracks are predictable. Their waves repeat smoothly, giving the chip an easy pattern to lock onto."
+    },
+    {
+      "id": 33,
+      "start": 231.06,
+      "end": 240.98,
+      "pause": 0.18,
+      "text": "Human voices and sudden claps are chaotic. They jump wildly in pitch and volume from moment to moment\u2014leaving almost no time to predict the next ripple."
+    },
+    {
+      "id": 34,
+      "start": 241.16,
+      "end": 259.31,
+      "pause": 0.18,
+      "text": "Second, higher-pitched sounds pack hundreds of tiny ripples tightly together. When ripples are that narrow, arriving even a hair too late turns silence into extra noise. So engineers tell the chip to back off on sharp highs and let the physical ear tips block those instead."
+    },
+    {
+      "id": 35,
+      "start": 259.49,
+      "end": 271.44,
+      "pause": 0.3,
+      "text": "Modern headphones even hide a second microphone on the inside, right next to your ear canal\u2014listening for whatever stray rumble slipped through and tweaking the mirror wave thousands of times a second to mop up the leftovers."
+    },
+    {
+      "id": 36,
+      "start": 271.74,
+      "end": 277.775,
+      "pause": 0.18,
+      "text": "For tech that feels straight out of sci-fi, active noise cancelling began with one frustrated passenger."
+    },
+    {
+      "id": 37,
+      "start": 277.955,
+      "end": 293.645,
+      "pause": 0.18,
+      "text": "In 1978, MIT professor Amar Bose boarded a flight from Zurich to Boston. Excited to try the airline's new electronic headphones, he put them on\u2014and couldn't hear a quiet note of his classical music over the screaming cabin roar."
+    },
+    {
+      "id": 38,
+      "start": 293.825,
+      "end": 302.665,
+      "pause": 0.18,
+      "text": "So Bose pulled out a pen, started scribbling wave equations on a paper napkin, and worked out how a headphone could erase cabin noise with an opposite sound wave."
+    },
+    {
+      "id": 39,
+      "start": 302.845,
+      "end": 306.56,
+      "pause": 0.2,
+      "text": "By the time the plane landed in Boston, he had the blueprint."
+    },
+    {
+      "id": 40,
+      "start": 306.76,
+      "end": 322.005,
+      "pause": 0.18,
+      "text": "It still took over a decade of clunky prototypes, and the first headsets weren't built for commuters\u2014they were built for pilots, including the historic non-stop Voyager flight around the world in 1986, where engine roar could permanently damage hearing."
+    },
+    {
+      "id": 41,
+      "start": 322.185,
+      "end": 329.92,
+      "pause": 0.3,
+      "text": "Decades of shrinking microchips later, that entire cockpit survival system shrank down until it weighed less than a single nickel."
+    },
+    {
+      "id": 42,
+      "start": 330.22,
+      "end": 340.065,
+      "pause": 0.18,
+      "text": "So the next time you slip an earbud into your ear on a crowded train, a noisy coffee shop, or a packed flight\u2014and watch the room drop into sudden calm\u2014pause for a second."
+    },
+    {
+      "id": 43,
+      "start": 340.245,
+      "end": 341.94,
+      "pause": 0.22,
+      "text": "That quiet isn't empty space."
+    },
+    {
+      "id": 44,
+      "start": 342.16,
+      "end": 358.5,
+      "pause": 0.28,
+      "text": "Half an inch from your eardrum, two tiny microphones and a silicon chip are locked in a nonstop speed race\u2014sculpting thousands of invisible mirror waves every second, fighting chaos with math, and turning roaring noise into silence\u2014all so you can finally hear your thoughts in peace."
+    }
+  ]
+}

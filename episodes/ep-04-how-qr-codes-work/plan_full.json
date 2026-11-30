@@ -1,0 +1,2508 @@
+{
+  "duration": 499.68,
+  "total_shots": 208,
+  "host_count": 5,
+  "avg_dur": 2.4,
+  "max_dur": 5.39,
+  "concat": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/concat_full.txt",
+  "frames": [
+    {
+      "start": 0.0,
+      "end": 2.11,
+      "dur": 2.11,
+      "sub": "How do QR codes actually work,",
+      "spec": "prev:h01.png",
+      "seg": 1,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_001.jpg"
+    },
+    {
+      "start": 2.11,
+      "end": 4.25,
+      "dur": 2.14,
+      "sub": "when you can tear off a corner,",
+      "spec": "prev:h02.png",
+      "seg": 1,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_002.jpg"
+    },
+    {
+      "start": 4.25,
+      "end": 6.67,
+      "dur": 2.42,
+      "sub": "slap a coffee logo right over the middle,",
+      "spec": "prev:h03.png",
+      "seg": 1,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_003.jpg"
+    },
+    {
+      "start": 6.67,
+      "end": 8.59,
+      "dur": 1.92,
+      "sub": "and your phone still opens the page",
+      "spec": "prev:h04.png",
+      "seg": 1,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_004.jpg"
+    },
+    {
+      "start": 8.59,
+      "end": 9.95,
+      "dur": 1.36,
+      "sub": "in half a second?",
+      "spec": "prev:h13.png",
+      "seg": 1,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_005.jpg"
+    },
+    {
+      "start": 9.95,
+      "end": 12.525,
+      "dur": 2.575,
+      "sub": "Think about how often you do this without even blinking.",
+      "spec": "prev:h05.png",
+      "seg": 2,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_006.jpg"
+    },
+    {
+      "start": 12.525,
+      "end": 15.15,
+      "dur": 2.625,
+      "sub": "You point your camera at a tiny square of black dots",
+      "spec": "prev:h14.png",
+      "seg": 3,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_007.jpg"
+    },
+    {
+      "start": 15.15,
+      "end": 16.83,
+      "dur": 1.68,
+      "sub": "on a restaurant table,",
+      "spec": "prev:h06.png",
+      "seg": 3,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_008.jpg"
+    },
+    {
+      "start": 16.83,
+      "end": 17.79,
+      "dur": 0.96,
+      "sub": "a concert ticket,",
+      "spec": "prev:h07.png",
+      "seg": 3,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_009.jpg"
+    },
+    {
+      "start": 17.79,
+      "end": 19.665,
+      "dur": 1.875,
+      "sub": "or a package at your front door.",
+      "spec": "prev:h08.png",
+      "seg": 3,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_010.jpg"
+    },
+    {
+      "start": 19.665,
+      "end": 21.29,
+      "dur": 1.625,
+      "sub": "Before your hand even settles,",
+      "spec": "prev:h15.png",
+      "seg": 4,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_011.jpg"
+    },
+    {
+      "start": 21.29,
+      "end": 23.335,
+      "dur": 2.045,
+      "sub": "your browser is already loading.",
+      "spec": "prev:h09.png",
+      "seg": 4,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_012.jpg"
+    },
+    {
+      "start": 23.335,
+      "end": 25.51,
+      "dur": 2.175,
+      "sub": "Up close, it looks like random TV static.",
+      "spec": "prev:h10.png",
+      "seg": 5,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_013.jpg"
+    },
+    {
+      "start": 25.51,
+      "end": 27.47,
+      "dur": 1.96,
+      "sub": "Yet almost every single square",
+      "spec": "prev:h16.png",
+      "seg": 5,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_014.jpg"
+    },
+    {
+      "start": 27.47,
+      "end": 28.39,
+      "dur": 0.92,
+      "sub": "inside that box",
+      "spec": "prev:h11.png",
+      "seg": 5,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_015.jpg"
+    },
+    {
+      "start": 28.39,
+      "end": 30.515,
+      "dur": 2.125,
+      "sub": "has a very specific job.",
+      "spec": "prev:h12.png",
+      "seg": 5,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_016.jpg"
+    },
+    {
+      "start": 30.515,
+      "end": 32.35,
+      "dur": 1.835,
+      "sub": "To see why they look the way they do,",
+      "spec": "scene:g42_1.png",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_017.jpg"
+    },
+    {
+      "start": 32.35,
+      "end": 35.09,
+      "dur": 2.74,
+      "sub": "you have to go back to a Japanese auto-parts factory",
+      "spec": "scene:g01_1.png",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_018.jpg"
+    },
+    {
+      "start": 35.09,
+      "end": 36.98,
+      "dur": 1.89,
+      "sub": "in the early nineties.",
+      "spec": "scene:g31_1.png",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_019.jpg"
+    },
+    {
+      "start": 36.98,
+      "end": 40.01,
+      "dur": 3.03,
+      "sub": "At the time, warehouses ran on regular barcodes\u2014",
+      "spec": "scene:g01_2.png",
+      "seg": 7,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_020.jpg"
+    },
+    {
+      "start": 40.01,
+      "end": 41.43,
+      "dur": 1.42,
+      "sub": "the long row of vertical lines",
+      "spec": "scene:g36_1.png",
+      "seg": 7,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_021.jpg"
+    },
+    {
+      "start": 41.43,
+      "end": 43.71,
+      "dur": 2.28,
+      "sub": "you still see on a box of cereal.",
+      "spec": "scene:g01_3.png",
+      "seg": 7,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_022.jpg"
+    },
+    {
+      "start": 43.71,
+      "end": 45.07,
+      "dur": 1.36,
+      "sub": "They worked fine for groceries,",
+      "spec": "scene:g02_1.png",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_023.jpg"
+    },
+    {
+      "start": 45.07,
+      "end": 47.49,
+      "dur": 2.42,
+      "sub": "but they had one big limitation.",
+      "spec": "scene:g01_4.png",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_024.jpg"
+    },
+    {
+      "start": 47.49,
+      "end": 49.312,
+      "dur": 1.822,
+      "sub": "A standard barcode could only hold",
+      "spec": "scene:g27_1.png",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_025.jpg"
+    },
+    {
+      "start": 49.312,
+      "end": 50.965,
+      "dur": 1.653,
+      "sub": "about twenty characters.",
+      "spec": "scene:g02_2.png",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_026.jpg"
+    },
+    {
+      "start": 50.965,
+      "end": 52.29,
+      "dur": 1.325,
+      "sub": "Inside a car factory,",
+      "spec": "scene:g46_1.png",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_027.jpg"
+    },
+    {
+      "start": 52.29,
+      "end": 54.77,
+      "dur": 2.48,
+      "sub": "parts needed way more tracking info than that.",
+      "spec": "scene:g02_3.png",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_028.jpg"
+    },
+    {
+      "start": 54.77,
+      "end": 56.23,
+      "dur": 1.46,
+      "sub": "So workers ended up slapping",
+      "spec": "scene:g36_2.png",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_029.jpg"
+    },
+    {
+      "start": 56.23,
+      "end": 58.41,
+      "dur": 2.18,
+      "sub": "eight or ten separate barcodes",
+      "spec": "scene:g02_4.png",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_030.jpg"
+    },
+    {
+      "start": 58.41,
+      "end": 61.36,
+      "dur": 2.95,
+      "sub": "stacked on top of one another onto a single box.",
+      "spec": "scene:g27_2.png",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_031.jpg"
+    },
+    {
+      "start": 61.36,
+      "end": 62.91,
+      "dur": 1.55,
+      "sub": "Scanning a thousand boxes a day",
+      "spec": "scene:g03_1.png",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_032.jpg"
+    },
+    {
+      "start": 62.91,
+      "end": 65.75,
+      "dur": 2.84,
+      "sub": "meant waving a handheld scanner over and over",
+      "spec": "scene:g31_2.png",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_033.jpg"
+    },
+    {
+      "start": 65.75,
+      "end": 67.505,
+      "dur": 1.755,
+      "sub": "until your wrist gave out.",
+      "spec": "scene:g03_2.png",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_034.jpg"
+    },
+    {
+      "start": 67.505,
+      "end": 69.53,
+      "dur": 2.025,
+      "sub": "An engineer named Masahiro Hara",
+      "spec": "scene:g03_3.png",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_035.jpg"
+    },
+    {
+      "start": 69.53,
+      "end": 72.35,
+      "dur": 2.82,
+      "sub": "at a Toyota subsidiary called Denso Wave",
+      "spec": "scene:g31_3.png",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_036.jpg"
+    },
+    {
+      "start": 72.35,
+      "end": 74.69,
+      "dur": 2.34,
+      "sub": "was asked to build something faster.",
+      "spec": "scene:g03_4.png",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_037.jpg"
+    },
+    {
+      "start": 74.69,
+      "end": 76.31,
+      "dur": 1.62,
+      "sub": "Something that could hold way more data",
+      "spec": "scene:g42_2.png",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_038.jpg"
+    },
+    {
+      "start": 76.31,
+      "end": 78.31,
+      "dur": 2.0,
+      "sub": "and scan from any angle.",
+      "spec": "scene:g31_4.png",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_039.jpg"
+    },
+    {
+      "start": 78.31,
+      "end": 78.79,
+      "dur": 0.48,
+      "sub": "For a while,",
+      "spec": "scene:g04_1.png",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_040.jpg"
+    },
+    {
+      "start": 78.79,
+      "end": 80.51,
+      "dur": 1.72,
+      "sub": "the small team was stuck.",
+      "spec": "scene:g26_4.png",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_041.jpg"
+    },
+    {
+      "start": 80.51,
+      "end": 81.99,
+      "dur": 1.48,
+      "sub": "Then one day during his lunch break,",
+      "spec": "scene:g04_2.png",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_042.jpg"
+    },
+    {
+      "start": 81.99,
+      "end": 83.81,
+      "dur": 1.82,
+      "sub": "Hara was playing a game of Go\u2014",
+      "spec": "scene:g36_3.png",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_043.jpg"
+    },
+    {
+      "start": 83.81,
+      "end": 86.945,
+      "dur": 3.135,
+      "sub": "black and white stones laid out across a square grid.",
+      "spec": "scene:g04_3.png",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_044.jpg"
+    },
+    {
+      "start": 86.945,
+      "end": 89.43,
+      "dur": 2.485,
+      "sub": "Looking down at the board, the idea clicked.",
+      "spec": "scene:g04_4.png",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_045.jpg"
+    },
+    {
+      "start": 89.43,
+      "end": 92.25,
+      "dur": 2.82,
+      "sub": "Regular barcodes only read left to right.",
+      "spec": "scene:g05_1.png",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_046.jpg"
+    },
+    {
+      "start": 92.25,
+      "end": 95.055,
+      "dur": 2.805,
+      "sub": "They were wasting an entire second dimension.",
+      "spec": "scene:g05_2.png",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_047.jpg"
+    },
+    {
+      "start": 95.055,
+      "end": 98.21,
+      "dur": 3.155,
+      "sub": "If you stored information both across and down,",
+      "spec": "scene:g05_3.png",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_048.jpg"
+    },
+    {
+      "start": 98.21,
+      "end": 100.17,
+      "dur": 1.96,
+      "sub": "a single small square could hold",
+      "spec": "scene:g36_4.png",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_049.jpg"
+    },
+    {
+      "start": 100.17,
+      "end": 101.89,
+      "dur": 1.72,
+      "sub": "hundreds of times more data",
+      "spec": "scene:g46_2.png",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_050.jpg"
+    },
+    {
+      "start": 101.89,
+      "end": 104.34,
+      "dur": 2.45,
+      "sub": "than a line of stripes ever could.",
+      "spec": "scene:g05_4.png",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_051.jpg"
+    },
+    {
+      "start": 104.34,
+      "end": 106.51,
+      "dur": 2.17,
+      "sub": "Take a close look at any QR code",
+      "spec": "scene:g06_1.png",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_052.jpg"
+    },
+    {
+      "start": 106.51,
+      "end": 110.67,
+      "dur": 4.16,
+      "sub": "and the first thing you notice are those three big bullseye squares sitting in the corners.",
+      "spec": "scene:g27_3.png",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_053.jpg"
+    },
+    {
+      "start": 110.67,
+      "end": 112.69,
+      "dur": 2.02,
+      "sub": "Ever wonder why there are three",
+      "spec": "scene:g06_2.png",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_054.jpg"
+    },
+    {
+      "start": 112.69,
+      "end": 114.155,
+      "dur": 1.465,
+      "sub": "and not four?",
+      "spec": "scene:g46_3.png",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_055.jpg"
+    },
+    {
+      "start": 114.155,
+      "end": 115.81,
+      "dur": 1.655,
+      "sub": "Try turning a QR code sideways",
+      "spec": "scene:g06_3.png",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_056.jpg"
+    },
+    {
+      "start": 115.81,
+      "end": 117.59,
+      "dur": 1.78,
+      "sub": "or upside down.",
+      "spec": "scene:g37_1.png",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_057.jpg"
+    },
+    {
+      "start": 117.59,
+      "end": 118.93,
+      "dur": 1.34,
+      "sub": "With three identical corners",
+      "spec": "scene:g46_4.png",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_058.jpg"
+    },
+    {
+      "start": 118.93,
+      "end": 121.63,
+      "dur": 2.7,
+      "sub": "and one missing corner in the bottom right,",
+      "spec": "scene:g07_1.png",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_059.jpg"
+    },
+    {
+      "start": 121.63,
+      "end": 124.375,
+      "dur": 2.745,
+      "sub": "your phone immediately knows which way is up.",
+      "spec": "scene:g06_4.png",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_060.jpg"
+    },
+    {
+      "start": 124.375,
+      "end": 126.53,
+      "dur": 2.155,
+      "sub": "If all four corners looked the same,",
+      "spec": "scene:g07_2.png",
+      "seg": 17,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_061.jpg"
+    },
+    {
+      "start": 126.53,
+      "end": 128.05,
+      "dur": 1.52,
+      "sub": "the camera would have no idea",
+      "spec": "host:06_pose_thinking_lookup.png",
+      "seg": 17,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_062.jpg"
+    },
+    {
+      "start": 128.05,
+      "end": 130.505,
+      "dur": 2.455,
+      "sub": "which direction to start reading from.",
+      "spec": "scene:g32_1.png",
+      "seg": 17,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_063.jpg"
+    },
+    {
+      "start": 130.505,
+      "end": 133.47,
+      "dur": 2.965,
+      "sub": "Those three squares also solve a much harder problem:",
+      "spec": "scene:g42_4.png",
+      "seg": 18,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_064.jpg"
+    },
+    {
+      "start": 133.47,
+      "end": 135.33,
+      "dur": 1.86,
+      "sub": "finding the code in the first place.",
+      "spec": "scene:g07_3.png",
+      "seg": 18,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_065.jpg"
+    },
+    {
+      "start": 135.33,
+      "end": 137.57,
+      "dur": 2.24,
+      "sub": "When you point your phone at a cafe table,",
+      "spec": "scene:g07_4.png",
+      "seg": 18,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_066.jpg"
+    },
+    {
+      "start": 137.57,
+      "end": 139.87,
+      "dur": 2.3,
+      "sub": "the camera isn't looking at a blank screen.",
+      "spec": "scene:g32_2.png",
+      "seg": 18,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_067.jpg"
+    },
+    {
+      "start": 139.87,
+      "end": 143.01,
+      "dur": 3.14,
+      "sub": "It's seeing wood grain, forks, napkins,",
+      "spec": "scene:g08_1.png",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_068.jpg"
+    },
+    {
+      "start": 143.01,
+      "end": 145.13,
+      "dur": 2.12,
+      "sub": "a newspaper headline, and a mug.",
+      "spec": "scene:g32_3.png",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_069.jpg"
+    },
+    {
+      "start": 145.13,
+      "end": 148.09,
+      "dur": 2.96,
+      "sub": "How does it spot the QR code inside all that clutter",
+      "spec": "scene:g37_2.png",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_070.jpg"
+    },
+    {
+      "start": 148.09,
+      "end": 149.62,
+      "dur": 1.53,
+      "sub": "in milliseconds?",
+      "spec": "scene:g08_2.png",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_071.jpg"
+    },
+    {
+      "start": 149.62,
+      "end": 151.47,
+      "dur": 1.85,
+      "sub": "Hara's team actually spent months",
+      "spec": "scene:g08_3.png",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_072.jpg"
+    },
+    {
+      "start": 151.47,
+      "end": 154.29,
+      "dur": 2.82,
+      "sub": "scanning printed books, magazines, and flyers",
+      "spec": "scene:g32_4.png",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_073.jpg"
+    },
+    {
+      "start": 154.29,
+      "end": 158.15,
+      "dur": 3.86,
+      "sub": "to measure the widths of black and white shapes in everyday life.",
+      "spec": "scene:g08_4.png",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_074.jpg"
+    },
+    {
+      "start": 158.15,
+      "end": 159.53,
+      "dur": 1.38,
+      "sub": "They were hunting for a pattern",
+      "spec": "scene:g37_3.png",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_075.jpg"
+    },
+    {
+      "start": 159.53,
+      "end": 162.23,
+      "dur": 2.7,
+      "sub": "that almost never appears by accident.",
+      "spec": "scene:g09_1.png",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_076.jpg"
+    },
+    {
+      "start": 162.23,
+      "end": 164.91,
+      "dur": 2.68,
+      "sub": "What they landed on was a very specific ratio:",
+      "spec": "host:02_pose_walk_idea.png",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_077.jpg"
+    },
+    {
+      "start": 164.91,
+      "end": 168.51,
+      "dur": 3.6,
+      "sub": "one, one, three, one, one.",
+      "spec": "scene:g09_2.png",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_078.jpg"
+    },
+    {
+      "start": 168.51,
+      "end": 171.99,
+      "dur": 3.48,
+      "sub": "One unit of black border, one unit of white gap,",
+      "spec": "scene:g28_1.png",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_079.jpg"
+    },
+    {
+      "start": 171.99,
+      "end": 173.613,
+      "dur": 1.623,
+      "sub": "a solid three-unit black center,",
+      "spec": "scene:g28_2.png",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_080.jpg"
+    },
+    {
+      "start": 173.613,
+      "end": 176.11,
+      "dur": 2.497,
+      "sub": "another one-unit white gap,",
+      "spec": "scene:g09_3.png",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_081.jpg"
+    },
+    {
+      "start": 176.11,
+      "end": 178.755,
+      "dur": 2.645,
+      "sub": "and one unit of black on the far edge.",
+      "spec": "scene:g09_4.png",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_082.jpg"
+    },
+    {
+      "start": 178.755,
+      "end": 183.15,
+      "dur": 4.395,
+      "sub": "No matter what angle a straight scan line cuts through the center of that square,",
+      "spec": "scene:g10_1.png",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_083.jpg"
+    },
+    {
+      "start": 183.15,
+      "end": 186.71,
+      "dur": 3.56,
+      "sub": "it hits that exact one-one-three-one-one rhythm.",
+      "spec": "scene:g10_2.png",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_084.jpg"
+    },
+    {
+      "start": 186.71,
+      "end": 190.43,
+      "dur": 3.72,
+      "sub": "When your phone sees that ratio three times forming a triangle,",
+      "spec": "scene:g10_3.png",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_085.jpg"
+    },
+    {
+      "start": 190.43,
+      "end": 192.29,
+      "dur": 1.86,
+      "sub": "it locks on immediately.",
+      "spec": "scene:g42_3.png",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_086.jpg"
+    },
+    {
+      "start": 192.29,
+      "end": 194.37,
+      "dur": 2.08,
+      "sub": "Then two quieter helpers step in.",
+      "spec": "scene:g10_4.png",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_087.jpg"
+    },
+    {
+      "start": 194.37,
+      "end": 197.33,
+      "dur": 2.96,
+      "sub": "Running between the big corners are thin dotted strips",
+      "spec": "scene:g28_4.png",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_088.jpg"
+    },
+    {
+      "start": 197.33,
+      "end": 199.55,
+      "dur": 2.22,
+      "sub": "of alternating black and white squares\u2014",
+      "spec": "scene:g11_1.png",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_089.jpg"
+    },
+    {
+      "start": 199.55,
+      "end": 204.595,
+      "dur": 5.045,
+      "sub": "basically a built-in ruler telling your phone how wide each tiny square is.",
+      "spec": "scene:g37_4.png",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_090.jpg"
+    },
+    {
+      "start": 204.595,
+      "end": 207.55,
+      "dur": 2.955,
+      "sub": "And near the bottom right sits a smaller target square",
+      "spec": "scene:g11_2.png",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_091.jpg"
+    },
+    {
+      "start": 207.55,
+      "end": 210.13,
+      "dur": 2.58,
+      "sub": "that measures tilt and curve.",
+      "spec": "scene:g43_1.png",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_092.jpg"
+    },
+    {
+      "start": 210.13,
+      "end": 212.41,
+      "dur": 2.28,
+      "sub": "That's why your phone can still read a QR sticker",
+      "spec": "scene:g33_1.png",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_093.jpg"
+    },
+    {
+      "start": 212.41,
+      "end": 214.29,
+      "dur": 1.88,
+      "sub": "wrapped around a round coffee cup",
+      "spec": "scene:g11_3.png",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_094.jpg"
+    },
+    {
+      "start": 214.29,
+      "end": 215.73,
+      "dur": 1.44,
+      "sub": "or photographed from",
+      "spec": "scene:g38_1.png",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_095.jpg"
+    },
+    {
+      "start": 215.73,
+      "end": 217.49,
+      "dur": 1.76,
+      "sub": "an awkward side angle.",
+      "spec": "scene:g11_4.png",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_096.jpg"
+    },
+    {
+      "start": 217.49,
+      "end": 219.39,
+      "dur": 1.9,
+      "sub": "Once the camera has the grid lined up,",
+      "spec": "scene:g12_1.png",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_097.jpg"
+    },
+    {
+      "start": 219.39,
+      "end": 221.33,
+      "dur": 1.94,
+      "sub": "it finally reads the actual message.",
+      "spec": "scene:g27_4.png",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_098.jpg"
+    },
+    {
+      "start": 221.33,
+      "end": 226.59,
+      "dur": 5.26,
+      "sub": "And at its core, the language is about as simple as computing gets.",
+      "spec": "scene:g29_1.png",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_099.jpg"
+    },
+    {
+      "start": 226.59,
+      "end": 228.57,
+      "dur": 1.98,
+      "sub": "Every black square is a one.",
+      "spec": "scene:g38_2.png",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_100.jpg"
+    },
+    {
+      "start": 228.57,
+      "end": 230.95,
+      "dur": 2.38,
+      "sub": "Every white square is a zero.",
+      "spec": "scene:g12_2.png",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_101.jpg"
+    },
+    {
+      "start": 230.95,
+      "end": 233.61,
+      "dur": 2.66,
+      "sub": "Your phone starts down in the bottom-right corner.",
+      "spec": "scene:g12_3.png",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_102.jpg"
+    },
+    {
+      "start": 233.61,
+      "end": 234.89,
+      "dur": 1.28,
+      "sub": "The first four tiny squares",
+      "spec": "scene:g43_2.png",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_103.jpg"
+    },
+    {
+      "start": 234.89,
+      "end": 237.538,
+      "dur": 2.648,
+      "sub": "tell it what kind of data is coming\u2014",
+      "spec": "scene:g12_4.png",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_104.jpg"
+    },
+    {
+      "start": 237.538,
+      "end": 239.972,
+      "dur": 2.434,
+      "sub": "plain numbers, standard text, or a web link\u2014",
+      "spec": "scene:g29_2.png",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_105.jpg"
+    },
+    {
+      "start": 239.972,
+      "end": 243.14,
+      "dur": 3.168,
+      "sub": "and the next squares tell it how long the message is.",
+      "spec": "scene:g13_1.png",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_106.jpg"
+    },
+    {
+      "start": 243.14,
+      "end": 244.53,
+      "dur": 1.39,
+      "sub": "From there, it snakes upward",
+      "spec": "scene:g33_3.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_107.jpg"
+    },
+    {
+      "start": 244.53,
+      "end": 245.99,
+      "dur": 1.46,
+      "sub": "in a two-column zigzag,",
+      "spec": "scene:g13_2.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_108.jpg"
+    },
+    {
+      "start": 245.99,
+      "end": 249.29,
+      "dur": 3.3,
+      "sub": "hits the top, drops back down the next two columns,",
+      "spec": "scene:g13_3.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_109.jpg"
+    },
+    {
+      "start": 249.29,
+      "end": 250.07,
+      "dur": 0.78,
+      "sub": "and keeps weaving",
+      "spec": "scene:g38_3.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_110.jpg"
+    },
+    {
+      "start": 250.07,
+      "end": 251.53,
+      "dur": 1.46,
+      "sub": "across the grid.",
+      "spec": "scene:g13_4.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_111.jpg"
+    },
+    {
+      "start": 251.53,
+      "end": 253.45,
+      "dur": 1.92,
+      "sub": "Every eight squares form a single byte\u2014",
+      "spec": "scene:g14_1.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_112.jpg"
+    },
+    {
+      "start": 253.45,
+      "end": 254.25,
+      "dur": 0.8,
+      "sub": "one letter,",
+      "spec": "scene:g43_3.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_113.jpg"
+    },
+    {
+      "start": 254.25,
+      "end": 255.93,
+      "dur": 1.68,
+      "sub": "number, or symbol\u2014",
+      "spec": "scene:g33_4.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_114.jpg"
+    },
+    {
+      "start": 255.93,
+      "end": 256.89,
+      "dur": 0.96,
+      "sub": "slowly spelling out",
+      "spec": "scene:g38_4.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_115.jpg"
+    },
+    {
+      "start": 256.89,
+      "end": 258.295,
+      "dur": 1.405,
+      "sub": "the website address.",
+      "spec": "scene:g14_2.png",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_116.jpg"
+    },
+    {
+      "start": 258.295,
+      "end": 260.89,
+      "dur": 2.595,
+      "sub": "There's a weird problem with doing that directly, though.",
+      "spec": "host:01_pose_shrug_question.png",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_117.jpg"
+    },
+    {
+      "start": 260.89,
+      "end": 262.99,
+      "dur": 2.1,
+      "sub": "What if a particular web link happens to have",
+      "spec": "scene:g33_2.png",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_118.jpg"
+    },
+    {
+      "start": 262.99,
+      "end": 265.55,
+      "dur": 2.56,
+      "sub": "a long stretch of zeros or ones?",
+      "spec": "scene:g39_1.png",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_119.jpg"
+    },
+    {
+      "start": 265.55,
+      "end": 267.77,
+      "dur": 2.22,
+      "sub": "That would create a big empty white patch",
+      "spec": "scene:g14_3.png",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_120.jpg"
+    },
+    {
+      "start": 267.77,
+      "end": 269.35,
+      "dur": 1.58,
+      "sub": "or a solid black blob",
+      "spec": "scene:g14_4.png",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_121.jpg"
+    },
+    {
+      "start": 269.35,
+      "end": 271.66,
+      "dur": 2.31,
+      "sub": "right in the middle of the QR code.",
+      "spec": "scene:g39_2.png",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_122.jpg"
+    },
+    {
+      "start": 271.66,
+      "end": 275.91,
+      "dur": 4.25,
+      "sub": "Worse, by sheer bad luck, your link's dots might accidentally line up",
+      "spec": "scene:g29_3.png",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_123.jpg"
+    },
+    {
+      "start": 275.91,
+      "end": 277.77,
+      "dur": 1.86,
+      "sub": "in a one-one-three-one-one pattern",
+      "spec": "scene:g15_1.png",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_124.jpg"
+    },
+    {
+      "start": 277.77,
+      "end": 281.885,
+      "dur": 4.115,
+      "sub": "and trick your camera into thinking there's a fourth fake corner in the center.",
+      "spec": "scene:g15_2.png",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_125.jpg"
+    },
+    {
+      "start": 281.885,
+      "end": 284.19,
+      "dur": 2.305,
+      "sub": "So before a QR code ever gets printed,",
+      "spec": "scene:g15_4.png",
+      "seg": 31,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_126.jpg"
+    },
+    {
+      "start": 284.19,
+      "end": 286.19,
+      "dur": 2.0,
+      "sub": "the generator puts it through a disguise.",
+      "spec": "scene:g15_3.png",
+      "seg": 31,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_127.jpg"
+    },
+    {
+      "start": 286.19,
+      "end": 288.45,
+      "dur": 2.26,
+      "sub": "It tests eight built-in mask patterns\u2014",
+      "spec": "scene:g29_4.png",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_128.jpg"
+    },
+    {
+      "start": 288.45,
+      "end": 291.83,
+      "dur": 3.38,
+      "sub": "simple checkerboards, diagonal stripes, and tiny waves\u2014",
+      "spec": "scene:g16_1.png",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_129.jpg"
+    },
+    {
+      "start": 291.83,
+      "end": 293.27,
+      "dur": 1.44,
+      "sub": "laying each one over the data",
+      "spec": "scene:g16_2.png",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_130.jpg"
+    },
+    {
+      "start": 293.27,
+      "end": 296.31,
+      "dur": 3.04,
+      "sub": "and flipping black to white wherever the mask hits.",
+      "spec": "scene:g16_3.png",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_131.jpg"
+    },
+    {
+      "start": 296.31,
+      "end": 297.65,
+      "dur": 1.34,
+      "sub": "It scores all eight versions",
+      "spec": "scene:g39_3.png",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_132.jpg"
+    },
+    {
+      "start": 297.65,
+      "end": 299.29,
+      "dur": 1.64,
+      "sub": "and picks whichever one",
+      "spec": "scene:g43_4.png",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_133.jpg"
+    },
+    {
+      "start": 299.29,
+      "end": 301.415,
+      "dur": 2.125,
+      "sub": "breaks up big clumps the best.",
+      "spec": "scene:g16_4.png",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_134.jpg"
+    },
+    {
+      "start": 301.415,
+      "end": 304.87,
+      "dur": 3.455,
+      "sub": "Then it leaves a tiny three-square note tucked next to the corner",
+      "spec": "scene:g39_4.png",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_135.jpg"
+    },
+    {
+      "start": 304.87,
+      "end": 308.43,
+      "dur": 3.56,
+      "sub": "telling your phone, Hey, I used mask number five\u2014",
+      "spec": "scene:g17_1.png",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_136.jpg"
+    },
+    {
+      "start": 308.43,
+      "end": 308.888,
+      "dur": 0.458,
+      "sub": "flip it back",
+      "spec": "scene:g34_2.png",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_137.jpg"
+    },
+    {
+      "start": 308.888,
+      "end": 310.03,
+      "dur": 1.142,
+      "sub": "before you read.",
+      "spec": "scene:g17_2.png",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_138.jpg"
+    },
+    {
+      "start": 310.03,
+      "end": 311.49,
+      "dur": 1.46,
+      "sub": "You never see it happen,",
+      "spec": "scene:g17_3.png",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_139.jpg"
+    },
+    {
+      "start": 311.49,
+      "end": 316.07,
+      "dur": 4.58,
+      "sub": "yet almost every QR code you've ever scanned is wearing a mathematical disguise",
+      "spec": "scene:g17_4.png",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_140.jpg"
+    },
+    {
+      "start": 316.07,
+      "end": 318.555,
+      "dur": 2.485,
+      "sub": "just to make life easier for your camera.",
+      "spec": "scene:g34_1.png",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_141.jpg"
+    },
+    {
+      "start": 318.555,
+      "end": 322.45,
+      "dur": 3.895,
+      "sub": "Now back to the trick that still feels slightly impossible.",
+      "spec": "scene:g40_1.png",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_142.jpg"
+    },
+    {
+      "start": 322.45,
+      "end": 326.47,
+      "dur": 4.02,
+      "sub": "How can a restaurant slap its giant logo right on top of the dots\u2014",
+      "spec": "scene:g18_1.png",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_143.jpg"
+    },
+    {
+      "start": 326.47,
+      "end": 329.45,
+      "dur": 2.98,
+      "sub": "or how can a delivery box get scraped half to death in the rain\u2014",
+      "spec": "scene:g18_2.png",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_144.jpg"
+    },
+    {
+      "start": 329.45,
+      "end": 332.59,
+      "dur": 3.14,
+      "sub": "and your phone still opens the exact right link?",
+      "spec": "scene:g18_3.png",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_145.jpg"
+    },
+    {
+      "start": 332.59,
+      "end": 335.29,
+      "dur": 2.7,
+      "sub": "The secret is that your link doesn't take up the whole grid.",
+      "spec": "scene:g34_3.png",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_146.jpg"
+    },
+    {
+      "start": 335.29,
+      "end": 339.31,
+      "dur": 4.02,
+      "sub": "A huge chunk of those black-and-white squares isn't the message at all.",
+      "spec": "scene:g18_4.png",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_147.jpg"
+    },
+    {
+      "start": 339.31,
+      "end": 340.715,
+      "dur": 1.405,
+      "sub": "It's backup math.",
+      "spec": "scene:g44_1.png",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_148.jpg"
+    },
+    {
+      "start": 340.715,
+      "end": 344.81,
+      "dur": 4.095,
+      "sub": "QR codes use a technique called Reed-Solomon error correction\u2014",
+      "spec": "scene:g19_1.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_149.jpg"
+    },
+    {
+      "start": 344.81,
+      "end": 346.01,
+      "dur": 1.2,
+      "sub": "the same family of math",
+      "spec": "scene:g34_4.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_150.jpg"
+    },
+    {
+      "start": 346.01,
+      "end": 347.39,
+      "dur": 1.38,
+      "sub": "that kept music playing",
+      "spec": "scene:g44_2.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_151.jpg"
+    },
+    {
+      "start": 347.39,
+      "end": 348.45,
+      "dur": 1.06,
+      "sub": "on scratched CDs",
+      "spec": "scene:g19_2.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_152.jpg"
+    },
+    {
+      "start": 348.45,
+      "end": 349.51,
+      "dur": 1.06,
+      "sub": "in the nineties,",
+      "spec": "scene:g40_2.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_153.jpg"
+    },
+    {
+      "start": 349.51,
+      "end": 351.67,
+      "dur": 2.16,
+      "sub": "and helped NASA pull clean photos back",
+      "spec": "scene:g19_4.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_154.jpg"
+    },
+    {
+      "start": 351.67,
+      "end": 352.81,
+      "dur": 1.14,
+      "sub": "from the Voyager spacecraft",
+      "spec": "scene:g19_3.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_155.jpg"
+    },
+    {
+      "start": 352.81,
+      "end": 355.06,
+      "dur": 2.25,
+      "sub": "millions of miles away.",
+      "spec": "scene:g40_3.png",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_156.jpg"
+    },
+    {
+      "start": 355.06,
+      "end": 357.31,
+      "dur": 2.25,
+      "sub": "You don't need to know the algebra to picture how it works.",
+      "spec": "scene:g30_1.png",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_157.jpg"
+    },
+    {
+      "start": 357.31,
+      "end": 360.27,
+      "dur": 2.96,
+      "sub": "Imagine writing down a row of five numbers,",
+      "spec": "scene:g40_4.png",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_158.jpg"
+    },
+    {
+      "start": 360.27,
+      "end": 362.45,
+      "dur": 2.18,
+      "sub": "and then writing their total sum",
+      "spec": "scene:g20_1.png",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_159.jpg"
+    },
+    {
+      "start": 362.45,
+      "end": 363.54,
+      "dur": 1.09,
+      "sub": "at the end.",
+      "spec": "scene:g20_2.png",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_160.jpg"
+    },
+    {
+      "start": 363.54,
+      "end": 366.03,
+      "dur": 2.49,
+      "sub": "If someone spills coffee over one of the numbers,",
+      "spec": "scene:g20_3.png",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_161.jpg"
+    },
+    {
+      "start": 366.03,
+      "end": 368.15,
+      "dur": 2.12,
+      "sub": "you don't have to guess what was underneath.",
+      "spec": "scene:g35_1.png",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_162.jpg"
+    },
+    {
+      "start": 368.15,
+      "end": 370.57,
+      "dur": 2.42,
+      "sub": "You can just subtract the other four from the total",
+      "spec": "scene:g30_2.png",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_163.jpg"
+    },
+    {
+      "start": 370.57,
+      "end": 371.95,
+      "dur": 1.38,
+      "sub": "and recover the exact",
+      "spec": "scene:g44_3.png",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_164.jpg"
+    },
+    {
+      "start": 371.95,
+      "end": 373.42,
+      "dur": 1.47,
+      "sub": "missing digit.",
+      "spec": "scene:g20_4.png",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_165.jpg"
+    },
+    {
+      "start": 373.42,
+      "end": 377.85,
+      "dur": 4.43,
+      "sub": "Reed-Solomon does a much smarter version of that across the entire QR grid,",
+      "spec": "scene:g21_1.png",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_166.jpg"
+    },
+    {
+      "start": 377.85,
+      "end": 380.99,
+      "dur": 3.14,
+      "sub": "using extra backup squares woven into the code.",
+      "spec": "scene:g35_2.png",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_167.jpg"
+    },
+    {
+      "start": 380.99,
+      "end": 385.669,
+      "dur": 4.679,
+      "sub": "When someone creates a QR code, they pick one of four durability levels:",
+      "spec": "scene:g21_2.png",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_168.jpg"
+    },
+    {
+      "start": 385.669,
+      "end": 390.325,
+      "dur": 4.656,
+      "sub": "seven percent, fifteen percent, twenty-five percent, or thirty percent.",
+      "spec": "scene:g44_4.png",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_169.jpg"
+    },
+    {
+      "start": 390.325,
+      "end": 394.93,
+      "dur": 4.605,
+      "sub": "At the highest setting, you can literally tear off almost a third of the entire square\u2014",
+      "spec": "scene:g21_3.png",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_170.jpg"
+    },
+    {
+      "start": 394.93,
+      "end": 398.71,
+      "dur": 3.78,
+      "sub": "or drop a bright cartoon logo straight into the center\u2014",
+      "spec": "scene:g21_4.png",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_171.jpg"
+    },
+    {
+      "start": 398.71,
+      "end": 401.37,
+      "dur": 2.66,
+      "sub": "and your phone simply treats the logo like damage,",
+      "spec": "scene:g22_1.png",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_172.jpg"
+    },
+    {
+      "start": 401.37,
+      "end": 403.63,
+      "dur": 2.26,
+      "sub": "solves for the missing ones and zeros,",
+      "spec": "scene:g22_2.png",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_173.jpg"
+    },
+    {
+      "start": 403.63,
+      "end": 406.01,
+      "dur": 2.38,
+      "sub": "and opens the page without hesitation.",
+      "spec": "scene:g22_3.png",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_174.jpg"
+    },
+    {
+      "start": 406.01,
+      "end": 409.63,
+      "dur": 3.62,
+      "sub": "People sometimes wonder: if every menu, ticket, and web page",
+      "spec": "scene:g41_1.png",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_175.jpg"
+    },
+    {
+      "start": 409.63,
+      "end": 411.05,
+      "dur": 1.42,
+      "sub": "gets its own unique square,",
+      "spec": "scene:g53_1.png",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_176.jpg"
+    },
+    {
+      "start": 411.05,
+      "end": 414.34,
+      "dur": 3.29,
+      "sub": "aren't we eventually going to run out of QR codes?",
+      "spec": "scene:g22_4.png",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_177.jpg"
+    },
+    {
+      "start": 414.34,
+      "end": 416.395,
+      "dur": 2.055,
+      "sub": "Not even close.",
+      "spec": "host:04_pose_eureka_point_up.png",
+      "seg": 43,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_178.jpg"
+    },
+    {
+      "start": 416.395,
+      "end": 420.25,
+      "dur": 3.855,
+      "sub": "The smallest standard QR code is twenty-one squares across.",
+      "spec": "scene:g23_1.png",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_179.jpg"
+    },
+    {
+      "start": 420.25,
+      "end": 421.934,
+      "dur": 1.684,
+      "sub": "The biggest version stretches all the way",
+      "spec": "scene:g53_2.png",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_180.jpg"
+    },
+    {
+      "start": 421.934,
+      "end": 424.33,
+      "dur": 2.396,
+      "sub": "to one hundred and seventy-seven squares wide",
+      "spec": "scene:g41_2.png",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_181.jpg"
+    },
+    {
+      "start": 424.33,
+      "end": 427.39,
+      "dur": 3.06,
+      "sub": "and can hold over four thousand characters\u2014",
+      "spec": "scene:g23_2.png",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_182.jpg"
+    },
+    {
+      "start": 427.39,
+      "end": 429.31,
+      "dur": 1.92,
+      "sub": "enough to store a whole short article",
+      "spec": "scene:g45_1.png",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_183.jpg"
+    },
+    {
+      "start": 429.31,
+      "end": 431.28,
+      "dur": 1.97,
+      "sub": "without even connecting to the internet.",
+      "spec": "scene:g23_3.png",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_184.jpg"
+    },
+    {
+      "start": 431.28,
+      "end": 435.21,
+      "dur": 3.93,
+      "sub": "Even a totally ordinary, medium-sized QR code\u2014",
+      "spec": "scene:g53_3.png",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_185.jpg"
+    },
+    {
+      "start": 435.21,
+      "end": 437.31,
+      "dur": 2.1,
+      "sub": "the kind taped to a coffee shop table\u2014",
+      "spec": "scene:g23_4.png",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_186.jpg"
+    },
+    {
+      "start": 437.31,
+      "end": 440.34,
+      "dur": 3.03,
+      "sub": "has more possible black-and-white combinations",
+      "spec": "scene:g30_3.png",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_187.jpg"
+    },
+    {
+      "start": 440.34,
+      "end": 443.325,
+      "dur": 2.985,
+      "sub": "than there are atoms in the observable universe.",
+      "spec": "scene:g45_2.png",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_188.jpg"
+    },
+    {
+      "start": 443.325,
+      "end": 445.13,
+      "dur": 1.805,
+      "sub": "And the largest version?",
+      "spec": "host:03_pose_exhausted_burnout.png",
+      "seg": 46,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_189.jpg"
+    },
+    {
+      "start": 445.13,
+      "end": 449.09,
+      "dur": 3.96,
+      "sub": "The number of possible patterns has more than seven thousand digits.",
+      "spec": "scene:g24_1.png",
+      "seg": 46,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_190.jpg"
+    },
+    {
+      "start": 449.09,
+      "end": 453.01,
+      "dur": 3.92,
+      "sub": "You could assign a brand-new QR code to every grain of sand on Earth",
+      "spec": "scene:g24_2.png",
+      "seg": 46,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_191.jpg"
+    },
+    {
+      "start": 453.01,
+      "end": 456.535,
+      "dur": 3.525,
+      "sub": "every second for the rest of time and barely make a dent.",
+      "spec": "scene:g35_3.png",
+      "seg": 46,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_192.jpg"
+    },
+    {
+      "start": 456.535,
+      "end": 461.93,
+      "dur": 5.395,
+      "sub": "Still, smart engineering alone doesn't explain why these little squares ended up everywhere",
+      "spec": "scene:g41_3.png",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_193.jpg"
+    },
+    {
+      "start": 461.93,
+      "end": 464.576,
+      "dur": 2.646,
+      "sub": "from airport boarding passes",
+      "spec": "scene:g24_3.png",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_194.jpg"
+    },
+    {
+      "start": 464.576,
+      "end": 465.916,
+      "dur": 1.34,
+      "sub": "to street-food carts.",
+      "spec": "scene:g24_4.png",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_195.jpg"
+    },
+    {
+      "start": 465.916,
+      "end": 470.59,
+      "dur": 4.674,
+      "sub": "Plenty of clever inventions stay locked inside one company forever.",
+      "spec": "scene:g25_1.png",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_196.jpg"
+    },
+    {
+      "start": 470.59,
+      "end": 474.55,
+      "dur": 3.96,
+      "sub": "Denso Wave did patent the QR code back in 1994.",
+      "spec": "scene:g25_2.png",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_197.jpg"
+    },
+    {
+      "start": 474.55,
+      "end": 478.61,
+      "dur": 4.06,
+      "sub": "They could have charged a small licensing fee every time a business printed one.",
+      "spec": "scene:g25_3.png",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_198.jpg"
+    },
+    {
+      "start": 478.61,
+      "end": 481.15,
+      "dur": 2.54,
+      "sub": "Instead, they made an unusual choice:",
+      "spec": "scene:g45_3.png",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_199.jpg"
+    },
+    {
+      "start": 481.15,
+      "end": 482.85,
+      "dur": 1.7,
+      "sub": "they announced they wouldn't enforce the patent",
+      "spec": "scene:g53_4.png",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_200.jpg"
+    },
+    {
+      "start": 482.85,
+      "end": 485.53,
+      "dur": 2.68,
+      "sub": "as long as people followed the open standard.",
+      "spec": "scene:g25_4.png",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_201.jpg"
+    },
+    {
+      "start": 485.53,
+      "end": 486.79,
+      "dur": 1.26,
+      "sub": "Anyone on Earth could generate",
+      "spec": "scene:g35_4.png",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_202.jpg"
+    },
+    {
+      "start": 486.79,
+      "end": 489.955,
+      "dur": 3.165,
+      "sub": "and scan QR codes completely for free.",
+      "spec": "scene:g30_4.png",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_203.jpg"
+    },
+    {
+      "start": 489.955,
+      "end": 491.71,
+      "dur": 1.755,
+      "sub": "That quiet decision is why a shortcut",
+      "spec": "scene:g41_4.png",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_204.jpg"
+    },
+    {
+      "start": 491.71,
+      "end": 494.19,
+      "dur": 2.48,
+      "sub": "dreamed up over a lunchtime board game",
+      "spec": "scene:g26_1.png",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_205.jpg"
+    },
+    {
+      "start": 494.19,
+      "end": 497.435,
+      "dur": 3.245,
+      "sub": "ended up on almost every menu, boarding pass,",
+      "spec": "scene:g45_4.png",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_206.jpg"
+    },
+    {
+      "start": 497.435,
+      "end": 498.53,
+      "dur": 1.095,
+      "sub": "and front-door package",
+      "spec": "scene:g26_2.png",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_207.jpg"
+    },
+    {
+      "start": 498.53,
+      "end": 499.68,
+      "dur": 1.15,
+      "sub": "on Earth.",
+      "spec": "scene:g26_3.png",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-04-how-qr-codes-work/frames_full/f_208.jpg"
+    }
+  ],
+  "sfx": [
+    {
+      "time": 2.83,
+      "file": "85_paper_rip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Hands visibly tearing QR corner right on 'tear off'"
+    },
+    {
+      "time": 4.29,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Coffee logo sticker popping onto center on 'slap'"
+    },
+    {
+      "time": 7.72,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Smartphone screen lighting up green OPENED on 'opens'"
+    },
+    {
+      "time": 13.925,
+      "file": "101_scanner_beep_clean.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Green laser scan beam locking onto QR square"
+    },
+    {
+      "time": 16.85,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Crisp yellow paper concert ticket flip"
+    },
+    {
+      "time": 21.34,
+      "file": "17_camera_shutter.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "POV phone viewfinder locking onto OPEN LINK"
+    },
+    {
+      "time": 24.715,
+      "file": "83_tv_static_short.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.72,
+      "reason": "Magnifying glass over random TV static right on 'TV static'"
+    },
+    {
+      "time": 26.16,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.35,
+      "reason": "Loose pixels snapping cleanly onto blue coordinate grid"
+    },
+    {
+      "time": 27.52,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Color-coded QR architectural zones reveal"
+    },
+    {
+      "time": 30.535,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Smooth Act II transition zooming back to 1994 Japan map"
+    },
+    {
+      "time": 35.14,
+      "file": "135_factory_assembly_bed.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 5.2,
+      "reason": "Subtle -37dBFS 1994 auto factory assembly line bed"
+    },
+    {
+      "time": 45.17,
+      "file": "101_scanner_beep_clean.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Grocery checkout red laser scanning cereal box"
+    },
+    {
+      "time": 49.412,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2",
+      "trim_start": 0.25,
+      "max_dur": 0.55,
+      "reason": "Bold red MAX: 20 CHARS rubber stamp slamming onto barcode"
+    },
+    {
+      "time": 54.97,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Hands peeling barcode sticker off roll"
+    },
+    {
+      "time": 63.26,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.34,
+      "reason": "Fast handheld barcode scanner waving motion"
+    },
+    {
+      "time": 66.0,
+      "file": "130_cartoon_deflate_fail.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Worker clutching throbbing wrist giving out"
+    },
+    {
+      "time": 72.45,
+      "file": "86_marker_draw.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Whiteboard marker sketching FAST / MORE DATA / ANY ANGLE"
+    },
+    {
+      "time": 80.76,
+      "file": "120_glass_set_on_table.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Lunch break teacup & wooden break-room table"
+    },
+    {
+      "time": 84.21,
+      "file": "113_go_stone_woodblock.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Stickman hand placing crisp wooden Go stone onto grid"
+    },
+    {
+      "time": 87.895,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Yellow eureka lightbulb snapping on above Hara's head"
+    },
+    {
+      "time": 95.305,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Horizontal & vertical 2D grid arrows snapping on"
+    },
+    {
+      "time": 100.32,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Towering 2D 100x MORE data bar beating tiny 1D bar"
+    },
+    {
+      "time": 104.36,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act III chapter transition to glowing 3 red bullseyes"
+    },
+    {
+      "time": 114.605,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.34,
+      "reason": "Blue curved arrow rotating QR code 90 degrees sideways"
+    },
+    {
+      "time": 122.18,
+      "file": "129_cartoon_pop_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.28,
+      "reason": "Phone popping bright green UP arrow"
+    },
+    {
+      "time": 124.725,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.48,
+      "reason": "Broken 4/4 QR code confusing dizzy smartphone"
+    },
+    {
+      "time": 135.58,
+      "file": "112_camera_lens_handle.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Hands raising smartphone camera viewfinder over table"
+    },
+    {
+      "time": 143.11,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Folded MORNING NEWS paper on table"
+    },
+    {
+      "time": 148.24,
+      "file": "101_scanner_beep_clean.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.4,
+      "reason": "Neon green crosshairs snapping LOCKED onto QR"
+    },
+    {
+      "time": 149.92,
+      "file": "125_desk_papers_shuffle.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.9,
+      "reason": "Engineers sorting towering stacks of books and flyers"
+    },
+    {
+      "time": 151.62,
+      "file": "103_computer_data_process.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.9,
+      "reason": "1994 beige flatbed scanner feeding ratios to CRT computer"
+    },
+    {
+      "time": 159.88,
+      "file": "88_spotlight_turn_on.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Yellow spotlight illuminating rare QR bullseye pattern"
+    },
+    {
+      "time": 164.96,
+      "file": "133_tympani_bing_reveal.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.75,
+      "reason": "Bold 1:1:3:1:1 finder ratio reveal"
+    },
+    {
+      "time": 168.76,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Left 1-1 border caliper bracket"
+    },
+    {
+      "time": 187.51,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Green triangle radar lock connecting 3 corner bullseyes"
+    },
+    {
+      "time": 197.53,
+      "file": "meme_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Crisp 1|1|1|1 caliper pixel width snap"
+    },
+    {
+      "time": 204.945,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Glowing blue alignment square popping in near bottom-right"
+    },
+    {
+      "time": 215.93,
+      "file": "17_camera_shutter.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Stickman snapping 45-degree side-angle photo of wall QR"
+    },
+    {
+      "time": 217.51,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act IV transition locking straight blue computer grid"
+    },
+    {
+      "time": 226.79,
+      "file": "111_button_push_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Crisp binary 1/0 key switch click"
+    },
+    {
+      "time": 235.09,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "4 yellow mode indicator squares popping up"
+    },
+    {
+      "time": 243.34,
+      "file": "52_paper_slide.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Red zigzag snake sliding smoothly up two columns"
+    },
+    {
+      "time": 251.78,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "8-square binary block clicking into 1 BYTE = 'h'"
+    },
+    {
+      "time": 256.13,
+      "file": "10_keyboard_type.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 1.1,
+      "reason": "Conveyor belt 8-bit packets spelling https://"
+    },
+    {
+      "time": 258.345,
+      "file": "05_record_scratch.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Deadpan white-BG Host shrug twist interrupting flow"
+    },
+    {
+      "time": 268.02,
+      "file": "thud-sound.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Heavy solid black ink blob dropping into center"
+    },
+    {
+      "time": 276.21,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Accidental fake 4th bullseye red warning in center"
+    },
+    {
+      "time": 284.44,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "QR code wearing funny Groucho glasses & mustache sneaking"
+    },
+    {
+      "time": 291.98,
+      "file": "52_paper_slide.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Semi-transparent checkerboard mask sliding over QR grid"
+    },
+    {
+      "time": 293.57,
+      "file": "meme_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Crisp pixel BLACK-to-WHITE flip snap"
+    },
+    {
+      "time": 299.49,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Scoreboard version #5 winning gold star BEST"
+    },
+    {
+      "time": 305.32,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Comic speech bubble USE MASK #5 popping out of 3 yellow squares"
+    },
+    {
+      "time": 308.58,
+      "file": "132_suction_pop_pull.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.4,
+      "reason": "Phone gear brain unmasking and flipping pattern back"
+    },
+    {
+      "time": 318.575,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act V transition to barista slapping coffee logo onto QR"
+    },
+    {
+      "time": 323.1,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Giant burger/pizza restaurant logo popping over QR dots"
+    },
+    {
+      "time": 326.52,
+      "file": "140_light_rain_steady.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 2.8,
+      "reason": "Subtle -37dBFS rainy porch ambience on soggy scraped box"
+    },
+    {
+      "time": 329.95,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Phone scanning scratched box popping green OPENED"
+    },
+    {
+      "time": 341.165,
+      "file": "133_tympani_bing_reveal.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.75,
+      "reason": "Mathematician raising golden REED-SOLOMON shield"
+    },
+    {
+      "time": 351.97,
+      "file": "106_sonar_satellite_ping.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "NASA Voyager spacecraft beaming deep-space signal to Earth"
+    },
+    {
+      "time": 360.42,
+      "file": "124_pencil_sketch_clean.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Yellow pencil writing 3 5 2 4 6 onto white notebook paper"
+    },
+    {
+      "time": 363.89,
+      "file": "24_coffee_pour.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Coffee mug tipping and splashing over the digit 2"
+    },
+    {
+      "time": 372.2,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.8,
+      "reason": "Bright green 20 - 18 = 2 rising cleanly out of coffee stain"
+    },
+    {
+      "time": 381.64,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "4-tier rising shield meter selector"
+    },
+    {
+      "time": 391.225,
+      "file": "85_paper_rip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "30% corner physically torn off QR square"
+    },
+    {
+      "time": 395.38,
+      "file": "129_cartoon_pop_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.28,
+      "reason": "Cute cartoon coffee emblem dropping straight onto QR center"
+    },
+    {
+      "time": 401.67,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Blue 1s and 0s snapping back into damaged center SOLVED"
+    },
+    {
+      "time": 406.03,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act VI transition to sky-high stack of menus and tickets"
+    },
+    {
+      "time": 414.39,
+      "file": "111_button_push_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Crisp deadpan white-BG Host finger-up snap"
+    },
+    {
+      "time": 424.53,
+      "file": "34_bass_drop.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Enormous 177x177 4,000+ CHARS scale reveal drop"
+    },
+    {
+      "time": 435.31,
+      "file": "109_outer_space_orbit_bed.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 4.2,
+      "reason": "Subtle -37dBFS cosmic space bed under observable universe scale"
+    },
+    {
+      "time": 453.16,
+      "file": "07_clock_ticking.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 1.1,
+      "reason": "Spinning 1 SEC clock next to pouring sand hourglass"
+    },
+    {
+      "time": 462.28,
+      "file": "101_scanner_beep_clean.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.4,
+      "reason": "Airport Gate B4 electronic scanner turning green"
+    },
+    {
+      "time": 466.616,
+      "file": "119_deadbolt_lock_snap.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Heavy corporate iron vault padlock locking invention inside"
+    },
+    {
+      "time": 470.79,
+      "file": "19_typewriter_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.9,
+      "reason": "Official 1994 Denso Wave patent document on desk"
+    },
+    {
+      "time": 475.0,
+      "file": "06_cash_register.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "PAY FEE $$$ booth slashed by red X"
+    },
+    {
+      "time": 479.16,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2",
+      "trim_start": 0.25,
+      "max_dur": 0.55,
+      "reason": "Emerald green OPEN STANDARD stamp pressing onto 1994 blueprint"
+    },
+    {
+      "time": 487.24,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Global stickmen scanning freely under $0 FREE FOR ALL ribbon"
+    },
+    {
+      "time": 490.055,
+      "file": "100_calm_chime_end.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 1.4,
+      "reason": "Warm peaceful sunset Go board finale wind chime"
+    }
+  ]
+}

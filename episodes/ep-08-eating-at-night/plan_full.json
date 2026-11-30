@@ -1,0 +1,6619 @@
+{
+  "duration": 375.095,
+  "voice_duration": 371.545,
+  "total_shots": 138,
+  "total_phrases": 191,
+  "host_count": 3,
+  "avg_dur": 2.72,
+  "min_dur": 0.74,
+  "max_dur": 6.48,
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 1.43,
+      "dur": 1.43,
+      "sub": "Does eating at night,",
+      "spec": "scene:g00v2_1.jpg",
+      "seg": 1
+    },
+    {
+      "start": 1.43,
+      "end": 3.4,
+      "dur": 1.97,
+      "sub": "really cause weight gain?",
+      "spec": "scene:g00v2_2.jpg",
+      "seg": 1
+    },
+    {
+      "start": 3.4,
+      "end": 5.2,
+      "dur": 1.8,
+      "sub": "It's eleven forty-five at night.",
+      "spec": "scene:g00v2_3.jpg",
+      "seg": 1
+    },
+    {
+      "start": 5.2,
+      "end": 7.95,
+      "dur": 2.75,
+      "sub": "You're hungry, you grab a snack from the fridge,",
+      "spec": "scene:g00v2_4.jpg",
+      "seg": 1
+    },
+    {
+      "start": 7.95,
+      "end": 11.75,
+      "dur": 3.8,
+      "sub": "and suddenly a voice in your head whispers: don't do it\u2014",
+      "spec": "scene:g00_4.jpg",
+      "seg": 1
+    },
+    {
+      "start": 11.75,
+      "end": 15.5,
+      "dur": 3.75,
+      "sub": "after eight P.M., everything turns straight into fat.",
+      "spec": "scene:g01_1.jpg",
+      "seg": 1
+    },
+    {
+      "start": 15.5,
+      "end": 17.95,
+      "dur": 2.45,
+      "sub": "Almost everyone has heard that rule.",
+      "spec": "scene:g01_2.jpg",
+      "seg": 1
+    },
+    {
+      "start": 17.95,
+      "end": 21.85,
+      "dur": 3.9,
+      "sub": "And for years, nutritionists said it was pure myth.",
+      "spec": "scene:g01_3.jpg",
+      "seg": 1
+    },
+    {
+      "start": 21.85,
+      "end": 25.45,
+      "dur": 3.6,
+      "sub": "A calorie is a calorie, no matter what the clock says.",
+      "spec": "scene:g01_4.jpg",
+      "seg": 1
+    },
+    {
+      "start": 25.45,
+      "end": 26.82,
+      "dur": 1.37,
+      "sub": "Turns out, both sides",
+      "spec": "scene:g02_1.jpg",
+      "seg": 1
+    },
+    {
+      "start": 26.82,
+      "end": 28.725,
+      "dur": 1.905,
+      "sub": "missed half the story.",
+      "spec": "scene:g02_3.jpg",
+      "seg": 1
+    },
+    {
+      "start": 28.725,
+      "end": 30.475,
+      "dur": 1.75,
+      "sub": "Start with simple physics.",
+      "spec": "scene:g03_1.jpg",
+      "seg": 6
+    },
+    {
+      "start": 30.475,
+      "end": 32.79,
+      "dur": 2.315,
+      "sub": "Your body does not have a magical trapdoor",
+      "spec": "scene:g29_2.jpg",
+      "seg": 7
+    },
+    {
+      "start": 32.79,
+      "end": 38.25,
+      "dur": 5.46,
+      "sub": "that slams shut at eight o'clock and dumps every late-night bite straight into body fat.",
+      "spec": "scene:g03_2.jpg",
+      "seg": 7
+    },
+    {
+      "start": 38.25,
+      "end": 41.13,
+      "dur": 2.88,
+      "sub": "Even when you're fast asleep, your heart is still pumping,",
+      "spec": "scene:g03_3.jpg",
+      "seg": 8
+    },
+    {
+      "start": 41.13,
+      "end": 43.01,
+      "dur": 1.88,
+      "sub": "your lungs are still drawing breath,",
+      "spec": "scene:g30_1.jpg",
+      "seg": 8
+    },
+    {
+      "start": 43.01,
+      "end": 45.43,
+      "dur": 2.42,
+      "sub": "your brain is busy sorting memories,",
+      "spec": "scene:g03_4.jpg",
+      "seg": 8
+    },
+    {
+      "start": 45.43,
+      "end": 48.44,
+      "dur": 3.01,
+      "sub": "and trillions of cells are repairing tissue.",
+      "spec": "scene:g04_1.jpg",
+      "seg": 8
+    },
+    {
+      "start": 48.44,
+      "end": 52.55,
+      "dur": 4.11,
+      "sub": "Sleeping burns roughly forty to sixty calories every single hour\u2014",
+      "spec": "scene:g04_2.jpg",
+      "seg": 9
+    },
+    {
+      "start": 52.55,
+      "end": 54.31,
+      "dur": 1.76,
+      "sub": "just to keep the lights on.",
+      "spec": "scene:g07_1.jpg",
+      "seg": 9
+    },
+    {
+      "start": 54.31,
+      "end": 56.27,
+      "dur": 1.96,
+      "sub": "And your stomach doesn't clock out either.",
+      "spec": "scene:g04_3.jpg",
+      "seg": 10
+    },
+    {
+      "start": 56.27,
+      "end": 58.89,
+      "dur": 2.62,
+      "sub": "If you eat a bowl of rice at ten P.M.,",
+      "spec": "scene:g04_4.jpg",
+      "seg": 10
+    },
+    {
+      "start": 58.89,
+      "end": 61.41,
+      "dur": 2.52,
+      "sub": "your digestive tract still breaks it down,",
+      "spec": "scene:g05_1.jpg",
+      "seg": 10
+    },
+    {
+      "start": 61.41,
+      "end": 63.01,
+      "dur": 1.6,
+      "sub": "absorbs the nutrients,",
+      "spec": "scene:g07_2.jpg",
+      "seg": 10
+    },
+    {
+      "start": 63.01,
+      "end": 67.2,
+      "dur": 4.19,
+      "sub": "and feeds your cells the exact same energy it would have at noon.",
+      "spec": "scene:g05_2.jpg",
+      "seg": 10
+    },
+    {
+      "start": 67.2,
+      "end": 68.83,
+      "dur": 1.63,
+      "sub": "In strict controlled trials",
+      "spec": "scene:g07_3.jpg",
+      "seg": 11
+    },
+    {
+      "start": 68.83,
+      "end": 75.31,
+      "dur": 6.48,
+      "sub": "where people eat the exact same total daily calories\u2014just shifted earlier or later\u2014",
+      "spec": "scene:g05_3.jpg",
+      "seg": 11
+    },
+    {
+      "start": 75.31,
+      "end": 78.37,
+      "dur": 3.06,
+      "sub": "weight loss looks remarkably similar on the scale.",
+      "spec": "scene:g05_4.jpg",
+      "seg": 11
+    },
+    {
+      "start": 78.37,
+      "end": 81.33,
+      "dur": 2.96,
+      "sub": "So if midnight calories aren't secretly worth double,",
+      "spec": "scene:g06_1.jpg",
+      "seg": 12
+    },
+    {
+      "start": 81.33,
+      "end": 82.59,
+      "dur": 1.26,
+      "sub": "why do late-night eaters",
+      "spec": "scene:g07_4.jpg",
+      "seg": 12
+    },
+    {
+      "start": 82.59,
+      "end": 84.05,
+      "dur": 1.46,
+      "sub": "consistently gain more weight",
+      "spec": "scene:g06_3.jpg",
+      "seg": 12
+    },
+    {
+      "start": 84.05,
+      "end": 85.535,
+      "dur": 1.485,
+      "sub": "in real life?",
+      "spec": "scene:g06_4.jpg",
+      "seg": 12
+    },
+    {
+      "start": 85.535,
+      "end": 90.51,
+      "dur": 4.975,
+      "sub": "In 2022, researchers at Harvard and Brigham and Women's Hospital",
+      "spec": "scene:g08_1.jpg",
+      "seg": 13
+    },
+    {
+      "start": 90.51,
+      "end": 93.92,
+      "dur": 3.41,
+      "sub": "put that exact question under a microscope.",
+      "spec": "scene:g06_2.jpg",
+      "seg": 13
+    },
+    {
+      "start": 93.92,
+      "end": 97.45,
+      "dur": 3.53,
+      "sub": "They brought volunteers into a tightly controlled sleep lab\u2014",
+      "spec": "scene:g08_2.jpg",
+      "seg": 14
+    },
+    {
+      "start": 97.45,
+      "end": 100.31,
+      "dur": 2.86,
+      "sub": "same rooms, same light, same exercise,",
+      "spec": "scene:g30_2.jpg",
+      "seg": 14
+    },
+    {
+      "start": 100.31,
+      "end": 101.57,
+      "dur": 1.26,
+      "sub": "and the exact same meals",
+      "spec": "scene:g08_3.jpg",
+      "seg": 14
+    },
+    {
+      "start": 101.57,
+      "end": 103.215,
+      "dur": 1.645,
+      "sub": "down to the gram.",
+      "spec": "scene:g30_3.jpg",
+      "seg": 14
+    },
+    {
+      "start": 103.215,
+      "end": 105.89,
+      "dur": 2.675,
+      "sub": "The only variable was timing.",
+      "spec": "host:02_pose_walk_idea.png",
+      "seg": 15
+    },
+    {
+      "start": 105.89,
+      "end": 109.85,
+      "dur": 3.96,
+      "sub": "One week, volunteers ate their meals on a normal daytime schedule.",
+      "spec": "scene:g08_4.jpg",
+      "seg": 15
+    },
+    {
+      "start": 109.85,
+      "end": 115.155,
+      "dur": 5.305,
+      "sub": "Another week, they ate the exact same food four hours later into the evening.",
+      "spec": "scene:g12_1.jpg",
+      "seg": 15
+    },
+    {
+      "start": 115.155,
+      "end": 117.55,
+      "dur": 2.395,
+      "sub": "The results were surprisingly clear.",
+      "spec": "scene:g09_1.jpg",
+      "seg": 16
+    },
+    {
+      "start": 117.55,
+      "end": 120.39,
+      "dur": 2.84,
+      "sub": "Eating late didn't bend the laws of thermodynamics\u2014",
+      "spec": "scene:g02_2.jpg",
+      "seg": 17
+    },
+    {
+      "start": 120.39,
+      "end": 124.975,
+      "dur": 4.585,
+      "sub": "but it nudged three quiet biological switches inside the body.",
+      "spec": "scene:g09_2.jpg",
+      "seg": 17
+    },
+    {
+      "start": 124.975,
+      "end": 129.35,
+      "dur": 4.375,
+      "sub": "First, late eaters woke up measurably hungrier the next morning.",
+      "spec": "scene:g09_3.jpg",
+      "seg": 18
+    },
+    {
+      "start": 129.35,
+      "end": 130.67,
+      "dur": 1.32,
+      "sub": "Their levels of leptin\u2014",
+      "spec": "scene:g12_3.jpg",
+      "seg": 18
+    },
+    {
+      "start": 130.67,
+      "end": 132.53,
+      "dur": 1.86,
+      "sub": "the hormone that tells your brain you're full\u2014",
+      "spec": "scene:g09_4.jpg",
+      "seg": 18
+    },
+    {
+      "start": 132.53,
+      "end": 135.84,
+      "dur": 3.31,
+      "sub": "dropped significantly across twenty-four hours.",
+      "spec": "scene:g30_4.jpg",
+      "seg": 18
+    },
+    {
+      "start": 135.84,
+      "end": 138.97,
+      "dur": 3.13,
+      "sub": "Second, they burned calories slightly slower.",
+      "spec": "scene:g10_1.jpg",
+      "seg": 19
+    },
+    {
+      "start": 138.97,
+      "end": 143.43,
+      "dur": 4.46,
+      "sub": "Digesting food takes energy\u2014called the thermic effect of food\u2014",
+      "spec": "scene:g10_2.jpg",
+      "seg": 19
+    },
+    {
+      "start": 143.43,
+      "end": 148.29,
+      "dur": 4.86,
+      "sub": "and your body simply runs that furnace a little cooler late at night than in the morning.",
+      "spec": "scene:g10_3.jpg",
+      "seg": 19
+    },
+    {
+      "start": 148.29,
+      "end": 150.41,
+      "dur": 2.12,
+      "sub": "Third, fat tissue biopsies showed",
+      "spec": "scene:g10_4.jpg",
+      "seg": 20
+    },
+    {
+      "start": 150.41,
+      "end": 155.27,
+      "dur": 4.86,
+      "sub": "gene pathways gently tilting away from burning fat and toward storing it.",
+      "spec": "scene:g11_1.jpg",
+      "seg": 20
+    },
+    {
+      "start": 155.27,
+      "end": 157.21,
+      "dur": 1.94,
+      "sub": "Not a huge overnight explosion\u2014",
+      "spec": "scene:g11_2.jpg",
+      "seg": 21
+    },
+    {
+      "start": 157.21,
+      "end": 159.39,
+      "dur": 2.18,
+      "sub": "just a quiet biological nudge,",
+      "spec": "scene:g11_3.jpg",
+      "seg": 21
+    },
+    {
+      "start": 159.39,
+      "end": 161.845,
+      "dur": 2.455,
+      "sub": "stacking up week after week.",
+      "spec": "scene:g11_4.jpg",
+      "seg": 21
+    },
+    {
+      "start": 161.845,
+      "end": 163.39,
+      "dur": 1.545,
+      "sub": "Still, biology is only",
+      "spec": "scene:g12_4.jpg",
+      "seg": 22
+    },
+    {
+      "start": 163.39,
+      "end": 165.21,
+      "dur": 1.82,
+      "sub": "the smaller piece of the puzzle.",
+      "spec": "scene:g13_1.jpg",
+      "seg": 22
+    },
+    {
+      "start": 165.21,
+      "end": 170.47,
+      "dur": 5.26,
+      "sub": "The much bigger reason late-night eating shows up on the scale has nothing to do with magic clocks\u2014",
+      "spec": "scene:g00_1.jpg",
+      "seg": 23
+    },
+    {
+      "start": 170.47,
+      "end": 174.675,
+      "dur": 4.205,
+      "sub": "and everything to do with what happens in your kitchen at eleven P.M.",
+      "spec": "scene:g13_2.jpg",
+      "seg": 23
+    },
+    {
+      "start": 174.675,
+      "end": 177.55,
+      "dur": 2.875,
+      "sub": "Think honestly about your last midnight snack.",
+      "spec": "scene:g00_2.jpg",
+      "seg": 24
+    },
+    {
+      "start": 177.55,
+      "end": 181.235,
+      "dur": 3.685,
+      "sub": "Was it a balanced plate of steamed broccoli and grilled chicken?",
+      "spec": "scene:g13_3.jpg",
+      "seg": 24
+    },
+    {
+      "start": 181.235,
+      "end": 182.64,
+      "dur": 1.405,
+      "sub": "Probably not.",
+      "spec": "scene:g13_4.jpg",
+      "seg": 25
+    },
+    {
+      "start": 182.64,
+      "end": 186.51,
+      "dur": 3.87,
+      "sub": "Late at night, almost nobody snacks because they missed dinner.",
+      "spec": "scene:g14_1.jpg",
+      "seg": 26
+    },
+    {
+      "start": 186.51,
+      "end": 188.31,
+      "dur": 1.8,
+      "sub": "Those midnight bowls of noodles,",
+      "spec": "scene:g17_3.jpg",
+      "seg": 26
+    },
+    {
+      "start": 188.31,
+      "end": 189.05,
+      "dur": 0.74,
+      "sub": "chips, cookies,",
+      "spec": "scene:g17_1.jpg",
+      "seg": 26
+    },
+    {
+      "start": 189.05,
+      "end": 189.91,
+      "dur": 0.86,
+      "sub": "and ice cream",
+      "spec": "scene:g16_4.jpg",
+      "seg": 26
+    },
+    {
+      "start": 189.91,
+      "end": 192.49,
+      "dur": 2.58,
+      "sub": "are usually pure bonus calories\u2014",
+      "spec": "scene:g14_2.jpg",
+      "seg": 26
+    },
+    {
+      "start": 192.49,
+      "end": 196.035,
+      "dur": 3.545,
+      "sub": "stacked right on top of a full day's meals.",
+      "spec": "scene:g17_4.jpg",
+      "seg": 26
+    },
+    {
+      "start": 196.035,
+      "end": 199.17,
+      "dur": 3.135,
+      "sub": "Worse, willpower behaves like a phone battery.",
+      "spec": "scene:g14_3.jpg",
+      "seg": 27
+    },
+    {
+      "start": 199.17,
+      "end": 200.71,
+      "dur": 1.54,
+      "sub": "After twelve hours of work,",
+      "spec": "scene:g16_3.jpg",
+      "seg": 27
+    },
+    {
+      "start": 200.71,
+      "end": 202.89,
+      "dur": 2.18,
+      "sub": "decisions, and stress,",
+      "spec": "scene:g14_4.jpg",
+      "seg": 27
+    },
+    {
+      "start": 202.89,
+      "end": 207.045,
+      "dur": 4.155,
+      "sub": "the decision-making part of your brain is running on five percent.",
+      "spec": "scene:g17_2.jpg",
+      "seg": 27
+    },
+    {
+      "start": 207.045,
+      "end": 210.65,
+      "dur": 3.605,
+      "sub": "When you're tired, your brain stops caring about next month's health goals",
+      "spec": "scene:g31_1.jpg",
+      "seg": 28
+    },
+    {
+      "start": 210.65,
+      "end": 214.55,
+      "dur": 3.9,
+      "sub": "and reaches straight for fast sugar, salt, and fat\u2014",
+      "spec": "scene:g15_1.jpg",
+      "seg": 28
+    },
+    {
+      "start": 214.55,
+      "end": 216.59,
+      "dur": 2.04,
+      "sub": "often while staring at a glowing screen",
+      "spec": "scene:g16_2.jpg",
+      "seg": 28
+    },
+    {
+      "start": 216.59,
+      "end": 217.79,
+      "dur": 1.2,
+      "sub": "so you don't even notice",
+      "spec": "scene:g15_2.jpg",
+      "seg": 28
+    },
+    {
+      "start": 217.79,
+      "end": 219.695,
+      "dur": 1.905,
+      "sub": "half the bag disappearing.",
+      "spec": "scene:g15_3.jpg",
+      "seg": 28
+    },
+    {
+      "start": 219.695,
+      "end": 222.43,
+      "dur": 2.735,
+      "sub": "Eating five hundred extra calories at midnight",
+      "spec": "scene:g15_4.jpg",
+      "seg": 29
+    },
+    {
+      "start": 222.43,
+      "end": 224.41,
+      "dur": 1.98,
+      "sub": "doesn't make you gain weight because it's midnight.",
+      "spec": "scene:g16_1.jpg",
+      "seg": 29
+    },
+    {
+      "start": 224.41,
+      "end": 229.71,
+      "dur": 5.3,
+      "sub": "It makes you gain weight because you just ate five hundred extra calories.",
+      "spec": "scene:g31_2.jpg",
+      "seg": 29
+    },
+    {
+      "start": 229.71,
+      "end": 232.29,
+      "dur": 2.58,
+      "sub": "There's a second domino nobody talks about:",
+      "spec": "scene:g18_1.jpg",
+      "seg": 30
+    },
+    {
+      "start": 232.29,
+      "end": 235.54,
+      "dur": 3.25,
+      "sub": "what a heavy late meal does to your pillow.",
+      "spec": "scene:g21_2.jpg",
+      "seg": 30
+    },
+    {
+      "start": 235.54,
+      "end": 241.97,
+      "dur": 6.43,
+      "sub": "Normally, as bedtime approaches, your core body temperature drops by about one degree Celsius\u2014",
+      "spec": "scene:g18_2.jpg",
+      "seg": 31
+    },
+    {
+      "start": 241.97,
+      "end": 245.3,
+      "dur": 3.33,
+      "sub": "a signal telling your brain it's time for deep sleep.",
+      "spec": "scene:g18_3.jpg",
+      "seg": 31
+    },
+    {
+      "start": 245.3,
+      "end": 248.61,
+      "dur": 3.31,
+      "sub": "Drop a heavy, greasy meal into your stomach right before bed,",
+      "spec": "scene:g18_4.jpg",
+      "seg": 32
+    },
+    {
+      "start": 248.61,
+      "end": 251.69,
+      "dur": 3.08,
+      "sub": "and digestion cranks internal heat right back up",
+      "spec": "scene:g19_1.jpg",
+      "seg": 32
+    },
+    {
+      "start": 251.69,
+      "end": 254.145,
+      "dur": 2.455,
+      "sub": "while forcing blood flow to your gut.",
+      "spec": "scene:g19_2.jpg",
+      "seg": 32
+    },
+    {
+      "start": 254.145,
+      "end": 259.09,
+      "dur": 4.945,
+      "sub": "Lying flat too soon also makes stomach acid much more likely to creep upward,",
+      "spec": "scene:g19_3.jpg",
+      "seg": 33
+    },
+    {
+      "start": 259.09,
+      "end": 260.03,
+      "dur": 0.94,
+      "sub": "triggering heartburn",
+      "spec": "scene:g31_3.jpg",
+      "seg": 33
+    },
+    {
+      "start": 260.03,
+      "end": 262.345,
+      "dur": 2.315,
+      "sub": "or restless tossing and turning.",
+      "spec": "scene:g19_4.jpg",
+      "seg": 33
+    },
+    {
+      "start": 262.345,
+      "end": 264.01,
+      "dur": 1.665,
+      "sub": "Even if you still fall asleep,",
+      "spec": "scene:g21_3.jpg",
+      "seg": 34
+    },
+    {
+      "start": 264.01,
+      "end": 266.585,
+      "dur": 2.575,
+      "sub": "your deep restorative sleep gets choppier.",
+      "spec": "scene:g20_1.jpg",
+      "seg": 34
+    },
+    {
+      "start": 266.585,
+      "end": 271.53,
+      "dur": 4.945,
+      "sub": "And here's the sneaky chain reaction: just one rough night of broken sleep",
+      "spec": "scene:g31_4.jpg",
+      "seg": 35
+    },
+    {
+      "start": 271.53,
+      "end": 275.31,
+      "dur": 3.78,
+      "sub": "spikes your hunger hormone ghrelin the very next morning,",
+      "spec": "scene:g20_3.jpg",
+      "seg": 35
+    },
+    {
+      "start": 275.31,
+      "end": 276.61,
+      "dur": 1.3,
+      "sub": "blunts your sense of fullness,",
+      "spec": "scene:g20_2.jpg",
+      "seg": 35
+    },
+    {
+      "start": 276.61,
+      "end": 279.29,
+      "dur": 2.68,
+      "sub": "and makes high-calorie snacks look twice as tempting",
+      "spec": "scene:g20_4.jpg",
+      "seg": 35
+    },
+    {
+      "start": 279.29,
+      "end": 281.005,
+      "dur": 1.715,
+      "sub": "by three P.M.",
+      "spec": "scene:g32_1.jpg",
+      "seg": 35
+    },
+    {
+      "start": 281.005,
+      "end": 284.95,
+      "dur": 3.945,
+      "sub": "One heavy midnight meal doesn't just add calories tonight\u2014",
+      "spec": "scene:g21_1.jpg",
+      "seg": 36
+    },
+    {
+      "start": 284.95,
+      "end": 288.175,
+      "dur": 3.225,
+      "sub": "it quietly sabotages your appetite tomorrow.",
+      "spec": "scene:g21_4.jpg",
+      "seg": 36
+    },
+    {
+      "start": 288.175,
+      "end": 290.77,
+      "dur": 2.595,
+      "sub": "So does that mean you have to starve yourself if you work late",
+      "spec": "scene:g22_1.jpg",
+      "seg": 37
+    },
+    {
+      "start": 290.77,
+      "end": 292.955,
+      "dur": 2.185,
+      "sub": "or hit the gym at nine P.M.?",
+      "spec": "scene:g22_2.jpg",
+      "seg": 37
+    },
+    {
+      "start": 292.955,
+      "end": 294.14,
+      "dur": 1.185,
+      "sub": "Not at all.",
+      "spec": "host:01_pose_shrug_question.png",
+      "seg": 38
+    },
+    {
+      "start": 294.14,
+      "end": 299.81,
+      "dur": 5.67,
+      "sub": "If you genuinely haven't hit your daily calories, eating a late dinner won't magically betray you.",
+      "spec": "scene:g25_1.jpg",
+      "seg": 39
+    },
+    {
+      "start": 299.81,
+      "end": 301.57,
+      "dur": 1.76,
+      "sub": "Going to bed with your stomach growling",
+      "spec": "scene:g22_3.jpg",
+      "seg": 39
+    },
+    {
+      "start": 301.57,
+      "end": 304.985,
+      "dur": 3.415,
+      "sub": "can wreck your sleep just as badly as overeating.",
+      "spec": "scene:g12_2.jpg",
+      "seg": 39
+    },
+    {
+      "start": 304.985,
+      "end": 306.33,
+      "dur": 1.345,
+      "sub": "What researchers actually recommend",
+      "spec": "scene:g25_4.jpg",
+      "seg": 40
+    },
+    {
+      "start": 306.33,
+      "end": 309.93,
+      "dur": 3.6,
+      "sub": "is far simpler than a strict eight P.M. curfew:",
+      "spec": "scene:g24_3.jpg",
+      "seg": 40
+    },
+    {
+      "start": 309.93,
+      "end": 312.17,
+      "dur": 2.24,
+      "sub": "align most of your calories with daylight",
+      "spec": "scene:g22_4.jpg",
+      "seg": 40
+    },
+    {
+      "start": 312.17,
+      "end": 313.23,
+      "dur": 1.06,
+      "sub": "when your metabolism",
+      "spec": "scene:g23_1.jpg",
+      "seg": 40
+    },
+    {
+      "start": 313.23,
+      "end": 315.74,
+      "dur": 2.51,
+      "sub": "and insulin sensitivity peak,",
+      "spec": "scene:g32_2.jpg",
+      "seg": 40
+    },
+    {
+      "start": 315.74,
+      "end": 317.51,
+      "dur": 1.77,
+      "sub": "and aim to finish heavy meals",
+      "spec": "scene:g23_2.jpg",
+      "seg": 40
+    },
+    {
+      "start": 317.51,
+      "end": 320.36,
+      "dur": 2.85,
+      "sub": "two to three hours before bed.",
+      "spec": "scene:g24_4.jpg",
+      "seg": 40
+    },
+    {
+      "start": 320.36,
+      "end": 322.85,
+      "dur": 2.49,
+      "sub": "If genuine hunger hits late anyway,",
+      "spec": "host:06_pose_thinking_lookup.png",
+      "seg": 41
+    },
+    {
+      "start": 322.85,
+      "end": 324.37,
+      "dur": 1.52,
+      "sub": "skip the endless bag of chips",
+      "spec": "scene:g23_3.jpg",
+      "seg": 41
+    },
+    {
+      "start": 324.37,
+      "end": 329.07,
+      "dur": 4.7,
+      "sub": "and go for something small, light, and high in protein or fiber\u2014",
+      "spec": "scene:g24_1.jpg",
+      "seg": 41
+    },
+    {
+      "start": 329.07,
+      "end": 332.39,
+      "dur": 3.32,
+      "sub": "like Greek yogurt, a handful of nuts, or a banana.",
+      "spec": "scene:g23_4.jpg",
+      "seg": 41
+    },
+    {
+      "start": 332.39,
+      "end": 333.63,
+      "dur": 1.24,
+      "sub": "Enough to quiet your stomach",
+      "spec": "scene:g25_2.jpg",
+      "seg": 41
+    },
+    {
+      "start": 333.63,
+      "end": 335.35,
+      "dur": 1.72,
+      "sub": "without keeping your digestive system",
+      "spec": "scene:g24_2.jpg",
+      "seg": 41
+    },
+    {
+      "start": 335.35,
+      "end": 337.275,
+      "dur": 1.925,
+      "sub": "working the night shift.",
+      "spec": "scene:g25_3.jpg",
+      "seg": 41
+    },
+    {
+      "start": 337.275,
+      "end": 340.17,
+      "dur": 2.895,
+      "sub": "So the next time the fridge light hits your face at midnight,",
+      "spec": "scene:g26_1.jpg",
+      "seg": 42
+    },
+    {
+      "start": 340.17,
+      "end": 345.38,
+      "dur": 5.21,
+      "sub": "you don't need to panic about an imaginary eight P.M. curse.",
+      "spec": "scene:g29_4.jpg",
+      "seg": 42
+    },
+    {
+      "start": 345.38,
+      "end": 348.69,
+      "dur": 3.31,
+      "sub": "Food doesn't suddenly turn toxic when the sun goes down.",
+      "spec": "scene:g26_2.jpg",
+      "seg": 43
+    },
+    {
+      "start": 348.69,
+      "end": 351.39,
+      "dur": 2.7,
+      "sub": "Total daily calories still drive the bus\u2014",
+      "spec": "scene:g26_3.jpg",
+      "seg": 43
+    },
+    {
+      "start": 351.39,
+      "end": 353.66,
+      "dur": 2.27,
+      "sub": "always have, always will.",
+      "spec": "scene:g02_4.jpg",
+      "seg": 43
+    },
+    {
+      "start": 353.66,
+      "end": 358.13,
+      "dur": 4.47,
+      "sub": "Late-night eating just makes it much easier to accidentally step on the gas:",
+      "spec": "scene:g26_4.jpg",
+      "seg": 44
+    },
+    {
+      "start": 358.13,
+      "end": 359.99,
+      "dur": 1.86,
+      "sub": "a slightly slower internal furnace,",
+      "spec": "scene:g27_1.jpg",
+      "seg": 44
+    },
+    {
+      "start": 359.99,
+      "end": 361.97,
+      "dur": 1.98,
+      "sub": "choppier sleep,",
+      "spec": "scene:g27_2.jpg",
+      "seg": 44
+    },
+    {
+      "start": 361.97,
+      "end": 363.23,
+      "dur": 1.26,
+      "sub": "tired decision-making,",
+      "spec": "scene:g27_3.jpg",
+      "seg": 44
+    },
+    {
+      "start": 363.23,
+      "end": 365.745,
+      "dur": 2.515,
+      "sub": "and a kitchen full of easy snacks.",
+      "spec": "scene:g27_4.jpg",
+      "seg": 44
+    },
+    {
+      "start": 365.745,
+      "end": 366.89,
+      "dur": 1.145,
+      "sub": "It's not the clock on the wall",
+      "spec": "scene:g28_1.jpg",
+      "seg": 45
+    },
+    {
+      "start": 366.89,
+      "end": 367.83,
+      "dur": 0.94,
+      "sub": "that changes the food.",
+      "spec": "scene:g32_3.jpg",
+      "seg": 45
+    },
+    {
+      "start": 367.83,
+      "end": 369.45,
+      "dur": 1.62,
+      "sub": "It's what the late hour",
+      "spec": "scene:g29_3.jpg",
+      "seg": 45
+    },
+    {
+      "start": 369.45,
+      "end": 370.53,
+      "dur": 1.08,
+      "sub": "quietly changes",
+      "spec": "scene:g32_4.jpg",
+      "seg": 45
+    },
+    {
+      "start": 370.53,
+      "end": 371.545,
+      "dur": 1.015,
+      "sub": "in you.",
+      "spec": "scene:g28_2.jpg",
+      "seg": 45
+    },
+    {
+      "start": 371.545,
+      "end": 372.695,
+      "dur": 1.15,
+      "sub": "",
+      "spec": "scene:g28_3.jpg",
+      "seg": 46
+    },
+    {
+      "start": 372.695,
+      "end": 373.795,
+      "dur": 1.1,
+      "sub": "",
+      "spec": "scene:g28_4.jpg",
+      "seg": 46
+    },
+    {
+      "start": 373.795,
+      "end": 375.095,
+      "dur": 1.3,
+      "sub": "",
+      "spec": "scene:g29_1.jpg",
+      "seg": 46
+    }
+  ],
+  "phrases": [
+    [
+      3.15,
+      [
+        [
+          "Does",
+          0.0
+        ],
+        [
+          "eating",
+          0.24
+        ],
+        [
+          "at",
+          0.66
+        ],
+        [
+          "night,",
+          0.9
+        ],
+        [
+          "really",
+          1.45
+        ],
+        [
+          "cause",
+          1.72
+        ],
+        [
+          "weight",
+          2.12
+        ],
+        [
+          "gain?",
+          2.36
+        ]
+      ]
+    ],
+    [
+      5.05,
+      [
+        [
+          "It's",
+          3.46
+        ],
+        [
+          "11:45",
+          3.56
+        ],
+        [
+          "at",
+          4.24
+        ],
+        [
+          "night.",
+          4.54
+        ]
+      ]
+    ],
+    [
+      6.1,
+      [
+        [
+          "You're",
+          5.32
+        ],
+        [
+          "hungry,",
+          5.54
+        ]
+      ]
+    ],
+    [
+      7.85,
+      [
+        [
+          "you",
+          6.22
+        ],
+        [
+          "grab",
+          6.4
+        ],
+        [
+          "a",
+          6.6
+        ],
+        [
+          "snack",
+          6.74
+        ],
+        [
+          "from",
+          6.94
+        ],
+        [
+          "the",
+          7.24
+        ],
+        [
+          "fridge,",
+          7.38
+        ]
+      ]
+    ],
+    [
+      10.35,
+      [
+        [
+          "and",
+          8.06
+        ],
+        [
+          "suddenly",
+          8.2
+        ],
+        [
+          "a",
+          8.72
+        ],
+        [
+          "voice",
+          8.92
+        ],
+        [
+          "in",
+          9.18
+        ],
+        [
+          "your",
+          9.42
+        ],
+        [
+          "head",
+          9.52
+        ],
+        [
+          "whispers:",
+          9.7
+        ]
+      ]
+    ],
+    [
+      11.68,
+      [
+        [
+          "don't",
+          10.58
+        ],
+        [
+          "do",
+          10.88
+        ],
+        [
+          "it\u2014",
+          11.06
+        ]
+      ]
+    ],
+    [
+      13.06,
+      [
+        [
+          "after",
+          11.88
+        ],
+        [
+          "8",
+          12.14
+        ],
+        [
+          "P.M.,",
+          12.36
+        ]
+      ]
+    ],
+    [
+      15.25,
+      [
+        [
+          "everything",
+          13.1
+        ],
+        [
+          "turns",
+          13.3
+        ],
+        [
+          "straight",
+          13.68
+        ],
+        [
+          "into",
+          14.1
+        ],
+        [
+          "fat.",
+          14.52
+        ]
+      ]
+    ],
+    [
+      17.75,
+      [
+        [
+          "Almost",
+          15.66
+        ],
+        [
+          "everyone",
+          15.78
+        ],
+        [
+          "has",
+          16.26
+        ],
+        [
+          "heard",
+          16.6
+        ],
+        [
+          "that",
+          16.86
+        ],
+        [
+          "rule.",
+          17.1
+        ]
+      ]
+    ],
+    [
+      19.05,
+      [
+        [
+          "And",
+          18.06
+        ],
+        [
+          "for",
+          18.14
+        ],
+        [
+          "years,",
+          18.28
+        ]
+      ]
+    ],
+    [
+      21.65,
+      [
+        [
+          "nutritionists",
+          19.3
+        ],
+        [
+          "said",
+          19.86
+        ],
+        [
+          "it",
+          20.22
+        ],
+        [
+          "was",
+          20.32
+        ],
+        [
+          "pure",
+          20.46
+        ],
+        [
+          "myth.",
+          20.8
+        ]
+      ]
+    ],
+    [
+      23.35,
+      [
+        [
+          "A",
+          21.96
+        ],
+        [
+          "calorie",
+          22.02
+        ],
+        [
+          "is",
+          22.28
+        ],
+        [
+          "a",
+          22.68
+        ],
+        [
+          "calorie,",
+          22.76
+        ]
+      ]
+    ],
+    [
+      25.25,
+      [
+        [
+          "no",
+          23.42
+        ],
+        [
+          "matter",
+          23.64
+        ],
+        [
+          "what",
+          23.88
+        ],
+        [
+          "the",
+          24.14
+        ],
+        [
+          "clock",
+          24.26
+        ],
+        [
+          "says.",
+          24.4
+        ]
+      ]
+    ],
+    [
+      28.32,
+      [
+        [
+          "Turns",
+          25.54
+        ],
+        [
+          "out,",
+          25.68
+        ],
+        [
+          "both",
+          26.04
+        ],
+        [
+          "sides",
+          26.44
+        ],
+        [
+          "missed",
+          26.86
+        ],
+        [
+          "half",
+          27.16
+        ],
+        [
+          "the",
+          27.5
+        ],
+        [
+          "story.",
+          27.74
+        ]
+      ]
+    ],
+    [
+      29.94,
+      [
+        [
+          "Start",
+          28.725
+        ],
+        [
+          "with",
+          28.92
+        ],
+        [
+          "simple",
+          29.12
+        ],
+        [
+          "physics.",
+          29.38
+        ]
+      ]
+    ],
+    [
+      32.79,
+      [
+        [
+          "Your",
+          30.475
+        ],
+        [
+          "body",
+          30.62
+        ],
+        [
+          "does",
+          30.98
+        ],
+        [
+          "not",
+          31.18
+        ],
+        [
+          "have",
+          31.42
+        ],
+        [
+          "a",
+          31.7
+        ],
+        [
+          "magical",
+          31.8
+        ],
+        [
+          "trapdoor",
+          32.18
+        ]
+      ]
+    ],
+    [
+      34.95,
+      [
+        [
+          "that",
+          32.82
+        ],
+        [
+          "slams",
+          33.02
+        ],
+        [
+          "shut",
+          33.24
+        ],
+        [
+          "at",
+          33.78
+        ],
+        [
+          "eight",
+          33.96
+        ],
+        [
+          "o'clock",
+          34.14
+        ],
+        [
+          "and",
+          34.52
+        ]
+      ]
+    ],
+    [
+      37.03,
+      [
+        [
+          "dumps",
+          34.98
+        ],
+        [
+          "every",
+          35.2
+        ],
+        [
+          "late-night",
+          35.5
+        ],
+        [
+          "bite",
+          36.12
+        ],
+        [
+          "straight",
+          36.36
+        ],
+        [
+          "into",
+          36.78
+        ]
+      ]
+    ],
+    [
+      37.86,
+      [
+        [
+          "body",
+          37.06
+        ],
+        [
+          "fat.",
+          37.32
+        ]
+      ]
+    ],
+    [
+      39.53,
+      [
+        [
+          "Even",
+          38.25
+        ],
+        [
+          "when",
+          38.4
+        ],
+        [
+          "you're",
+          38.6
+        ],
+        [
+          "fast",
+          38.68
+        ],
+        [
+          "asleep,",
+          38.92
+        ]
+      ]
+    ],
+    [
+      40.82,
+      [
+        [
+          "your",
+          39.56
+        ],
+        [
+          "heart",
+          39.66
+        ],
+        [
+          "is",
+          39.94
+        ],
+        [
+          "still",
+          40.1
+        ],
+        [
+          "pumping,",
+          40.34
+        ]
+      ]
+    ],
+    [
+      42.78,
+      [
+        [
+          "your",
+          41.16
+        ],
+        [
+          "lungs",
+          41.24
+        ],
+        [
+          "are",
+          41.48
+        ],
+        [
+          "still",
+          41.76
+        ],
+        [
+          "drawing",
+          42.0
+        ],
+        [
+          "breath,",
+          42.3
+        ]
+      ]
+    ],
+    [
+      45.1,
+      [
+        [
+          "your",
+          43.04
+        ],
+        [
+          "brain",
+          43.18
+        ],
+        [
+          "is",
+          43.48
+        ],
+        [
+          "busy",
+          43.74
+        ],
+        [
+          "sorting",
+          43.94
+        ],
+        [
+          "memories,",
+          44.44
+        ]
+      ]
+    ],
+    [
+      47.9,
+      [
+        [
+          "and",
+          45.46
+        ],
+        [
+          "trillions",
+          45.56
+        ],
+        [
+          "of",
+          45.86
+        ],
+        [
+          "cells",
+          46.36
+        ],
+        [
+          "are",
+          46.64
+        ],
+        [
+          "repairing",
+          47.0
+        ],
+        [
+          "tissue.",
+          47.3
+        ]
+      ]
+    ],
+    [
+      50.43,
+      [
+        [
+          "Sleeping",
+          48.44
+        ],
+        [
+          "burns",
+          48.7
+        ],
+        [
+          "roughly",
+          49.08
+        ],
+        [
+          "forty",
+          49.38
+        ],
+        [
+          "to",
+          49.86
+        ],
+        [
+          "sixty",
+          50.16
+        ]
+      ]
+    ],
+    [
+      52.44,
+      [
+        [
+          "calories",
+          50.46
+        ],
+        [
+          "every",
+          50.78
+        ],
+        [
+          "single",
+          51.4
+        ],
+        [
+          "hour\u2014",
+          51.76
+        ]
+      ]
+    ],
+    [
+      53.92,
+      [
+        [
+          "just",
+          52.58
+        ],
+        [
+          "to",
+          52.84
+        ],
+        [
+          "keep",
+          52.98
+        ],
+        [
+          "the",
+          53.12
+        ],
+        [
+          "lights",
+          53.28
+        ],
+        [
+          "on.",
+          53.42
+        ]
+      ]
+    ],
+    [
+      56.16,
+      [
+        [
+          "And",
+          54.31
+        ],
+        [
+          "your",
+          54.4
+        ],
+        [
+          "stomach",
+          54.5
+        ],
+        [
+          "doesn't",
+          54.84
+        ],
+        [
+          "clock",
+          55.24
+        ],
+        [
+          "out",
+          55.42
+        ],
+        [
+          "either.",
+          55.66
+        ]
+      ]
+    ],
+    [
+      57.65,
+      [
+        [
+          "If",
+          56.3
+        ],
+        [
+          "you",
+          56.58
+        ],
+        [
+          "eat",
+          56.78
+        ],
+        [
+          "a",
+          56.98
+        ],
+        [
+          "bowl",
+          57.1
+        ],
+        [
+          "of",
+          57.3
+        ],
+        [
+          "rice",
+          57.48
+        ]
+      ]
+    ],
+    [
+      58.89,
+      [
+        [
+          "at",
+          57.68
+        ],
+        [
+          "ten",
+          57.94
+        ],
+        [
+          "P.M.,",
+          58.43
+        ]
+      ]
+    ],
+    [
+      61.24,
+      [
+        [
+          "your",
+          58.92
+        ],
+        [
+          "digestive",
+          59.1
+        ],
+        [
+          "tract",
+          59.32
+        ],
+        [
+          "still",
+          59.88
+        ],
+        [
+          "breaks",
+          60.32
+        ],
+        [
+          "it",
+          60.54
+        ],
+        [
+          "down,",
+          60.74
+        ]
+      ]
+    ],
+    [
+      62.64,
+      [
+        [
+          "absorbs",
+          61.44
+        ],
+        [
+          "the",
+          61.7
+        ],
+        [
+          "nutrients,",
+          62.14
+        ]
+      ]
+    ],
+    [
+      64.93,
+      [
+        [
+          "and",
+          63.04
+        ],
+        [
+          "feeds",
+          63.22
+        ],
+        [
+          "your",
+          63.48
+        ],
+        [
+          "cells",
+          63.72
+        ],
+        [
+          "the",
+          64.0
+        ],
+        [
+          "exact",
+          64.3
+        ],
+        [
+          "same",
+          64.44
+        ]
+      ]
+    ],
+    [
+      66.72,
+      [
+        [
+          "energy",
+          64.96
+        ],
+        [
+          "it",
+          65.26
+        ],
+        [
+          "would",
+          65.66
+        ],
+        [
+          "have",
+          65.76
+        ],
+        [
+          "at",
+          66.0
+        ],
+        [
+          "noon.",
+          66.28
+        ]
+      ]
+    ],
+    [
+      68.83,
+      [
+        [
+          "In",
+          67.22
+        ],
+        [
+          "strict",
+          67.3
+        ],
+        [
+          "controlled",
+          67.66
+        ],
+        [
+          "trials",
+          68.1
+        ]
+      ]
+    ],
+    [
+      71.21,
+      [
+        [
+          "where",
+          68.86
+        ],
+        [
+          "people",
+          69.28
+        ],
+        [
+          "eat",
+          69.56
+        ],
+        [
+          "the",
+          69.78
+        ],
+        [
+          "exact",
+          69.94
+        ],
+        [
+          "same",
+          70.2
+        ],
+        [
+          "total",
+          70.8
+        ]
+      ]
+    ],
+    [
+      74.84,
+      [
+        [
+          "daily",
+          71.24
+        ],
+        [
+          "calories\u2014just",
+          71.56
+        ],
+        [
+          "shifted",
+          73.24
+        ],
+        [
+          "earlier",
+          73.46
+        ],
+        [
+          "or",
+          73.92
+        ],
+        [
+          "later\u2014",
+          74.32
+        ]
+      ]
+    ],
+    [
+      77.35,
+      [
+        [
+          "weight",
+          75.34
+        ],
+        [
+          "loss",
+          75.56
+        ],
+        [
+          "looks",
+          75.78
+        ],
+        [
+          "remarkably",
+          76.08
+        ],
+        [
+          "similar",
+          76.38
+        ],
+        [
+          "on",
+          77.08
+        ]
+      ]
+    ],
+    [
+      77.94,
+      [
+        [
+          "the",
+          77.38
+        ],
+        [
+          "scale.",
+          77.48
+        ]
+      ]
+    ],
+    [
+      80.17,
+      [
+        [
+          "So",
+          78.42
+        ],
+        [
+          "if",
+          78.52
+        ],
+        [
+          "midnight",
+          78.66
+        ],
+        [
+          "calories",
+          78.92
+        ],
+        [
+          "aren't",
+          79.44
+        ],
+        [
+          "secretly",
+          79.9
+        ]
+      ]
+    ],
+    [
+      81.16,
+      [
+        [
+          "worth",
+          80.2
+        ],
+        [
+          "double,",
+          80.62
+        ]
+      ]
+    ],
+    [
+      82.59,
+      [
+        [
+          "why",
+          81.36
+        ],
+        [
+          "do",
+          81.72
+        ],
+        [
+          "late-night",
+          81.88
+        ],
+        [
+          "eaters",
+          82.28
+        ]
+      ]
+    ],
+    [
+      84.05,
+      [
+        [
+          "consistently",
+          82.62
+        ],
+        [
+          "gain",
+          83.08
+        ],
+        [
+          "more",
+          83.58
+        ],
+        [
+          "weight",
+          83.84
+        ]
+      ]
+    ],
+    [
+      85.06,
+      [
+        [
+          "in",
+          84.08
+        ],
+        [
+          "real",
+          84.34
+        ],
+        [
+          "life?",
+          84.48
+        ]
+      ]
+    ],
+    [
+      89.13,
+      [
+        [
+          "In",
+          85.535
+        ],
+        [
+          "2022,",
+          85.64
+        ],
+        [
+          "researchers",
+          86.66
+        ],
+        [
+          "at",
+          87.8
+        ],
+        [
+          "Harvard",
+          88.28
+        ],
+        [
+          "and",
+          88.6
+        ],
+        [
+          "Brigham",
+          88.9
+        ]
+      ]
+    ],
+    [
+      90.38,
+      [
+        [
+          "and",
+          89.16
+        ],
+        [
+          "Women's",
+          89.44
+        ],
+        [
+          "Hospital",
+          89.82
+        ]
+      ]
+    ],
+    [
+      93.4,
+      [
+        [
+          "put",
+          90.54
+        ],
+        [
+          "that",
+          90.84
+        ],
+        [
+          "exact",
+          91.06
+        ],
+        [
+          "question",
+          91.28
+        ],
+        [
+          "under",
+          92.1
+        ],
+        [
+          "a",
+          92.66
+        ],
+        [
+          "microscope.",
+          92.78
+        ]
+      ]
+    ],
+    [
+      95.69,
+      [
+        [
+          "They",
+          93.92
+        ],
+        [
+          "brought",
+          94.04
+        ],
+        [
+          "volunteers",
+          94.26
+        ],
+        [
+          "into",
+          94.76
+        ],
+        [
+          "a",
+          95.28
+        ],
+        [
+          "tightly",
+          95.46
+        ]
+      ]
+    ],
+    [
+      97.12,
+      [
+        [
+          "controlled",
+          95.72
+        ],
+        [
+          "sleep",
+          96.24
+        ],
+        [
+          "lab\u2014",
+          96.62
+        ]
+      ]
+    ],
+    [
+      100.02,
+      [
+        [
+          "same",
+          97.48
+        ],
+        [
+          "rooms,",
+          97.68
+        ],
+        [
+          "same",
+          98.44
+        ],
+        [
+          "light,",
+          98.62
+        ],
+        [
+          "same",
+          99.16
+        ],
+        [
+          "exercise,",
+          99.42
+        ]
+      ]
+    ],
+    [
+      101.57,
+      [
+        [
+          "and",
+          100.34
+        ],
+        [
+          "the",
+          100.5
+        ],
+        [
+          "exact",
+          100.62
+        ],
+        [
+          "same",
+          100.88
+        ],
+        [
+          "meals",
+          101.32
+        ]
+      ]
+    ],
+    [
+      102.78,
+      [
+        [
+          "down",
+          101.6
+        ],
+        [
+          "to",
+          101.98
+        ],
+        [
+          "the",
+          102.24
+        ],
+        [
+          "gram.",
+          102.34
+        ]
+      ]
+    ],
+    [
+      105.24,
+      [
+        [
+          "The",
+          103.215
+        ],
+        [
+          "only",
+          103.28
+        ],
+        [
+          "variable",
+          103.5
+        ],
+        [
+          "was",
+          104.0
+        ],
+        [
+          "timing.",
+          104.66
+        ]
+      ]
+    ],
+    [
+      107.99,
+      [
+        [
+          "One",
+          105.92
+        ],
+        [
+          "week,",
+          106.0
+        ],
+        [
+          "volunteers",
+          106.56
+        ],
+        [
+          "ate",
+          107.02
+        ],
+        [
+          "their",
+          107.38
+        ],
+        [
+          "meals",
+          107.56
+        ],
+        [
+          "on",
+          107.76
+        ]
+      ]
+    ],
+    [
+      109.48,
+      [
+        [
+          "a",
+          108.02
+        ],
+        [
+          "normal",
+          108.1
+        ],
+        [
+          "daytime",
+          108.36
+        ],
+        [
+          "schedule.",
+          108.7
+        ]
+      ]
+    ],
+    [
+      111.97,
+      [
+        [
+          "Another",
+          109.88
+        ],
+        [
+          "week,",
+          110.1
+        ],
+        [
+          "they",
+          110.76
+        ],
+        [
+          "ate",
+          110.96
+        ],
+        [
+          "the",
+          111.16
+        ],
+        [
+          "exact",
+          111.3
+        ],
+        [
+          "same",
+          111.62
+        ]
+      ]
+    ],
+    [
+      114.62,
+      [
+        [
+          "food",
+          112.0
+        ],
+        [
+          "four",
+          112.6
+        ],
+        [
+          "hours",
+          112.82
+        ],
+        [
+          "later",
+          113.16
+        ],
+        [
+          "into",
+          113.54
+        ],
+        [
+          "the",
+          114.0
+        ],
+        [
+          "evening.",
+          114.1
+        ]
+      ]
+    ],
+    [
+      117.18,
+      [
+        [
+          "The",
+          115.18
+        ],
+        [
+          "results",
+          115.28
+        ],
+        [
+          "were",
+          115.54
+        ],
+        [
+          "surprisingly",
+          115.9
+        ],
+        [
+          "clear.",
+          116.34
+        ]
+      ]
+    ],
+    [
+      119.03,
+      [
+        [
+          "Eating",
+          117.55
+        ],
+        [
+          "late",
+          117.7
+        ],
+        [
+          "didn't",
+          118.02
+        ],
+        [
+          "bend",
+          118.48
+        ],
+        [
+          "the",
+          118.64
+        ],
+        [
+          "laws",
+          118.82
+        ]
+      ]
+    ],
+    [
+      120.08,
+      [
+        [
+          "of",
+          119.06
+        ],
+        [
+          "thermodynamics\u2014",
+          119.26
+        ]
+      ]
+    ],
+    [
+      122.65,
+      [
+        [
+          "but",
+          120.42
+        ],
+        [
+          "it",
+          120.62
+        ],
+        [
+          "nudged",
+          120.72
+        ],
+        [
+          "three",
+          121.14
+        ],
+        [
+          "quiet",
+          121.58
+        ],
+        [
+          "biological",
+          122.26
+        ]
+      ]
+    ],
+    [
+      124.6,
+      [
+        [
+          "switches",
+          122.68
+        ],
+        [
+          "inside",
+          123.3
+        ],
+        [
+          "the",
+          123.82
+        ],
+        [
+          "body.",
+          124.14
+        ]
+      ]
+    ],
+    [
+      127.53,
+      [
+        [
+          "First,",
+          124.975
+        ],
+        [
+          "late",
+          125.66
+        ],
+        [
+          "eaters",
+          126.0
+        ],
+        [
+          "woke",
+          126.46
+        ],
+        [
+          "up",
+          126.7
+        ],
+        [
+          "measurably",
+          126.96
+        ]
+      ]
+    ],
+    [
+      129.02,
+      [
+        [
+          "hungrier",
+          127.56
+        ],
+        [
+          "the",
+          128.04
+        ],
+        [
+          "next",
+          128.28
+        ],
+        [
+          "morning.",
+          128.42
+        ]
+      ]
+    ],
+    [
+      130.42,
+      [
+        [
+          "Their",
+          129.38
+        ],
+        [
+          "levels",
+          129.5
+        ],
+        [
+          "of",
+          129.74
+        ],
+        [
+          "leptin\u2014",
+          130.0
+        ]
+      ]
+    ],
+    [
+      132.53,
+      [
+        [
+          "the",
+          130.7
+        ],
+        [
+          "hormone",
+          130.86
+        ],
+        [
+          "that",
+          131.12
+        ],
+        [
+          "tells",
+          131.42
+        ],
+        [
+          "your",
+          131.64
+        ],
+        [
+          "brain",
+          131.84
+        ],
+        [
+          "you're",
+          132.08
+        ],
+        [
+          "full\u2014",
+          132.32
+        ]
+      ]
+    ],
+    [
+      135.24,
+      [
+        [
+          "dropped",
+          132.56
+        ],
+        [
+          "significantly",
+          132.86
+        ],
+        [
+          "across",
+          133.54
+        ],
+        [
+          "twenty-four",
+          134.18
+        ],
+        [
+          "hours.",
+          134.56
+        ]
+      ]
+    ],
+    [
+      138.58,
+      [
+        [
+          "Second,",
+          135.84
+        ],
+        [
+          "they",
+          136.5
+        ],
+        [
+          "burned",
+          136.66
+        ],
+        [
+          "calories",
+          136.9
+        ],
+        [
+          "slightly",
+          137.2
+        ],
+        [
+          "slower.",
+          137.86
+        ]
+      ]
+    ],
+    [
+      141.475,
+      [
+        [
+          "Digesting",
+          139.0
+        ],
+        [
+          "food",
+          139.5
+        ],
+        [
+          "takes",
+          139.74
+        ],
+        [
+          "energy\u2014called",
+          140.08
+        ],
+        [
+          "the",
+          141.38
+        ]
+      ]
+    ],
+    [
+      143.08,
+      [
+        [
+          "thermic",
+          141.5
+        ],
+        [
+          "effect",
+          141.92
+        ],
+        [
+          "of",
+          142.24
+        ],
+        [
+          "food\u2014",
+          142.54
+        ]
+      ]
+    ],
+    [
+      145.11,
+      [
+        [
+          "and",
+          143.46
+        ],
+        [
+          "your",
+          143.56
+        ],
+        [
+          "body",
+          143.68
+        ],
+        [
+          "simply",
+          143.86
+        ],
+        [
+          "runs",
+          144.18
+        ],
+        [
+          "that",
+          144.62
+        ],
+        [
+          "furnace",
+          144.88
+        ]
+      ]
+    ],
+    [
+      147.15,
+      [
+        [
+          "a",
+          145.14
+        ],
+        [
+          "little",
+          145.52
+        ],
+        [
+          "cooler",
+          145.74
+        ],
+        [
+          "late",
+          146.04
+        ],
+        [
+          "at",
+          146.48
+        ],
+        [
+          "night",
+          146.66
+        ],
+        [
+          "than",
+          146.88
+        ]
+      ]
+    ],
+    [
+      147.88,
+      [
+        [
+          "in",
+          147.18
+        ],
+        [
+          "the",
+          147.32
+        ],
+        [
+          "morning.",
+          147.36
+        ]
+      ]
+    ],
+    [
+      150.41,
+      [
+        [
+          "Third,",
+          148.29
+        ],
+        [
+          "fat",
+          148.84
+        ],
+        [
+          "tissue",
+          149.16
+        ],
+        [
+          "biopsies",
+          149.46
+        ],
+        [
+          "showed",
+          150.12
+        ]
+      ]
+    ],
+    [
+      152.73,
+      [
+        [
+          "gene",
+          150.44
+        ],
+        [
+          "pathways",
+          150.68
+        ],
+        [
+          "gently",
+          151.08
+        ],
+        [
+          "tilting",
+          151.68
+        ],
+        [
+          "away",
+          152.26
+        ],
+        [
+          "from",
+          152.48
+        ]
+      ]
+    ],
+    [
+      155.0,
+      [
+        [
+          "burning",
+          152.76
+        ],
+        [
+          "fat",
+          153.06
+        ],
+        [
+          "and",
+          153.4
+        ],
+        [
+          "toward",
+          153.88
+        ],
+        [
+          "storing",
+          154.12
+        ],
+        [
+          "it.",
+          154.5
+        ]
+      ]
+    ],
+    [
+      156.92,
+      [
+        [
+          "Not",
+          155.27
+        ],
+        [
+          "a",
+          155.4
+        ],
+        [
+          "huge",
+          155.5
+        ],
+        [
+          "overnight",
+          155.74
+        ],
+        [
+          "explosion\u2014",
+          156.16
+        ]
+      ]
+    ],
+    [
+      159.39,
+      [
+        [
+          "just",
+          157.24
+        ],
+        [
+          "a",
+          157.46
+        ],
+        [
+          "quiet",
+          157.6
+        ],
+        [
+          "biological",
+          158.06
+        ],
+        [
+          "nudge,",
+          158.48
+        ]
+      ]
+    ],
+    [
+      161.38,
+      [
+        [
+          "stacking",
+          159.42
+        ],
+        [
+          "up",
+          159.7
+        ],
+        [
+          "week",
+          160.1
+        ],
+        [
+          "after",
+          160.44
+        ],
+        [
+          "week.",
+          160.9
+        ]
+      ]
+    ],
+    [
+      163.39,
+      [
+        [
+          "Still,",
+          161.845
+        ],
+        [
+          "biology",
+          162.38
+        ],
+        [
+          "is",
+          162.66
+        ],
+        [
+          "only",
+          163.16
+        ]
+      ]
+    ],
+    [
+      164.8,
+      [
+        [
+          "the",
+          163.42
+        ],
+        [
+          "smaller",
+          163.56
+        ],
+        [
+          "piece",
+          163.86
+        ],
+        [
+          "of",
+          164.14
+        ],
+        [
+          "the",
+          164.32
+        ],
+        [
+          "puzzle.",
+          164.38
+        ]
+      ]
+    ],
+    [
+      166.83,
+      [
+        [
+          "The",
+          165.21
+        ],
+        [
+          "much",
+          165.28
+        ],
+        [
+          "bigger",
+          165.46
+        ],
+        [
+          "reason",
+          165.82
+        ],
+        [
+          "late-night",
+          166.14
+        ],
+        [
+          "eating",
+          166.6
+        ]
+      ]
+    ],
+    [
+      168.59,
+      [
+        [
+          "shows",
+          166.86
+        ],
+        [
+          "up",
+          167.18
+        ],
+        [
+          "on",
+          167.42
+        ],
+        [
+          "the",
+          167.58
+        ],
+        [
+          "scale",
+          167.68
+        ],
+        [
+          "has",
+          167.96
+        ],
+        [
+          "nothing",
+          168.3
+        ]
+      ]
+    ],
+    [
+      170.06,
+      [
+        [
+          "to",
+          168.62
+        ],
+        [
+          "do",
+          168.88
+        ],
+        [
+          "with",
+          169.04
+        ],
+        [
+          "magic",
+          169.26
+        ],
+        [
+          "clocks\u2014",
+          169.58
+        ]
+      ]
+    ],
+    [
+      172.23,
+      [
+        [
+          "and",
+          170.5
+        ],
+        [
+          "everything",
+          170.64
+        ],
+        [
+          "to",
+          171.1
+        ],
+        [
+          "do",
+          171.5
+        ],
+        [
+          "with",
+          171.62
+        ],
+        [
+          "what",
+          171.78
+        ],
+        [
+          "happens",
+          171.92
+        ]
+      ]
+    ],
+    [
+      174.515,
+      [
+        [
+          "in",
+          172.26
+        ],
+        [
+          "your",
+          172.52
+        ],
+        [
+          "kitchen",
+          172.62
+        ],
+        [
+          "at",
+          172.9
+        ],
+        [
+          "eleven",
+          173.26
+        ],
+        [
+          "P.M.",
+          173.777
+        ]
+      ]
+    ],
+    [
+      177.2,
+      [
+        [
+          "Think",
+          174.675
+        ],
+        [
+          "honestly",
+          174.76
+        ],
+        [
+          "about",
+          175.14
+        ],
+        [
+          "your",
+          175.66
+        ],
+        [
+          "last",
+          175.86
+        ],
+        [
+          "midnight",
+          176.12
+        ],
+        [
+          "snack.",
+          176.52
+        ]
+      ]
+    ],
+    [
+      179.35,
+      [
+        [
+          "Was",
+          177.58
+        ],
+        [
+          "it",
+          177.76
+        ],
+        [
+          "a",
+          177.9
+        ],
+        [
+          "balanced",
+          177.96
+        ],
+        [
+          "plate",
+          178.32
+        ],
+        [
+          "of",
+          178.7
+        ],
+        [
+          "steamed",
+          178.96
+        ]
+      ]
+    ],
+    [
+      180.78,
+      [
+        [
+          "broccoli",
+          179.38
+        ],
+        [
+          "and",
+          179.66
+        ],
+        [
+          "grilled",
+          180.06
+        ],
+        [
+          "chicken?",
+          180.26
+        ]
+      ]
+    ],
+    [
+      182.1,
+      [
+        [
+          "Probably",
+          181.235
+        ],
+        [
+          "not.",
+          181.46
+        ]
+      ]
+    ],
+    [
+      185.03,
+      [
+        [
+          "Late",
+          182.64
+        ],
+        [
+          "at",
+          182.8
+        ],
+        [
+          "night,",
+          182.96
+        ],
+        [
+          "almost",
+          183.54
+        ],
+        [
+          "nobody",
+          183.74
+        ],
+        [
+          "snacks",
+          184.26
+        ],
+        [
+          "because",
+          184.58
+        ]
+      ]
+    ],
+    [
+      186.08,
+      [
+        [
+          "they",
+          185.06
+        ],
+        [
+          "missed",
+          185.24
+        ],
+        [
+          "dinner.",
+          185.46
+        ]
+      ]
+    ],
+    [
+      188.18,
+      [
+        [
+          "Those",
+          186.54
+        ],
+        [
+          "midnight",
+          186.74
+        ],
+        [
+          "bowls",
+          186.98
+        ],
+        [
+          "of",
+          187.42
+        ],
+        [
+          "noodles,",
+          187.72
+        ]
+      ]
+    ],
+    [
+      189.05,
+      [
+        [
+          "chips,",
+          188.34
+        ],
+        [
+          "cookies,",
+          188.84
+        ]
+      ]
+    ],
+    [
+      189.91,
+      [
+        [
+          "and",
+          189.08
+        ],
+        [
+          "ice",
+          189.44
+        ],
+        [
+          "cream",
+          189.62
+        ]
+      ]
+    ],
+    [
+      192.16,
+      [
+        [
+          "are",
+          189.94
+        ],
+        [
+          "usually",
+          190.18
+        ],
+        [
+          "pure",
+          190.62
+        ],
+        [
+          "bonus",
+          191.14
+        ],
+        [
+          "calories\u2014",
+          191.64
+        ]
+      ]
+    ],
+    [
+      194.65,
+      [
+        [
+          "stacked",
+          192.52
+        ],
+        [
+          "right",
+          193.04
+        ],
+        [
+          "on",
+          193.56
+        ],
+        [
+          "top",
+          193.86
+        ],
+        [
+          "of",
+          194.1
+        ],
+        [
+          "a",
+          194.38
+        ],
+        [
+          "full",
+          194.44
+        ]
+      ]
+    ],
+    [
+      195.46,
+      [
+        [
+          "day's",
+          194.68
+        ],
+        [
+          "meals.",
+          195.1
+        ]
+      ]
+    ],
+    [
+      198.84,
+      [
+        [
+          "Worse,",
+          196.035
+        ],
+        [
+          "willpower",
+          196.7
+        ],
+        [
+          "behaves",
+          196.92
+        ],
+        [
+          "like",
+          197.56
+        ],
+        [
+          "a",
+          197.94
+        ],
+        [
+          "phone",
+          198.04
+        ],
+        [
+          "battery.",
+          198.24
+        ]
+      ]
+    ],
+    [
+      200.71,
+      [
+        [
+          "After",
+          199.2
+        ],
+        [
+          "twelve",
+          199.44
+        ],
+        [
+          "hours",
+          199.72
+        ],
+        [
+          "of",
+          200.2
+        ],
+        [
+          "work,",
+          200.4
+        ]
+      ]
+    ],
+    [
+      202.48,
+      [
+        [
+          "decisions,",
+          200.74
+        ],
+        [
+          "and",
+          201.62
+        ],
+        [
+          "stress,",
+          201.86
+        ]
+      ]
+    ],
+    [
+      204.91,
+      [
+        [
+          "the",
+          202.92
+        ],
+        [
+          "decision-making",
+          203.02
+        ],
+        [
+          "part",
+          203.78
+        ],
+        [
+          "of",
+          204.12
+        ],
+        [
+          "your",
+          204.3
+        ],
+        [
+          "brain",
+          204.4
+        ],
+        [
+          "is",
+          204.7
+        ]
+      ]
+    ],
+    [
+      206.885,
+      [
+        [
+          "running",
+          204.94
+        ],
+        [
+          "on",
+          205.18
+        ],
+        [
+          "five",
+          205.52
+        ],
+        [
+          "percent.",
+          206.093
+        ]
+      ]
+    ],
+    [
+      209.19,
+      [
+        [
+          "When",
+          207.045
+        ],
+        [
+          "you're",
+          207.12
+        ],
+        [
+          "tired,",
+          207.28
+        ],
+        [
+          "your",
+          207.98
+        ],
+        [
+          "brain",
+          208.1
+        ],
+        [
+          "stops",
+          208.38
+        ],
+        [
+          "caring",
+          208.78
+        ]
+      ]
+    ],
+    [
+      210.65,
+      [
+        [
+          "about",
+          209.22
+        ],
+        [
+          "next",
+          209.6
+        ],
+        [
+          "month's",
+          209.78
+        ],
+        [
+          "health",
+          210.26
+        ],
+        [
+          "goals",
+          210.4
+        ]
+      ]
+    ],
+    [
+      213.23,
+      [
+        [
+          "and",
+          210.68
+        ],
+        [
+          "reaches",
+          211.3
+        ],
+        [
+          "straight",
+          211.46
+        ],
+        [
+          "for",
+          211.96
+        ],
+        [
+          "fast",
+          212.22
+        ],
+        [
+          "sugar,",
+          212.56
+        ]
+      ]
+    ],
+    [
+      214.24,
+      [
+        [
+          "salt,",
+          213.26
+        ],
+        [
+          "and",
+          213.6
+        ],
+        [
+          "fat\u2014",
+          213.82
+        ]
+      ]
+    ],
+    [
+      216.59,
+      [
+        [
+          "often",
+          214.58
+        ],
+        [
+          "while",
+          215.0
+        ],
+        [
+          "staring",
+          215.26
+        ],
+        [
+          "at",
+          215.56
+        ],
+        [
+          "a",
+          215.86
+        ],
+        [
+          "glowing",
+          215.92
+        ],
+        [
+          "screen",
+          216.14
+        ]
+      ]
+    ],
+    [
+      217.79,
+      [
+        [
+          "so",
+          216.62
+        ],
+        [
+          "you",
+          217.02
+        ],
+        [
+          "don't",
+          217.14
+        ],
+        [
+          "even",
+          217.36
+        ],
+        [
+          "notice",
+          217.4
+        ]
+      ]
+    ],
+    [
+      219.16,
+      [
+        [
+          "half",
+          217.82
+        ],
+        [
+          "the",
+          218.16
+        ],
+        [
+          "bag",
+          218.34
+        ],
+        [
+          "disappearing.",
+          218.5
+        ]
+      ]
+    ],
+    [
+      222.2,
+      [
+        [
+          "Eating",
+          219.86
+        ],
+        [
+          "five",
+          219.9
+        ],
+        [
+          "hundred",
+          220.13
+        ],
+        [
+          "extra",
+          220.4
+        ],
+        [
+          "calories",
+          220.86
+        ],
+        [
+          "at",
+          221.4
+        ],
+        [
+          "midnight",
+          221.72
+        ]
+      ]
+    ],
+    [
+      223.97,
+      [
+        [
+          "doesn't",
+          222.46
+        ],
+        [
+          "make",
+          222.76
+        ],
+        [
+          "you",
+          222.9
+        ],
+        [
+          "gain",
+          223.06
+        ],
+        [
+          "weight",
+          223.26
+        ],
+        [
+          "because",
+          223.52
+        ]
+      ]
+    ],
+    [
+      224.41,
+      [
+        [
+          "it's",
+          224.0
+        ],
+        [
+          "midnight.",
+          224.24
+        ]
+      ]
+    ],
+    [
+      226.855,
+      [
+        [
+          "It",
+          224.44
+        ],
+        [
+          "makes",
+          225.0
+        ],
+        [
+          "you",
+          225.48
+        ],
+        [
+          "gain",
+          225.74
+        ],
+        [
+          "weight",
+          225.96
+        ],
+        [
+          "because",
+          226.3
+        ],
+        [
+          "you",
+          226.72
+        ]
+      ]
+    ],
+    [
+      229.06,
+      [
+        [
+          "just",
+          226.88
+        ],
+        [
+          "ate",
+          227.12
+        ],
+        [
+          "five",
+          227.32
+        ],
+        [
+          "hundred",
+          227.54
+        ],
+        [
+          "extra",
+          227.76
+        ],
+        [
+          "calories.",
+          228.38
+        ]
+      ]
+    ],
+    [
+      232.2,
+      [
+        [
+          "There's",
+          229.71
+        ],
+        [
+          "a",
+          229.98
+        ],
+        [
+          "second",
+          230.06
+        ],
+        [
+          "domino",
+          230.38
+        ],
+        [
+          "nobody",
+          230.86
+        ],
+        [
+          "talks",
+          231.26
+        ],
+        [
+          "about:",
+          231.58
+        ]
+      ]
+    ],
+    [
+      234.39,
+      [
+        [
+          "what",
+          232.32
+        ],
+        [
+          "a",
+          232.58
+        ],
+        [
+          "heavy",
+          232.72
+        ],
+        [
+          "late",
+          233.1
+        ],
+        [
+          "meal",
+          233.5
+        ],
+        [
+          "does",
+          233.84
+        ],
+        [
+          "to",
+          234.16
+        ]
+      ]
+    ],
+    [
+      235.06,
+      [
+        [
+          "your",
+          234.42
+        ],
+        [
+          "pillow.",
+          234.58
+        ]
+      ]
+    ],
+    [
+      237.85,
+      [
+        [
+          "Normally,",
+          235.54
+        ],
+        [
+          "as",
+          236.22
+        ],
+        [
+          "bedtime",
+          236.46
+        ],
+        [
+          "approaches,",
+          236.9
+        ]
+      ]
+    ],
+    [
+      240.11,
+      [
+        [
+          "your",
+          237.88
+        ],
+        [
+          "core",
+          238.0
+        ],
+        [
+          "body",
+          238.26
+        ],
+        [
+          "temperature",
+          238.56
+        ],
+        [
+          "drops",
+          239.08
+        ],
+        [
+          "by",
+          239.58
+        ],
+        [
+          "about",
+          239.92
+        ]
+      ]
+    ],
+    [
+      241.36,
+      [
+        [
+          "one",
+          240.14
+        ],
+        [
+          "degree",
+          240.46
+        ],
+        [
+          "Celsius\u2014",
+          240.8
+        ]
+      ]
+    ],
+    [
+      244.03,
+      [
+        [
+          "a",
+          242.0
+        ],
+        [
+          "signal",
+          242.16
+        ],
+        [
+          "telling",
+          242.54
+        ],
+        [
+          "your",
+          242.84
+        ],
+        [
+          "brain",
+          243.12
+        ],
+        [
+          "it's",
+          243.78
+        ],
+        [
+          "time",
+          243.88
+        ]
+      ]
+    ],
+    [
+      244.86,
+      [
+        [
+          "for",
+          244.06
+        ],
+        [
+          "deep",
+          244.26
+        ],
+        [
+          "sleep.",
+          244.4
+        ]
+      ]
+    ],
+    [
+      247.37,
+      [
+        [
+          "Drop",
+          245.3
+        ],
+        [
+          "a",
+          245.46
+        ],
+        [
+          "heavy,",
+          245.62
+        ],
+        [
+          "greasy",
+          246.2
+        ],
+        [
+          "meal",
+          246.66
+        ],
+        [
+          "into",
+          246.92
+        ],
+        [
+          "your",
+          247.2
+        ]
+      ]
+    ],
+    [
+      248.61,
+      [
+        [
+          "stomach",
+          247.4
+        ],
+        [
+          "right",
+          247.66
+        ],
+        [
+          "before",
+          248.04
+        ],
+        [
+          "bed,",
+          248.3
+        ]
+      ]
+    ],
+    [
+      251.17,
+      [
+        [
+          "and",
+          248.64
+        ],
+        [
+          "digestion",
+          249.1
+        ],
+        [
+          "cranks",
+          249.44
+        ],
+        [
+          "internal",
+          250.1
+        ],
+        [
+          "heat",
+          250.5
+        ],
+        [
+          "right",
+          250.86
+        ]
+      ]
+    ],
+    [
+      251.69,
+      [
+        [
+          "back",
+          251.2
+        ],
+        [
+          "up",
+          251.48
+        ]
+      ]
+    ],
+    [
+      253.72,
+      [
+        [
+          "while",
+          251.72
+        ],
+        [
+          "forcing",
+          251.98
+        ],
+        [
+          "blood",
+          252.32
+        ],
+        [
+          "flow",
+          252.62
+        ],
+        [
+          "to",
+          252.9
+        ],
+        [
+          "your",
+          253.16
+        ],
+        [
+          "gut.",
+          253.28
+        ]
+      ]
+    ],
+    [
+      256.51,
+      [
+        [
+          "Lying",
+          254.145
+        ],
+        [
+          "flat",
+          254.42
+        ],
+        [
+          "too",
+          254.68
+        ],
+        [
+          "soon",
+          254.98
+        ],
+        [
+          "also",
+          255.46
+        ],
+        [
+          "makes",
+          255.96
+        ],
+        [
+          "stomach",
+          256.2
+        ]
+      ]
+    ],
+    [
+      258.8,
+      [
+        [
+          "acid",
+          256.54
+        ],
+        [
+          "much",
+          256.96
+        ],
+        [
+          "more",
+          257.26
+        ],
+        [
+          "likely",
+          257.58
+        ],
+        [
+          "to",
+          257.88
+        ],
+        [
+          "creep",
+          258.12
+        ],
+        [
+          "upward,",
+          258.28
+        ]
+      ]
+    ],
+    [
+      260.03,
+      [
+        [
+          "triggering",
+          259.12
+        ],
+        [
+          "heartburn",
+          259.48
+        ]
+      ]
+    ],
+    [
+      261.82,
+      [
+        [
+          "or",
+          260.06
+        ],
+        [
+          "restless",
+          260.32
+        ],
+        [
+          "tossing",
+          260.6
+        ],
+        [
+          "and",
+          261.04
+        ],
+        [
+          "turning.",
+          261.36
+        ]
+      ]
+    ],
+    [
+      263.74,
+      [
+        [
+          "Even",
+          262.345
+        ],
+        [
+          "if",
+          262.52
+        ],
+        [
+          "you",
+          262.66
+        ],
+        [
+          "still",
+          262.78
+        ],
+        [
+          "fall",
+          263.0
+        ],
+        [
+          "asleep,",
+          263.24
+        ]
+      ]
+    ],
+    [
+      266.28,
+      [
+        [
+          "your",
+          264.04
+        ],
+        [
+          "deep",
+          264.12
+        ],
+        [
+          "restorative",
+          264.44
+        ],
+        [
+          "sleep",
+          264.96
+        ],
+        [
+          "gets",
+          265.22
+        ],
+        [
+          "choppier.",
+          265.44
+        ]
+      ]
+    ],
+    [
+      269.11,
+      [
+        [
+          "And",
+          266.585
+        ],
+        [
+          "here's",
+          266.7
+        ],
+        [
+          "the",
+          267.12
+        ],
+        [
+          "sneaky",
+          267.26
+        ],
+        [
+          "chain",
+          267.62
+        ],
+        [
+          "reaction:",
+          268.02
+        ]
+      ]
+    ],
+    [
+      271.53,
+      [
+        [
+          "just",
+          269.14
+        ],
+        [
+          "one",
+          269.32
+        ],
+        [
+          "rough",
+          269.68
+        ],
+        [
+          "night",
+          270.22
+        ],
+        [
+          "of",
+          270.6
+        ],
+        [
+          "broken",
+          270.82
+        ],
+        [
+          "sleep",
+          271.04
+        ]
+      ]
+    ],
+    [
+      274.23,
+      [
+        [
+          "spikes",
+          271.56
+        ],
+        [
+          "your",
+          272.1
+        ],
+        [
+          "hunger",
+          272.48
+        ],
+        [
+          "hormone",
+          272.76
+        ],
+        [
+          "ghrelin",
+          273.24
+        ],
+        [
+          "the",
+          274.0
+        ],
+        [
+          "very",
+          274.08
+        ]
+      ]
+    ],
+    [
+      275.1,
+      [
+        [
+          "next",
+          274.26
+        ],
+        [
+          "morning,",
+          274.52
+        ]
+      ]
+    ],
+    [
+      276.61,
+      [
+        [
+          "blunts",
+          275.34
+        ],
+        [
+          "your",
+          275.64
+        ],
+        [
+          "sense",
+          275.84
+        ],
+        [
+          "of",
+          276.02
+        ],
+        [
+          "fullness,",
+          276.24
+        ]
+      ]
+    ],
+    [
+      278.81,
+      [
+        [
+          "and",
+          276.64
+        ],
+        [
+          "makes",
+          277.04
+        ],
+        [
+          "high-calorie",
+          277.2
+        ],
+        [
+          "snacks",
+          277.94
+        ],
+        [
+          "look",
+          278.18
+        ],
+        [
+          "twice",
+          278.56
+        ]
+      ]
+    ],
+    [
+      279.29,
+      [
+        [
+          "as",
+          278.84
+        ],
+        [
+          "tempting",
+          279.1
+        ]
+      ]
+    ],
+    [
+      280.34,
+      [
+        [
+          "by",
+          279.32
+        ],
+        [
+          "three",
+          279.72
+        ],
+        [
+          "P.M.",
+          279.98
+        ]
+      ]
+    ],
+    [
+      283.49,
+      [
+        [
+          "One",
+          281.26
+        ],
+        [
+          "heavy",
+          281.42
+        ],
+        [
+          "midnight",
+          281.74
+        ],
+        [
+          "meal",
+          282.0
+        ],
+        [
+          "doesn't",
+          282.44
+        ],
+        [
+          "just",
+          283.12
+        ],
+        [
+          "add",
+          283.28
+        ]
+      ]
+    ],
+    [
+      284.48,
+      [
+        [
+          "calories",
+          283.52
+        ],
+        [
+          "tonight\u2014",
+          283.9
+        ]
+      ]
+    ],
+    [
+      287.48,
+      [
+        [
+          "it",
+          284.98
+        ],
+        [
+          "quietly",
+          285.1
+        ],
+        [
+          "sabotages",
+          285.34
+        ],
+        [
+          "your",
+          286.32
+        ],
+        [
+          "appetite",
+          286.5
+        ],
+        [
+          "tomorrow.",
+          286.7
+        ]
+      ]
+    ],
+    [
+      289.175,
+      [
+        [
+          "So",
+          288.175
+        ],
+        [
+          "does",
+          288.3
+        ],
+        [
+          "that",
+          288.44
+        ],
+        [
+          "mean",
+          288.6
+        ],
+        [
+          "you",
+          288.78
+        ],
+        [
+          "have",
+          288.94
+        ],
+        [
+          "to",
+          289.08
+        ]
+      ]
+    ],
+    [
+      290.77,
+      [
+        [
+          "starve",
+          289.2
+        ],
+        [
+          "yourself",
+          289.5
+        ],
+        [
+          "if",
+          289.9
+        ],
+        [
+          "you",
+          290.24
+        ],
+        [
+          "work",
+          290.38
+        ],
+        [
+          "late",
+          290.58
+        ]
+      ]
+    ],
+    [
+      292.795,
+      [
+        [
+          "or",
+          290.8
+        ],
+        [
+          "hit",
+          291.08
+        ],
+        [
+          "the",
+          291.22
+        ],
+        [
+          "gym",
+          291.36
+        ],
+        [
+          "at",
+          291.6
+        ],
+        [
+          "nine",
+          291.74
+        ],
+        [
+          "P.M.?",
+          292.158
+        ]
+      ]
+    ],
+    [
+      293.7,
+      [
+        [
+          "Not",
+          292.955
+        ],
+        [
+          "at",
+          293.12
+        ],
+        [
+          "all.",
+          293.3
+        ]
+      ]
+    ],
+    [
+      295.87,
+      [
+        [
+          "If",
+          294.14
+        ],
+        [
+          "you",
+          294.22
+        ],
+        [
+          "genuinely",
+          294.34
+        ],
+        [
+          "haven't",
+          294.78
+        ],
+        [
+          "hit",
+          295.38
+        ],
+        [
+          "your",
+          295.54
+        ],
+        [
+          "daily",
+          295.7
+        ]
+      ]
+    ],
+    [
+      298.19,
+      [
+        [
+          "calories,",
+          295.9
+        ],
+        [
+          "eating",
+          296.9
+        ],
+        [
+          "a",
+          297.1
+        ],
+        [
+          "late",
+          297.3
+        ],
+        [
+          "dinner",
+          297.48
+        ],
+        [
+          "won't",
+          297.76
+        ]
+      ]
+    ],
+    [
+      299.58,
+      [
+        [
+          "magically",
+          298.22
+        ],
+        [
+          "betray",
+          298.6
+        ],
+        [
+          "you.",
+          299.0
+        ]
+      ]
+    ],
+    [
+      301.57,
+      [
+        [
+          "Going",
+          299.84
+        ],
+        [
+          "to",
+          300.06
+        ],
+        [
+          "bed",
+          300.26
+        ],
+        [
+          "with",
+          300.42
+        ],
+        [
+          "your",
+          300.6
+        ],
+        [
+          "stomach",
+          300.74
+        ],
+        [
+          "growling",
+          301.06
+        ]
+      ]
+    ],
+    [
+      303.49,
+      [
+        [
+          "can",
+          301.6
+        ],
+        [
+          "wreck",
+          301.8
+        ],
+        [
+          "your",
+          302.04
+        ],
+        [
+          "sleep",
+          302.28
+        ],
+        [
+          "just",
+          302.6
+        ],
+        [
+          "as",
+          302.94
+        ],
+        [
+          "badly",
+          303.18
+        ]
+      ]
+    ],
+    [
+      304.46,
+      [
+        [
+          "as",
+          303.52
+        ],
+        [
+          "overeating.",
+          303.78
+        ]
+      ]
+    ],
+    [
+      306.33,
+      [
+        [
+          "What",
+          304.985
+        ],
+        [
+          "researchers",
+          305.08
+        ],
+        [
+          "actually",
+          305.4
+        ],
+        [
+          "recommend",
+          306.0
+        ]
+      ]
+    ],
+    [
+      308.8,
+      [
+        [
+          "is",
+          306.36
+        ],
+        [
+          "far",
+          306.74
+        ],
+        [
+          "simpler",
+          307.02
+        ],
+        [
+          "than",
+          307.44
+        ],
+        [
+          "a",
+          307.7
+        ],
+        [
+          "strict",
+          307.8
+        ],
+        [
+          "eight",
+          308.04
+        ]
+      ]
+    ],
+    [
+      309.93,
+      [
+        [
+          "P.M.",
+          308.83
+        ],
+        [
+          "curfew:",
+          309.62
+        ]
+      ]
+    ],
+    [
+      312.17,
+      [
+        [
+          "align",
+          309.96
+        ],
+        [
+          "most",
+          310.48
+        ],
+        [
+          "of",
+          310.96
+        ],
+        [
+          "your",
+          311.18
+        ],
+        [
+          "calories",
+          311.28
+        ],
+        [
+          "with",
+          311.64
+        ],
+        [
+          "daylight",
+          311.94
+        ]
+      ]
+    ],
+    [
+      313.23,
+      [
+        [
+          "when",
+          312.2
+        ],
+        [
+          "your",
+          312.62
+        ],
+        [
+          "metabolism",
+          312.76
+        ]
+      ]
+    ],
+    [
+      315.48,
+      [
+        [
+          "and",
+          313.26
+        ],
+        [
+          "insulin",
+          313.72
+        ],
+        [
+          "sensitivity",
+          314.06
+        ],
+        [
+          "peak,",
+          314.74
+        ]
+      ]
+    ],
+    [
+      317.51,
+      [
+        [
+          "and",
+          315.77
+        ],
+        [
+          "aim",
+          316.06
+        ],
+        [
+          "to",
+          316.3
+        ],
+        [
+          "finish",
+          316.56
+        ],
+        [
+          "heavy",
+          316.82
+        ],
+        [
+          "meals",
+          317.16
+        ]
+      ]
+    ],
+    [
+      319.96,
+      [
+        [
+          "two",
+          317.54
+        ],
+        [
+          "to",
+          318.08
+        ],
+        [
+          "three",
+          318.34
+        ],
+        [
+          "hours",
+          318.58
+        ],
+        [
+          "before",
+          318.92
+        ],
+        [
+          "bed.",
+          319.36
+        ]
+      ]
+    ],
+    [
+      322.6,
+      [
+        [
+          "If",
+          320.4
+        ],
+        [
+          "genuine",
+          320.46
+        ],
+        [
+          "hunger",
+          320.8
+        ],
+        [
+          "hits",
+          321.22
+        ],
+        [
+          "late",
+          321.66
+        ],
+        [
+          "anyway,",
+          321.94
+        ]
+      ]
+    ],
+    [
+      324.37,
+      [
+        [
+          "skip",
+          322.88
+        ],
+        [
+          "the",
+          323.24
+        ],
+        [
+          "endless",
+          323.44
+        ],
+        [
+          "bag",
+          323.66
+        ],
+        [
+          "of",
+          324.04
+        ],
+        [
+          "chips",
+          324.18
+        ]
+      ]
+    ],
+    [
+      326.27,
+      [
+        [
+          "and",
+          324.4
+        ],
+        [
+          "go",
+          324.78
+        ],
+        [
+          "for",
+          324.96
+        ],
+        [
+          "something",
+          325.14
+        ],
+        [
+          "small,",
+          325.42
+        ]
+      ]
+    ],
+    [
+      328.56,
+      [
+        [
+          "light,",
+          326.3
+        ],
+        [
+          "and",
+          326.88
+        ],
+        [
+          "high",
+          327.1
+        ],
+        [
+          "in",
+          327.36
+        ],
+        [
+          "protein",
+          327.52
+        ],
+        [
+          "or",
+          327.9
+        ],
+        [
+          "fiber\u2014",
+          328.14
+        ]
+      ]
+    ],
+    [
+      330.93,
+      [
+        [
+          "like",
+          329.1
+        ],
+        [
+          "Greek",
+          329.16
+        ],
+        [
+          "yogurt,",
+          329.42
+        ],
+        [
+          "a",
+          330.16
+        ],
+        [
+          "handful",
+          330.2
+        ],
+        [
+          "of",
+          330.46
+        ],
+        [
+          "nuts,",
+          330.72
+        ]
+      ]
+    ],
+    [
+      332.02,
+      [
+        [
+          "or",
+          330.96
+        ],
+        [
+          "a",
+          331.5
+        ],
+        [
+          "banana.",
+          331.64
+        ]
+      ]
+    ],
+    [
+      333.63,
+      [
+        [
+          "Enough",
+          332.42
+        ],
+        [
+          "to",
+          332.76
+        ],
+        [
+          "quiet",
+          332.94
+        ],
+        [
+          "your",
+          333.12
+        ],
+        [
+          "stomach",
+          333.36
+        ]
+      ]
+    ],
+    [
+      335.35,
+      [
+        [
+          "without",
+          333.66
+        ],
+        [
+          "keeping",
+          333.96
+        ],
+        [
+          "your",
+          334.32
+        ],
+        [
+          "digestive",
+          334.56
+        ],
+        [
+          "system",
+          334.78
+        ]
+      ]
+    ],
+    [
+      336.68,
+      [
+        [
+          "working",
+          335.38
+        ],
+        [
+          "the",
+          335.68
+        ],
+        [
+          "night",
+          336.02
+        ],
+        [
+          "shift.",
+          336.2
+        ]
+      ]
+    ],
+    [
+      338.55,
+      [
+        [
+          "So",
+          337.275
+        ],
+        [
+          "the",
+          337.4
+        ],
+        [
+          "next",
+          337.5
+        ],
+        [
+          "time",
+          337.66
+        ],
+        [
+          "the",
+          337.96
+        ],
+        [
+          "fridge",
+          338.14
+        ],
+        [
+          "light",
+          338.32
+        ]
+      ]
+    ],
+    [
+      339.82,
+      [
+        [
+          "hits",
+          338.58
+        ],
+        [
+          "your",
+          338.84
+        ],
+        [
+          "face",
+          339.02
+        ],
+        [
+          "at",
+          339.24
+        ],
+        [
+          "midnight,",
+          339.44
+        ]
+      ]
+    ],
+    [
+      341.775,
+      [
+        [
+          "you",
+          340.2
+        ],
+        [
+          "don't",
+          340.32
+        ],
+        [
+          "need",
+          340.68
+        ],
+        [
+          "to",
+          340.78
+        ],
+        [
+          "panic",
+          340.92
+        ],
+        [
+          "about",
+          341.22
+        ],
+        [
+          "an",
+          341.64
+        ]
+      ]
+    ],
+    [
+      345.22,
+      [
+        [
+          "imaginary",
+          341.8
+        ],
+        [
+          "eight",
+          342.4
+        ],
+        [
+          "P.M.",
+          343.267
+        ],
+        [
+          "curse.",
+          344.134
+        ]
+      ]
+    ],
+    [
+      347.54,
+      [
+        [
+          "Food",
+          345.38
+        ],
+        [
+          "doesn't",
+          345.56
+        ],
+        [
+          "suddenly",
+          346.02
+        ],
+        [
+          "turn",
+          346.36
+        ],
+        [
+          "toxic",
+          346.7
+        ],
+        [
+          "when",
+          347.14
+        ],
+        [
+          "the",
+          347.46
+        ]
+      ]
+    ],
+    [
+      348.52,
+      [
+        [
+          "sun",
+          347.54
+        ],
+        [
+          "goes",
+          347.76
+        ],
+        [
+          "down.",
+          347.96
+        ]
+      ]
+    ],
+    [
+      351.39,
+      [
+        [
+          "Total",
+          348.72
+        ],
+        [
+          "daily",
+          349.0
+        ],
+        [
+          "calories",
+          349.34
+        ],
+        [
+          "still",
+          349.9
+        ],
+        [
+          "drive",
+          350.32
+        ],
+        [
+          "the",
+          350.68
+        ],
+        [
+          "bus\u2014",
+          350.98
+        ]
+      ]
+    ],
+    [
+      353.22,
+      [
+        [
+          "always",
+          351.42
+        ],
+        [
+          "have,",
+          351.7
+        ],
+        [
+          "always",
+          352.36
+        ],
+        [
+          "will.",
+          352.72
+        ]
+      ]
+    ],
+    [
+      356.01,
+      [
+        [
+          "Late-night",
+          353.86
+        ],
+        [
+          "eating",
+          354.08
+        ],
+        [
+          "just",
+          354.46
+        ],
+        [
+          "makes",
+          354.82
+        ],
+        [
+          "it",
+          355.0
+        ],
+        [
+          "much",
+          355.2
+        ],
+        [
+          "easier",
+          355.52
+        ]
+      ]
+    ],
+    [
+      357.84,
+      [
+        [
+          "to",
+          356.04
+        ],
+        [
+          "accidentally",
+          356.32
+        ],
+        [
+          "step",
+          356.72
+        ],
+        [
+          "on",
+          357.12
+        ],
+        [
+          "the",
+          357.28
+        ],
+        [
+          "gas:",
+          357.38
+        ]
+      ]
+    ],
+    [
+      359.99,
+      [
+        [
+          "a",
+          358.16
+        ],
+        [
+          "slightly",
+          358.2
+        ],
+        [
+          "slower",
+          358.52
+        ],
+        [
+          "internal",
+          359.08
+        ],
+        [
+          "furnace,",
+          359.54
+        ]
+      ]
+    ],
+    [
+      361.62,
+      [
+        [
+          "choppier",
+          360.02
+        ],
+        [
+          "sleep,",
+          361.1
+        ]
+      ]
+    ],
+    [
+      362.98,
+      [
+        [
+          "tired",
+          362.0
+        ],
+        [
+          "decision-making,",
+          362.04
+        ]
+      ]
+    ],
+    [
+      365.14,
+      [
+        [
+          "and",
+          363.26
+        ],
+        [
+          "a",
+          363.44
+        ],
+        [
+          "kitchen",
+          363.5
+        ],
+        [
+          "full",
+          363.8
+        ],
+        [
+          "of",
+          364.18
+        ],
+        [
+          "easy",
+          364.38
+        ],
+        [
+          "snacks.",
+          364.56
+        ]
+      ]
+    ],
+    [
+      366.89,
+      [
+        [
+          "It's",
+          365.745
+        ],
+        [
+          "not",
+          365.92
+        ],
+        [
+          "the",
+          366.06
+        ],
+        [
+          "clock",
+          366.22
+        ],
+        [
+          "on",
+          366.36
+        ],
+        [
+          "the",
+          366.58
+        ],
+        [
+          "wall",
+          366.68
+        ]
+      ]
+    ],
+    [
+      367.83,
+      [
+        [
+          "that",
+          366.92
+        ],
+        [
+          "changes",
+          367.12
+        ],
+        [
+          "the",
+          367.34
+        ],
+        [
+          "food.",
+          367.6
+        ]
+      ]
+    ],
+    [
+      369.45,
+      [
+        [
+          "It's",
+          367.86
+        ],
+        [
+          "what",
+          368.66
+        ],
+        [
+          "the",
+          368.78
+        ],
+        [
+          "late",
+          368.94
+        ],
+        [
+          "hour",
+          369.18
+        ]
+      ]
+    ],
+    [
+      370.53,
+      [
+        [
+          "quietly",
+          369.48
+        ],
+        [
+          "changes",
+          369.94
+        ]
+      ]
+    ],
+    [
+      371.24,
+      [
+        [
+          "in",
+          370.56
+        ],
+        [
+          "you.",
+          370.84
+        ]
+      ]
+    ]
+  ],
+  "sfx": [
+    {
+      "time": 0.08,
+      "file": "30_crickets_night.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 4.9,
+      "reason": "Subtle -37dBFS quiet midnight kitchen ambience"
+    },
+    {
+      "time": 1.45,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 0.45,
+      "reason": "Playful comedic snap as Sticky-Note Exec panics on +5 LBS?! bathroom scale"
+    },
+    {
+      "time": 3.48,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t1",
+      "trim_start": 0.36,
+      "max_dur": 1.45,
+      "reason": "Slow analog wall clock ticking over 11:45 PM close-up"
+    },
+    {
+      "time": 5.55,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Warm pop as hungry stickman grabs midnight pizza and noodles from fridge"
+    },
+    {
+      "time": 8.75,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Tiny warning voice popping up on midnight noodle bowl"
+    },
+    {
+      "time": 11.87,
+      "file": "119_deadbolt_lock_snap.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.13,
+      "max_dur": 0.45,
+      "reason": "Heavy red padlock slamming shut on 8:00 PM CURFEW stomach"
+    },
+    {
+      "time": 19.3,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.55,
+      "reason": "Clean positive checkmark chime on CALORIE = CALORIE whiteboard"
+    },
+    {
+      "time": 22.1,
+      "file": "113_go_stone_woodblock.mp3",
+      "tier": "t1",
+      "trim_start": 0.4,
+      "max_dur": 0.42,
+      "reason": "Balanced tap as 12 PM = 11 PM golden balance scale settles level"
+    },
+    {
+      "time": 25.5,
+      "file": "02_whoosh_card.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.42,
+      "reason": "Split-screen card whoosh contrasting 8 PM CURSE vs JUST CALORIES"
+    },
+    {
+      "time": 26.94,
+      "file": "133_tympani_bing_reveal.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.2,
+      "max_dur": 0.72,
+      "reason": "Intriguing reveal sting on HALF THE STORY split pie chart"
+    },
+    {
+      "time": 28.775,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act II chapter transition to SIMPLE PHYSICS chalkboard"
+    },
+    {
+      "time": 33.24,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Bold red X slamming across NO 8 PM TRAPDOOR diagram"
+    },
+    {
+      "time": 38.5,
+      "file": "33_heartbeat.mp3",
+      "tier": "t3",
+      "trim_start": 0.07,
+      "max_dur": 4.5,
+      "reason": "Ultra-soft -37dBFS calm heartbeat pulse under sleeping body"
+    },
+    {
+      "time": 43.36,
+      "file": "09_page_flip.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "NIGHTTIME BRAIN neatly filing colorful memory folders"
+    },
+    {
+      "time": 45.83,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Tiny hard-hat workers repairing CELL REPAIR brick wall"
+    },
+    {
+      "time": 48.99,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.13,
+      "reason": "Warm lightbulb glowing softly above 40-60 KCAL/HR sleeper"
+    },
+    {
+      "time": 54.76,
+      "file": "74_bell_desk_ding.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Friendly stomach shopkeeper flipping OPEN 24/7 green sign"
+    },
+    {
+      "time": 59.34,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Golden nutrient orbs flowing gently out of smiling digestive tract"
+    },
+    {
+      "time": 63.51,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.14,
+      "max_dur": 0.6,
+      "reason": "Cheering blue cells catching glowing SAME ENERGY orbs"
+    },
+    {
+      "time": 67.3,
+      "file": "52_paper_slide.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Scientist CONTROLLED TRIALS clipboard sliding cleanly into frame"
+    },
+    {
+      "time": 75.96,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.55,
+      "reason": "Green equals sign confirming SIMILAR RESULTS trend lines"
+    },
+    {
+      "time": 78.87,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Red X over yellow 2x MIDNIGHT CALORIES sticker"
+    },
+    {
+      "time": 84.15,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t1",
+      "trim_start": 0.19,
+      "max_dur": 0.45,
+      "reason": "Curiosity beat on REAL LIFE: MATH vs midnight fridge"
+    },
+    {
+      "time": 85.555,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act III chapter transition to HARVARD 2022 brick campus"
+    },
+    {
+      "time": 94.47,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Precision lab checkmarks lighting up CONTROLLED LAB room"
+    },
+    {
+      "time": 101.82,
+      "file": "101_scanner_beep_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.06,
+      "max_dur": 0.38,
+      "reason": "Digital kitchen scale locking cleanly at 0.0 g"
+    },
+    {
+      "time": 110.3,
+      "file": "127_clock_wind_mechanical.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Scientist shifting clock forward +4 HOURS LATER"
+    },
+    {
+      "time": 115.605,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Scientist holding up CLEAR RESULTS checked clipboard"
+    },
+    {
+      "time": 120.94,
+      "file": "111_button_push_click.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.61,
+      "max_dur": 0.38,
+      "reason": "Three crisp glowing toggles clicking ON in 3 BIOLOGICAL SWITCHES"
+    },
+    {
+      "time": 131.07,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t1",
+      "trim_start": 0.13,
+      "max_dur": 0.65,
+      "reason": "Downward sweep as FULLNESS LEPTIN gauge needle drops low"
+    },
+    {
+      "time": 139.47,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.72,
+      "reason": "Warm steady energy glow on daytime THERMIC EFFECT furnace"
+    },
+    {
+      "time": 148.64,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.3,
+      "reason": "Lab microscope lens clicking onto golden FAT CELLS"
+    },
+    {
+      "time": 155.62,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Bold red X crossing out dynamite NOT OVERNIGHT"
+    },
+    {
+      "time": 157.61,
+      "file": "113_go_stone_woodblock.mp3",
+      "tier": "t1",
+      "trim_start": 0.4,
+      "max_dur": 0.4,
+      "reason": "Gentle click of finger tapping first domino A QUIET NUDGE"
+    },
+    {
+      "time": 159.74,
+      "file": "09_page_flip.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Calendar pages stepping upward WK 1 through WK 4"
+    },
+    {
+      "time": 161.865,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act IV chapter transition summarizing THREE SHIFTS biology"
+    },
+    {
+      "time": 170.92,
+      "file": "88_spotlight_turn_on.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.08,
+      "max_dur": 0.72,
+      "reason": "Bright open refrigerator beam illuminating 11:00 PM KITCHEN"
+    },
+    {
+      "time": 178.2,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t1",
+      "trim_start": 0.19,
+      "max_dur": 0.45,
+      "reason": "Comedic question mark next to BROCCOLI AT MIDNIGHT? plate"
+    },
+    {
+      "time": 181.355,
+      "file": "129_cartoon_pop_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.41,
+      "max_dur": 0.42,
+      "reason": "Laughing stickman waving NOPE! pushing broccoli plate away"
+    },
+    {
+      "time": 186.86,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Steaming cute midnight instant noodle cup popping in"
+    },
+    {
+      "time": 190.26,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.25,
+      "max_dur": 0.48,
+      "reason": "Heavy BONUS CALORIES! snack mountain landing on dinner plate"
+    },
+    {
+      "time": 196.585,
+      "file": "102_digital_watch_beep.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Low-battery warning beep on blinking red WILLPOWER: 5% bar"
+    },
+    {
+      "time": 200.81,
+      "file": "10_keyboard_type.mp3",
+      "tier": "t1",
+      "trim_start": 0.27,
+      "max_dur": 0.9,
+      "reason": "Busy office laptop typing and incoming emails overwhelming desk"
+    },
+    {
+      "time": 211.15,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Tired brain reaching eagerly for glowing donut, fries, and chips"
+    },
+    {
+      "time": 217.99,
+      "file": "85_paper_rip.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.48,
+      "reason": "Crinkly empty potato chip bag surprise with falling crumbs"
+    },
+    {
+      "time": 220.095,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.25,
+      "max_dur": 0.5,
+      "reason": "Chunky red +500 EXTRA KCAL block slamming onto bathroom scale"
+    },
+    {
+      "time": 225.11,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.14,
+      "max_dur": 0.55,
+      "reason": "Clear punchline chime on glowing MIDNIGHT SNACK fridge shelf"
+    },
+    {
+      "time": 229.73,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act V chapter transition to DOMINO #2: SLEEP falling onto pillow"
+    },
+    {
+      "time": 236.39,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t1",
+      "trim_start": 0.13,
+      "max_dur": 0.65,
+      "reason": "Cool gentle drop as thermometer falls -1\u00b0C under crescent moon"
+    },
+    {
+      "time": 245.65,
+      "file": "120_glass_set_on_table.mp3",
+      "tier": "t1",
+      "trim_start": 0.44,
+      "max_dur": 0.48,
+      "reason": "Heavy double cheeseburger and fries dropping toward stomach"
+    },
+    {
+      "time": 251.99,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Red circulation arrows rushing downward in BLOOD FLOW SHIFT"
+    },
+    {
+      "time": 259.11,
+      "file": "35_electric_spark.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.35,
+      "reason": "Sharp orange HEARTBURN spark rising inside chest cutaway"
+    },
+    {
+      "time": 260.68,
+      "file": "07_clock_ticking.mp3",
+      "tier": "t1",
+      "trim_start": 1.1,
+      "max_dur": 0.9,
+      "reason": "Restless 2:30 AM bedside clock ticking while tossing awake"
+    },
+    {
+      "time": 264.46,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.38,
+      "reason": "Jagged broken red CHOPPY SLEEP wave vs smooth blue sleep wave"
+    },
+    {
+      "time": 267.535,
+      "file": "alarm-clock-short-sound-effect.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Ringing red 7:00 AM alarm clock next to groggy MORNING CRASH stickman"
+    },
+    {
+      "time": 271.98,
+      "file": "87_stopwatch_beep.mp3",
+      "tier": "t1",
+      "trim_start": 0.44,
+      "max_dur": 0.45,
+      "reason": "Hunger needle blasting into red STARVING! zone on GHRELIN SPIKES!"
+    },
+    {
+      "time": 279.44,
+      "file": "06_cash_register.mp3",
+      "tier": "t1",
+      "trim_start": 0.06,
+      "max_dur": 0.55,
+      "reason": "Sparkling 3:00 PM snack vending machine beckoning tired stickman"
+    },
+    {
+      "time": 281.555,
+      "file": "02_whoosh_card.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.42,
+      "reason": "Red arrow linking TONIGHT burger straight to TOMORROW cravings"
+    },
+    {
+      "time": 288.195,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act VI chapter transition to WORK LATE? night office walk"
+    },
+    {
+      "time": 295.04,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.07,
+      "max_dur": 0.55,
+      "reason": "Green checkmark approving balanced 8:30 PM late dinner"
+    },
+    {
+      "time": 305.285,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Clean green SIMPLE & REALISTIC advice badge popping in"
+    },
+    {
+      "time": 306.73,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.42,
+      "reason": "Red X crossing out strict 8 PM CURFEW wall calendar"
+    },
+    {
+      "time": 313.53,
+      "file": "119_deadbolt_lock_snap.mp3",
+      "tier": "t1",
+      "trim_start": 0.13,
+      "max_dur": 0.4,
+      "reason": "Green INSULIN key unlocking smiling blue cell door cleanly"
+    },
+    {
+      "time": 323.15,
+      "file": "85_paper_rip.mp3",
+      "tier": "t1",
+      "trim_start": 0.08,
+      "max_dur": 0.45,
+      "reason": "Bold red X crossing out giant oversized CHIPS bag"
+    },
+    {
+      "time": 329.52,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Trio of LIGHT SNACKS yogurt, almonds, and banana appearing cleanly"
+    },
+    {
+      "time": 335.65,
+      "file": "16_correct_chime.mp3",
+      "tier": "t1",
+      "trim_start": 0.07,
+      "max_dur": 0.55,
+      "reason": "Five golden stars glowing peacefully over deep sleeper"
+    },
+    {
+      "time": 337.295,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act VII finale transition to calm smiling stickman by open fridge"
+    },
+    {
+      "time": 340.62,
+      "file": "118_door_close_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.89,
+      "max_dur": 0.55,
+      "reason": "Gentle calm closing of white refrigerator door at night"
+    },
+    {
+      "time": 345.83,
+      "file": "132_suction_pop_pull.mp3",
+      "tier": "t1",
+      "trim_start": 0.07,
+      "max_dur": 0.35,
+      "reason": "Peeling scary TOXIC AT SUNSET skull sticker cleanly off healthy bowl"
+    },
+    {
+      "time": 351.69,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.14,
+      "max_dur": 0.55,
+      "reason": "Balanced moon-flame-clock THE REAL ANSWER confirmation chime"
+    },
+    {
+      "time": 358.38,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.34,
+      "max_dur": 0.65,
+      "reason": "Warm gentle hum on SLOWER FURNACE night flame"
+    },
+    {
+      "time": 363.63,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Counter lined with colorful EASY SNACKS bags and cookies"
+    },
+    {
+      "time": 368.03,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Gentle cyan glow illuminating DAILY RHYTHM circadian dial"
+    },
+    {
+      "time": 371.625,
+      "file": "100_calm_chime_end.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.13,
+      "max_dur": 3.2,
+      "reason": "Warm peaceful wind-chime sign-off across sunny breakfast and KAIRO SPARK outro"
+    }
+  ]
+}

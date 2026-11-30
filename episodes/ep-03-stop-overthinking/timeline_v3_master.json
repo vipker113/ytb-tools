@@ -1,0 +1,2338 @@
+{
+  "duration": 487.09,
+  "total_shots": 173,
+  "unique_shots": 173,
+  "host_poses": 4,
+  "avg_dur": 2.82,
+  "max_dur": 5.31,
+  "sfx_count": 66,
+  "concat": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/concat_v3_master.txt",
+  "frames": [
+    {
+      "start": 0.0,
+      "end": 2.41,
+      "dur": 2.41,
+      "sub": "How do you actually stop overthinking,",
+      "spec": "scene:v2_h1.png",
+      "seg": 1,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_001.jpg"
+    },
+    {
+      "start": 2.41,
+      "end": 3.95,
+      "dur": 1.54,
+      "sub": "when telling yourself to relax",
+      "spec": "scene:v2_h2.png",
+      "seg": 1,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_002.jpg"
+    },
+    {
+      "start": 3.95,
+      "end": 6.07,
+      "dur": 2.12,
+      "sub": "only makes it louder?",
+      "spec": "scene:v2_h5.png",
+      "seg": 1,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_003.jpg"
+    },
+    {
+      "start": 6.07,
+      "end": 7.45,
+      "dur": 1.38,
+      "sub": "It's two in the morning.",
+      "spec": "scene:g01_1.png",
+      "seg": 2,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_004.jpg"
+    },
+    {
+      "start": 7.45,
+      "end": 9.93,
+      "dur": 2.48,
+      "sub": "Your phone is face-down, tomorrow's alarm is set,",
+      "spec": "scene:v2_h3.png",
+      "seg": 2,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_005.jpg"
+    },
+    {
+      "start": 9.93,
+      "end": 12.25,
+      "dur": 2.32,
+      "sub": "and nothing is actually wrong.",
+      "spec": "scene:g13_1.png",
+      "seg": 2,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_006.jpg"
+    },
+    {
+      "start": 12.25,
+      "end": 13.81,
+      "dur": 1.56,
+      "sub": "And yet you're wide awake,",
+      "spec": "scene:v2_h6.png",
+      "seg": 3,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_007.jpg"
+    },
+    {
+      "start": 13.81,
+      "end": 15.51,
+      "dur": 1.7,
+      "sub": "replaying one awkward comment",
+      "spec": "scene:v2_h4.png",
+      "seg": 3,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_008.jpg"
+    },
+    {
+      "start": 15.51,
+      "end": 17.25,
+      "dur": 1.74,
+      "sub": "from four days ago.",
+      "spec": "scene:g01_2.png",
+      "seg": 3,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_009.jpg"
+    },
+    {
+      "start": 17.25,
+      "end": 18.87,
+      "dur": 1.62,
+      "sub": "Or rehearsing an argument",
+      "spec": "scene:v2_h7.png",
+      "seg": 4,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_010.jpg"
+    },
+    {
+      "start": 18.87,
+      "end": 20.79,
+      "dur": 1.92,
+      "sub": "that hasn't even happened yet,",
+      "spec": "scene:v2_h8.png",
+      "seg": 4,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_011.jpg"
+    },
+    {
+      "start": 20.79,
+      "end": 23.38,
+      "dur": 2.59,
+      "sub": "trying out three replies just in case.",
+      "spec": "scene:g01_3.png",
+      "seg": 4,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_012.jpg"
+    },
+    {
+      "start": 23.38,
+      "end": 25.69,
+      "dur": 2.31,
+      "sub": "And most advice just says:",
+      "spec": "host:01_pose_shrug_question.png",
+      "seg": 5,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_013.jpg"
+    },
+    {
+      "start": 25.69,
+      "end": 28.13,
+      "dur": 2.44,
+      "sub": "\"Hey, stop thinking about it.\"",
+      "spec": "scene:g01_4.png",
+      "seg": 5,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_014.jpg"
+    },
+    {
+      "start": 28.13,
+      "end": 31.49,
+      "dur": 3.36,
+      "sub": "Anyone who has stared at the ceiling at two in the morning",
+      "spec": "scene:g14_1.png",
+      "seg": 6,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_015.jpg"
+    },
+    {
+      "start": 31.49,
+      "end": 34.12,
+      "dur": 2.63,
+      "sub": "knows how well that goes.",
+      "spec": "scene:g24_1.png",
+      "seg": 6,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_016.jpg"
+    },
+    {
+      "start": 34.12,
+      "end": 36.05,
+      "dur": 1.93,
+      "sub": "It's not that you lack discipline.",
+      "spec": "scene:g24_2.png",
+      "seg": 7,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_017.jpg"
+    },
+    {
+      "start": 36.05,
+      "end": 37.89,
+      "dur": 1.84,
+      "sub": "It's just that fighting a thought head-on",
+      "spec": "scene:g14_2.png",
+      "seg": 7,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_018.jpg"
+    },
+    {
+      "start": 37.89,
+      "end": 40.88,
+      "dur": 2.99,
+      "sub": "usually makes it stick around longer.",
+      "spec": "scene:g02_1.png",
+      "seg": 7,
+      "act": "ACT_1",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_019.jpg"
+    },
+    {
+      "start": 40.88,
+      "end": 43.43,
+      "dur": 2.55,
+      "sub": "Try something for five seconds.",
+      "spec": "scene:g14_3.png",
+      "seg": 8,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_020.jpg"
+    },
+    {
+      "start": 43.43,
+      "end": 47.32,
+      "dur": 3.89,
+      "sub": "Whatever you do right now, don't picture a white bear.",
+      "spec": "scene:g24_3.png",
+      "seg": 8,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_021.jpg"
+    },
+    {
+      "start": 47.32,
+      "end": 48.69,
+      "dur": 1.37,
+      "sub": "Doesn't work, does it?",
+      "spec": "scene:g24_4.png",
+      "seg": 9,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_022.jpg"
+    },
+    {
+      "start": 48.69,
+      "end": 51.45,
+      "dur": 2.76,
+      "sub": "The second you try to block it, there it is.",
+      "spec": "scene:g14_4.png",
+      "seg": 9,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_023.jpg"
+    },
+    {
+      "start": 51.45,
+      "end": 53.45,
+      "dur": 2.0,
+      "sub": "That's actually based on an old experiment",
+      "spec": "scene:g25_1.png",
+      "seg": 10,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_024.jpg"
+    },
+    {
+      "start": 53.45,
+      "end": 55.77,
+      "dur": 2.32,
+      "sub": "from 1987.",
+      "spec": "scene:g02_2.png",
+      "seg": 10,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_025.jpg"
+    },
+    {
+      "start": 55.77,
+      "end": 58.77,
+      "dur": 3.0,
+      "sub": "Volunteers sat alone in a room and talked out loud",
+      "spec": "scene:g15_1.png",
+      "seg": 11,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_026.jpg"
+    },
+    {
+      "start": 58.77,
+      "end": 62.04,
+      "dur": 3.27,
+      "sub": "about whatever came into their heads for five minutes.",
+      "spec": "scene:g25_2.png",
+      "seg": 11,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_027.jpg"
+    },
+    {
+      "start": 62.04,
+      "end": 64.63,
+      "dur": 2.59,
+      "sub": "Only one rule: don't think about a white bear.",
+      "spec": "scene:g25_3.png",
+      "seg": 12,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_028.jpg"
+    },
+    {
+      "start": 64.63,
+      "end": 67.69,
+      "dur": 3.06,
+      "sub": "If it popped up anyway, ring a bell on the table.",
+      "spec": "scene:g02_3.png",
+      "seg": 12,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_029.jpg"
+    },
+    {
+      "start": 67.69,
+      "end": 68.67,
+      "dur": 0.98,
+      "sub": "People tried hard,",
+      "spec": "scene:g15_2.png",
+      "seg": 13,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_030.jpg"
+    },
+    {
+      "start": 68.67,
+      "end": 71.95,
+      "dur": 3.28,
+      "sub": "and they still rang the bell about once a minute.",
+      "spec": "scene:g02_4.png",
+      "seg": 13,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_031.jpg"
+    },
+    {
+      "start": 71.95,
+      "end": 75.19,
+      "dur": 3.24,
+      "sub": "Then Daniel Wegner, the psychologist running it,",
+      "spec": "scene:g25_4.png",
+      "seg": 14,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_032.jpg"
+    },
+    {
+      "start": 75.19,
+      "end": 78.79,
+      "dur": 3.6,
+      "sub": "told them they were finally allowed to think about the bear.",
+      "spec": "scene:g03_1.png",
+      "seg": 14,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_033.jpg"
+    },
+    {
+      "start": 78.79,
+      "end": 81.33,
+      "dur": 2.54,
+      "sub": "Suddenly they thought about it even more often",
+      "spec": "scene:g15_3.png",
+      "seg": 15,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_034.jpg"
+    },
+    {
+      "start": 81.33,
+      "end": 84.43,
+      "dur": 3.1,
+      "sub": "than people who had never been told to avoid it.",
+      "spec": "scene:g26_1.png",
+      "seg": 15,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_035.jpg"
+    },
+    {
+      "start": 84.43,
+      "end": 87.23,
+      "dur": 2.8,
+      "sub": "Why? Because trying not to think about something",
+      "spec": "host:06_pose_thinking_lookup.png",
+      "seg": 16,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_036.jpg"
+    },
+    {
+      "start": 87.23,
+      "end": 89.7,
+      "dur": 2.47,
+      "sub": "splits your attention in two.",
+      "spec": "scene:g03_2.png",
+      "seg": 16,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_037.jpg"
+    },
+    {
+      "start": 89.7,
+      "end": 91.91,
+      "dur": 2.21,
+      "sub": "Part of you tries to look somewhere else:",
+      "spec": "scene:g26_2.png",
+      "seg": 17,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_038.jpg"
+    },
+    {
+      "start": 91.91,
+      "end": 95.01,
+      "dur": 3.1,
+      "sub": "your grocery list, tomorrow's weather, whatever.",
+      "spec": "scene:g13_2.png",
+      "seg": 17,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_039.jpg"
+    },
+    {
+      "start": 95.01,
+      "end": 97.29,
+      "dur": 2.28,
+      "sub": "Meanwhile, another part keeps checking",
+      "spec": "scene:g15_4.png",
+      "seg": 18,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_040.jpg"
+    },
+    {
+      "start": 97.29,
+      "end": 99.17,
+      "dur": 1.88,
+      "sub": "to make sure it's working.",
+      "spec": "scene:g26_3.png",
+      "seg": 18,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_041.jpg"
+    },
+    {
+      "start": 99.17,
+      "end": 101.39,
+      "dur": 2.22,
+      "sub": "\"Wait, am I still thinking about it?\"",
+      "spec": "scene:g03_3.png",
+      "seg": 18,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_042.jpg"
+    },
+    {
+      "start": 101.39,
+      "end": 102.97,
+      "dur": 1.58,
+      "sub": "And just asking that question",
+      "spec": "scene:g26_4.png",
+      "seg": 19,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_043.jpg"
+    },
+    {
+      "start": 102.97,
+      "end": 105.77,
+      "dur": 2.8,
+      "sub": "brings the exact thought right back.",
+      "spec": "scene:g27_1.png",
+      "seg": 19,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_044.jpg"
+    },
+    {
+      "start": 105.77,
+      "end": 108.25,
+      "dur": 2.48,
+      "sub": "That's what happens in bed at two in the morning.",
+      "spec": "scene:g27_2.png",
+      "seg": 20,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_045.jpg"
+    },
+    {
+      "start": 108.25,
+      "end": 111.92,
+      "dur": 3.67,
+      "sub": "You tell yourself, \"Stop worrying, go to sleep.\"",
+      "spec": "scene:g03_4.png",
+      "seg": 20,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_046.jpg"
+    },
+    {
+      "start": 111.92,
+      "end": 114.21,
+      "dur": 2.29,
+      "sub": "Ten seconds later, your mind checks in",
+      "spec": "scene:g16_1.png",
+      "seg": 21,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_047.jpg"
+    },
+    {
+      "start": 114.21,
+      "end": 115.81,
+      "dur": 1.6,
+      "sub": "to see if you've stopped worrying yet.",
+      "spec": "scene:g27_3.png",
+      "seg": 21,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_048.jpg"
+    },
+    {
+      "start": 115.81,
+      "end": 118.62,
+      "dur": 2.81,
+      "sub": "And you're right back at the start.",
+      "spec": "scene:g27_4.png",
+      "seg": 21,
+      "act": "ACT_2",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_049.jpg"
+    },
+    {
+      "start": 118.62,
+      "end": 120.77,
+      "dur": 2.15,
+      "sub": "Here's the tricky part, though.",
+      "spec": "scene:g28_1.png",
+      "seg": 22,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_050.jpg"
+    },
+    {
+      "start": 120.77,
+      "end": 124.58,
+      "dur": 3.81,
+      "sub": "Overthinking often feels like you're doing something useful.",
+      "spec": "scene:g16_2.png",
+      "seg": 22,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_051.jpg"
+    },
+    {
+      "start": 124.58,
+      "end": 126.77,
+      "dur": 2.19,
+      "sub": "You're reviewing what happened.",
+      "spec": "scene:g16_3.png",
+      "seg": 23,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_052.jpg"
+    },
+    {
+      "start": 126.77,
+      "end": 129.69,
+      "dur": 2.92,
+      "sub": "Preparing for what might happen next week.",
+      "spec": "scene:g04_2.png",
+      "seg": 23,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_053.jpg"
+    },
+    {
+      "start": 129.69,
+      "end": 132.96,
+      "dur": 3.27,
+      "sub": "Trying to make sure you don't get caught off guard again.",
+      "spec": "scene:g04_1.png",
+      "seg": 23,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_054.jpg"
+    },
+    {
+      "start": 132.96,
+      "end": 135.89,
+      "dur": 2.93,
+      "sub": "From the inside, it doesn't feel like wasting time.",
+      "spec": "scene:g28_2.png",
+      "seg": 24,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_055.jpg"
+    },
+    {
+      "start": 135.89,
+      "end": 138.89,
+      "dur": 3.0,
+      "sub": "It feels like being careful.",
+      "spec": "scene:g16_4.png",
+      "seg": 24,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_056.jpg"
+    },
+    {
+      "start": 138.89,
+      "end": 141.07,
+      "dur": 2.18,
+      "sub": "But there's a big difference between solving a problem",
+      "spec": "scene:g04_3.png",
+      "seg": 25,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_057.jpg"
+    },
+    {
+      "start": 141.07,
+      "end": 144.52,
+      "dur": 3.45,
+      "sub": "and simply thinking about it over and over.",
+      "spec": "scene:g13_3.png",
+      "seg": 25,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_058.jpg"
+    },
+    {
+      "start": 144.52,
+      "end": 146.97,
+      "dur": 2.45,
+      "sub": "Psychologist Susan Nolen-Hoeksema",
+      "spec": "scene:g28_3.png",
+      "seg": 26,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_059.jpg"
+    },
+    {
+      "start": 146.97,
+      "end": 151.11,
+      "dur": 4.14,
+      "sub": "spent years studying that exact difference.",
+      "spec": "scene:g28_4.png",
+      "seg": 26,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_060.jpg"
+    },
+    {
+      "start": 151.11,
+      "end": 153.63,
+      "dur": 2.52,
+      "sub": "What she noticed was pretty blunt:",
+      "spec": "scene:g29_1.png",
+      "seg": 27,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_061.jpg"
+    },
+    {
+      "start": 153.63,
+      "end": 158.11,
+      "dur": 4.48,
+      "sub": "people who spent a lot of time circling their worries didn't come up with better answers.",
+      "spec": "scene:g04_4.png",
+      "seg": 27,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_062.jpg"
+    },
+    {
+      "start": 158.11,
+      "end": 160.53,
+      "dur": 2.42,
+      "sub": "They actually came up with weaker ones.",
+      "spec": "scene:g17_1.png",
+      "seg": 27,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_063.jpg"
+    },
+    {
+      "start": 160.53,
+      "end": 162.53,
+      "dur": 2.0,
+      "sub": "They felt less sure about acting on them,",
+      "spec": "scene:g29_2.png",
+      "seg": 28,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_064.jpg"
+    },
+    {
+      "start": 162.53,
+      "end": 166.98,
+      "dur": 4.45,
+      "sub": "and they were much more likely to freeze and do nothing at all.",
+      "spec": "scene:g17_2.png",
+      "seg": 28,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_065.jpg"
+    },
+    {
+      "start": 166.98,
+      "end": 170.13,
+      "dur": 3.15,
+      "sub": "Real problem-solving usually gets you somewhere.",
+      "spec": "scene:g05_1.png",
+      "seg": 29,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_066.jpg"
+    },
+    {
+      "start": 170.13,
+      "end": 173.37,
+      "dur": 3.24,
+      "sub": "You figure out what's wrong, decide what you can actually do,",
+      "spec": "scene:g29_3.png",
+      "seg": 29,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_067.jpg"
+    },
+    {
+      "start": 173.37,
+      "end": 174.84,
+      "dur": 1.47,
+      "sub": "and take a step.",
+      "spec": "scene:g17_3.png",
+      "seg": 29,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_068.jpg"
+    },
+    {
+      "start": 174.84,
+      "end": 176.77,
+      "dur": 1.93,
+      "sub": "Overthinking is different.",
+      "spec": "scene:g29_4.png",
+      "seg": 30,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_069.jpg"
+    },
+    {
+      "start": 176.77,
+      "end": 179.71,
+      "dur": 2.94,
+      "sub": "You can spend an entire evening thinking about the same problem",
+      "spec": "scene:g17_4.png",
+      "seg": 30,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_070.jpg"
+    },
+    {
+      "start": 179.71,
+      "end": 183.22,
+      "dur": 3.51,
+      "sub": "and still be exactly where you started.",
+      "spec": "scene:g30_1.png",
+      "seg": 30,
+      "act": "ACT_3",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_071.jpg"
+    },
+    {
+      "start": 183.22,
+      "end": 185.59,
+      "dur": 2.37,
+      "sub": "Of course, not every late-night thought",
+      "spec": "scene:g05_3.png",
+      "seg": 31,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_072.jpg"
+    },
+    {
+      "start": 185.59,
+      "end": 188.17,
+      "dur": 2.58,
+      "sub": "is some deep fear about your life.",
+      "spec": "scene:g30_2.png",
+      "seg": 31,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_073.jpg"
+    },
+    {
+      "start": 188.17,
+      "end": 191.53,
+      "dur": 3.36,
+      "sub": "Half the time, it's small unfinished stuff.",
+      "spec": "scene:g30_3.png",
+      "seg": 31,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_074.jpg"
+    },
+    {
+      "start": 191.53,
+      "end": 193.59,
+      "dur": 2.06,
+      "sub": "An email you haven't replied to.",
+      "spec": "scene:g18_1.png",
+      "seg": 32,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_075.jpg"
+    },
+    {
+      "start": 193.59,
+      "end": 196.19,
+      "dur": 2.6,
+      "sub": "A bill you meant to check.",
+      "spec": "scene:g18_2.png",
+      "seg": 32,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_076.jpg"
+    },
+    {
+      "start": 196.19,
+      "end": 200.34,
+      "dur": 4.15,
+      "sub": "A slightly awkward conversation you've been putting off since Tuesday.",
+      "spec": "scene:g30_4.png",
+      "seg": 32,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_077.jpg"
+    },
+    {
+      "start": 200.34,
+      "end": 202.21,
+      "dur": 1.87,
+      "sub": "There's an old story from a crowded cafe",
+      "spec": "scene:g31_1.png",
+      "seg": 33,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_078.jpg"
+    },
+    {
+      "start": 202.21,
+      "end": 204.98,
+      "dur": 2.77,
+      "sub": "in Vienna in the 1920s.",
+      "spec": "scene:g05_4.png",
+      "seg": 33,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_079.jpg"
+    },
+    {
+      "start": 204.98,
+      "end": 207.17,
+      "dur": 2.19,
+      "sub": "A group of diners noticed that the waiters",
+      "spec": "scene:g31_2.png",
+      "seg": 34,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_080.jpg"
+    },
+    {
+      "start": 207.17,
+      "end": 210.27,
+      "dur": 3.1,
+      "sub": "could keep huge, complicated orders in their heads",
+      "spec": "scene:g18_3.png",
+      "seg": 34,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_081.jpg"
+    },
+    {
+      "start": 210.27,
+      "end": 212.79,
+      "dur": 2.52,
+      "sub": "without writing anything down.",
+      "spec": "scene:g31_3.png",
+      "seg": 34,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_082.jpg"
+    },
+    {
+      "start": 212.79,
+      "end": 216.64,
+      "dur": 3.85,
+      "sub": "No mistakes, even with a dozen tables going at once.",
+      "spec": "scene:g31_4.png",
+      "seg": 34,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_083.jpg"
+    },
+    {
+      "start": 216.64,
+      "end": 219.69,
+      "dur": 3.05,
+      "sub": "Yet the minute someone paid their bill and left,",
+      "spec": "scene:g06_1.png",
+      "seg": 35,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_084.jpg"
+    },
+    {
+      "start": 219.69,
+      "end": 221.99,
+      "dur": 2.3,
+      "sub": "the waiter would blank on what that table had ordered",
+      "spec": "scene:g18_4.png",
+      "seg": 35,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_085.jpg"
+    },
+    {
+      "start": 221.99,
+      "end": 224.34,
+      "dur": 2.35,
+      "sub": "just minutes earlier.",
+      "spec": "scene:g32_1.png",
+      "seg": 35,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_086.jpg"
+    },
+    {
+      "start": 224.34,
+      "end": 228.97,
+      "dur": 4.63,
+      "sub": "One of the diners happened to be a psychologist named Bluma Zeigarnik,",
+      "spec": "scene:g19_1.png",
+      "seg": 36,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_087.jpg"
+    },
+    {
+      "start": 228.97,
+      "end": 231.61,
+      "dur": 2.64,
+      "sub": "and she decided to test this in a lab.",
+      "spec": "scene:g06_2.png",
+      "seg": 36,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_088.jpg"
+    },
+    {
+      "start": 231.61,
+      "end": 235.09,
+      "dur": 3.48,
+      "sub": "Sure enough, unfinished tasks stay active in your memory",
+      "spec": "scene:g19_2.png",
+      "seg": 37,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_089.jpg"
+    },
+    {
+      "start": 235.09,
+      "end": 237.61,
+      "dur": 2.52,
+      "sub": "much longer than finished ones.",
+      "spec": "scene:g32_2.png",
+      "seg": 37,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_090.jpg"
+    },
+    {
+      "start": 237.61,
+      "end": 240.55,
+      "dur": 2.94,
+      "sub": "Once something is done, your mind lets it go.",
+      "spec": "scene:g32_3.png",
+      "seg": 37,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_091.jpg"
+    },
+    {
+      "start": 240.55,
+      "end": 243.5,
+      "dur": 2.95,
+      "sub": "Until then, it keeps bringing it back up.",
+      "spec": "scene:g32_4.png",
+      "seg": 37,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_092.jpg"
+    },
+    {
+      "start": 243.5,
+      "end": 246.63,
+      "dur": 3.13,
+      "sub": "So when a work email pops into your head at midnight,",
+      "spec": "scene:g06_3.png",
+      "seg": 38,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_093.jpg"
+    },
+    {
+      "start": 246.63,
+      "end": 249.43,
+      "dur": 2.8,
+      "sub": "your mind isn't really trying to ruin your night.",
+      "spec": "scene:g19_3.png",
+      "seg": 38,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_094.jpg"
+    },
+    {
+      "start": 249.43,
+      "end": 252.31,
+      "dur": 2.88,
+      "sub": "It's just worried you'll forget about it by morning.",
+      "spec": "scene:g33_1.png",
+      "seg": 38,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_095.jpg"
+    },
+    {
+      "start": 252.31,
+      "end": 256.35,
+      "dur": 4.04,
+      "sub": "Years later, researchers tested a practical question:",
+      "spec": "scene:g06_4.png",
+      "seg": 39,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_096.jpg"
+    },
+    {
+      "start": 256.35,
+      "end": 258.17,
+      "dur": 1.82,
+      "sub": "do you actually have to finish the task",
+      "spec": "scene:g33_2.png",
+      "seg": 39,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_097.jpg"
+    },
+    {
+      "start": 258.17,
+      "end": 260.65,
+      "dur": 2.48,
+      "sub": "to make those reminders quiet down?",
+      "spec": "scene:g33_3.png",
+      "seg": 39,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_098.jpg"
+    },
+    {
+      "start": 260.65,
+      "end": 262.63,
+      "dur": 1.98,
+      "sub": "Turns out, no.",
+      "spec": "host:04_pose_eureka_point_up.png",
+      "seg": 39,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_099.jpg"
+    },
+    {
+      "start": 262.63,
+      "end": 264.97,
+      "dur": 2.34,
+      "sub": "Just writing down a specific plan,",
+      "spec": "scene:g19_4.png",
+      "seg": 40,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_100.jpg"
+    },
+    {
+      "start": 264.97,
+      "end": 267.65,
+      "dur": 2.68,
+      "sub": "when you'll handle it and what the first step is,",
+      "spec": "scene:g07_1.png",
+      "seg": 40,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_101.jpg"
+    },
+    {
+      "start": 267.65,
+      "end": 271.25,
+      "dur": 3.6,
+      "sub": "quieted the mental noise almost as much as finishing it.",
+      "spec": "scene:g33_4.png",
+      "seg": 40,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_102.jpg"
+    },
+    {
+      "start": 271.25,
+      "end": 274.09,
+      "dur": 2.84,
+      "sub": "Once it's sitting on paper with a time next to it,",
+      "spec": "scene:g34_1.png",
+      "seg": 41,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_103.jpg"
+    },
+    {
+      "start": 274.09,
+      "end": 278.27,
+      "dur": 4.18,
+      "sub": "your mind doesn't feel like it has to hold onto it all night.",
+      "spec": "scene:g34_2.png",
+      "seg": 41,
+      "act": "ACT_4",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_104.jpg"
+    },
+    {
+      "start": 278.27,
+      "end": 280.81,
+      "dur": 2.54,
+      "sub": "So if forcing thoughts away makes them rebound,",
+      "spec": "scene:g34_3.png",
+      "seg": 42,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_105.jpg"
+    },
+    {
+      "start": 280.81,
+      "end": 284.75,
+      "dur": 3.94,
+      "sub": "and lying there trying to solve everything goes nowhere,",
+      "spec": "scene:g34_4.png",
+      "seg": 42,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_106.jpg"
+    },
+    {
+      "start": 284.75,
+      "end": 286.84,
+      "dur": 2.09,
+      "sub": "what actually helps?",
+      "spec": "scene:g35_1.png",
+      "seg": 42,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_107.jpg"
+    },
+    {
+      "start": 286.84,
+      "end": 290.21,
+      "dur": 3.37,
+      "sub": "One of the strangest, and honestly most useful habits,",
+      "spec": "scene:g07_3.png",
+      "seg": 43,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_108.jpg"
+    },
+    {
+      "start": 290.21,
+      "end": 293.06,
+      "dur": 2.85,
+      "sub": "is to schedule your worrying.",
+      "spec": "scene:g20_1.png",
+      "seg": 43,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_109.jpg"
+    },
+    {
+      "start": 293.06,
+      "end": 294.93,
+      "dur": 1.87,
+      "sub": "It sounds backward at first.",
+      "spec": "scene:g35_2.png",
+      "seg": 44,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_110.jpg"
+    },
+    {
+      "start": 294.93,
+      "end": 298.4,
+      "dur": 3.47,
+      "sub": "Why would you set aside time to worry on purpose?",
+      "spec": "scene:g35_3.png",
+      "seg": 44,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_111.jpg"
+    },
+    {
+      "start": 298.4,
+      "end": 300.09,
+      "dur": 1.69,
+      "sub": "Here's how it works.",
+      "spec": "scene:g35_4.png",
+      "seg": 45,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_112.jpg"
+    },
+    {
+      "start": 300.09,
+      "end": 302.998,
+      "dur": 2.908,
+      "sub": "You pick one ordinary thirty-minute window each day,",
+      "spec": "scene:g08_1.png",
+      "seg": 45,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_113.jpg"
+    },
+    {
+      "start": 302.998,
+      "end": 307.5,
+      "dur": 4.502,
+      "sub": "say five-thirty in the afternoon, and you stick to that same time.",
+      "spec": "clock:5|5:30 PM|WORRY WINDOW|30",
+      "seg": 45,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_114.jpg"
+    },
+    {
+      "start": 307.5,
+      "end": 310.91,
+      "dur": 3.41,
+      "sub": "Then, whenever a worry interrupts you at ten in the morning",
+      "spec": "clock:10|10:00 AM|MORNING WORK",
+      "seg": 46,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_115.jpg"
+    },
+    {
+      "start": 310.91,
+      "end": 314.07,
+      "dur": 3.16,
+      "sub": "or right before bed, you don't argue with it.",
+      "spec": "scene:g20_2.png",
+      "seg": 46,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_116.jpg"
+    },
+    {
+      "start": 314.07,
+      "end": 316.53,
+      "dur": 2.46,
+      "sub": "You don't try to prove it wrong either.",
+      "spec": "scene:g07_4.png",
+      "seg": 46,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_117.jpg"
+    },
+    {
+      "start": 316.53,
+      "end": 319.37,
+      "dur": 2.84,
+      "sub": "You just jot three or four words down,",
+      "spec": "scene:g08_2.png",
+      "seg": 47,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_118.jpg"
+    },
+    {
+      "start": 319.37,
+      "end": 323.5,
+      "dur": 4.13,
+      "sub": "tell yourself, \"I'll look at this at five-thirty,\" and move on.",
+      "spec": "scene:g36_1.png",
+      "seg": 47,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_119.jpg"
+    },
+    {
+      "start": 323.5,
+      "end": 326.73,
+      "dur": 3.23,
+      "sub": "Researchers at Penn State tested this with chronic worriers",
+      "spec": "scene:g36_2.png",
+      "seg": 48,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_120.jpg"
+    },
+    {
+      "start": 326.73,
+      "end": 328.09,
+      "dur": 1.36,
+      "sub": "back in the eighties,",
+      "spec": "scene:g36_3.png",
+      "seg": 48,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_121.jpg"
+    },
+    {
+      "start": 328.09,
+      "end": 333.4,
+      "dur": 5.31,
+      "sub": "and something interesting happened when five-thirty showed up.",
+      "spec": "scene:g36_4.png",
+      "seg": 48,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_122.jpg"
+    },
+    {
+      "start": 333.4,
+      "end": 336.11,
+      "dur": 2.71,
+      "sub": "About half the things that felt urgent earlier in the day",
+      "spec": "scene:g20_3.png",
+      "seg": 49,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_123.jpg"
+    },
+    {
+      "start": 336.11,
+      "end": 338.13,
+      "dur": 2.02,
+      "sub": "didn't even seem worth worrying about anymore.",
+      "spec": "scene:g08_3.png",
+      "seg": 49,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_124.jpg"
+    },
+    {
+      "start": 338.13,
+      "end": 341.38,
+      "dur": 3.25,
+      "sub": "They had already faded on their own.",
+      "spec": "scene:g37_1.png",
+      "seg": 49,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_125.jpg"
+    },
+    {
+      "start": 341.38,
+      "end": 343.23,
+      "dur": 1.85,
+      "sub": "And the few problems that still mattered",
+      "spec": "scene:g37_2.png",
+      "seg": 50,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_126.jpg"
+    },
+    {
+      "start": 343.23,
+      "end": 348.04,
+      "dur": 4.81,
+      "sub": "were much easier to think through in daylight with a pen in hand.",
+      "spec": "scene:g08_4.png",
+      "seg": 50,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_127.jpg"
+    },
+    {
+      "start": 348.04,
+      "end": 350.87,
+      "dur": 2.83,
+      "sub": "You're not telling your mind \"never think about this.\"",
+      "spec": "scene:g37_3.png",
+      "seg": 51,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_128.jpg"
+    },
+    {
+      "start": 350.87,
+      "end": 353.11,
+      "dur": 2.24,
+      "sub": "You're just saying \"not right now.\"",
+      "spec": "scene:g20_4.png",
+      "seg": 51,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_129.jpg"
+    },
+    {
+      "start": 353.11,
+      "end": 357.54,
+      "dur": 4.43,
+      "sub": "And weirdly enough, your mind accepts that a lot more easily.",
+      "spec": "scene:g37_4.png",
+      "seg": 51,
+      "act": "ACT_5",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_130.jpg"
+    },
+    {
+      "start": 357.54,
+      "end": 359.21,
+      "dur": 1.67,
+      "sub": "One other thing that feeds overthinking",
+      "spec": "scene:g09_1.png",
+      "seg": 52,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_131.jpg"
+    },
+    {
+      "start": 359.21,
+      "end": 362.52,
+      "dur": 3.31,
+      "sub": "is simply how close you are to it.",
+      "spec": "scene:g21_1.png",
+      "seg": 52,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_132.jpg"
+    },
+    {
+      "start": 362.52,
+      "end": 364.65,
+      "dur": 2.13,
+      "sub": "Think about how calm and clear you sound",
+      "spec": "scene:g21_2.png",
+      "seg": 53,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_133.jpg"
+    },
+    {
+      "start": 364.65,
+      "end": 368.99,
+      "dur": 4.34,
+      "sub": "when a close friend calls you stressed about a mistake at work.",
+      "spec": "scene:g38_1.png",
+      "seg": 53,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_134.jpg"
+    },
+    {
+      "start": 368.99,
+      "end": 372.45,
+      "dur": 3.46,
+      "sub": "Within two minutes, you can see the whole situation.",
+      "spec": "scene:g38_2.png",
+      "seg": 54,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_135.jpg"
+    },
+    {
+      "start": 372.45,
+      "end": 375.39,
+      "dur": 2.94,
+      "sub": "You say, \"Yeah, that feels rough today,",
+      "spec": "scene:g09_2.png",
+      "seg": 54,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_136.jpg"
+    },
+    {
+      "start": 375.39,
+      "end": 378.59,
+      "dur": 3.2,
+      "sub": "but nobody's even going to remember this next month.\"",
+      "spec": "scene:g38_3.png",
+      "seg": 54,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_137.jpg"
+    },
+    {
+      "start": 378.59,
+      "end": 380.03,
+      "dur": 1.44,
+      "sub": "And you mean it.",
+      "spec": "scene:g38_4.png",
+      "seg": 54,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_138.jpg"
+    },
+    {
+      "start": 380.03,
+      "end": 382.51,
+      "dur": 2.48,
+      "sub": "Then the exact same thing happens to you,",
+      "spec": "scene:g21_3.png",
+      "seg": 55,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_139.jpg"
+    },
+    {
+      "start": 382.51,
+      "end": 386.43,
+      "dur": 3.92,
+      "sub": "and suddenly it feels ten times heavier.",
+      "spec": "scene:g09_3.png",
+      "seg": 55,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_140.jpg"
+    },
+    {
+      "start": 386.43,
+      "end": 387.87,
+      "dur": 1.44,
+      "sub": "A group of studies out of Michigan",
+      "spec": "scene:g09_4.png",
+      "seg": 56,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_141.jpg"
+    },
+    {
+      "start": 387.87,
+      "end": 391.9,
+      "dur": 4.03,
+      "sub": "looked at a very small tweak to recreate that outside view.",
+      "spec": "scene:g39_1.png",
+      "seg": 56,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_142.jpg"
+    },
+    {
+      "start": 391.9,
+      "end": 395.61,
+      "dur": 3.71,
+      "sub": "Instead of asking yourself, \"Why am I messing this up?\"",
+      "spec": "scene:g39_2.png",
+      "seg": 57,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_143.jpg"
+    },
+    {
+      "start": 395.61,
+      "end": 398.25,
+      "dur": 2.64,
+      "sub": "you shift out of first person and talk to yourself",
+      "spec": "scene:g39_3.png",
+      "seg": 57,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_144.jpg"
+    },
+    {
+      "start": 398.25,
+      "end": 400.63,
+      "dur": 2.38,
+      "sub": "using \"you\" or your own name.",
+      "spec": "scene:g39_4.png",
+      "seg": 57,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_145.jpg"
+    },
+    {
+      "start": 400.63,
+      "end": 405.88,
+      "dur": 5.25,
+      "sub": "Something plain, like, \"Okay, what's the calmest move you can make?\"",
+      "spec": "scene:g10_1.png",
+      "seg": 57,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_146.jpg"
+    },
+    {
+      "start": 405.88,
+      "end": 408.05,
+      "dur": 2.17,
+      "sub": "It sounds almost too small to matter,",
+      "spec": "scene:g40_1.png",
+      "seg": 58,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_147.jpg"
+    },
+    {
+      "start": 408.05,
+      "end": 410.71,
+      "dur": 2.66,
+      "sub": "yet people who did this felt noticeably less stressed",
+      "spec": "scene:g10_2.png",
+      "seg": 58,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_148.jpg"
+    },
+    {
+      "start": 410.71,
+      "end": 413.66,
+      "dur": 2.95,
+      "sub": "and made clearer choices under pressure.",
+      "spec": "scene:g40_2.png",
+      "seg": 58,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_149.jpg"
+    },
+    {
+      "start": 413.66,
+      "end": 415.93,
+      "dur": 2.27,
+      "sub": "Talking to yourself the way you'd talk to a friend",
+      "spec": "scene:g13_4.png",
+      "seg": 59,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_150.jpg"
+    },
+    {
+      "start": 415.93,
+      "end": 418.63,
+      "dur": 2.7,
+      "sub": "doesn't magically fix a bad week.",
+      "spec": "scene:g40_3.png",
+      "seg": 59,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_151.jpg"
+    },
+    {
+      "start": 418.63,
+      "end": 423.4,
+      "dur": 4.77,
+      "sub": "It just gives you a little room to breathe and look at the problem without panicking.",
+      "spec": "scene:g21_4.png",
+      "seg": 59,
+      "act": "ACT_6",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_152.jpg"
+    },
+    {
+      "start": 423.4,
+      "end": 426.13,
+      "dur": 2.73,
+      "sub": "Put all of this together, and getting out of your own head",
+      "spec": "scene:g40_4.png",
+      "seg": 60,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_153.jpg"
+    },
+    {
+      "start": 426.13,
+      "end": 428.63,
+      "dur": 2.5,
+      "sub": "stops feeling like a willpower test.",
+      "spec": "scene:g11_1.png",
+      "seg": 60,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_154.jpg"
+    },
+    {
+      "start": 428.63,
+      "end": 431.42,
+      "dur": 2.79,
+      "sub": "It's really just a couple of small habits.",
+      "spec": "scene:g41_1.png",
+      "seg": 60,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_155.jpg"
+    },
+    {
+      "start": 431.42,
+      "end": 434.71,
+      "dur": 3.29,
+      "sub": "First, get the thought out of your head and onto paper.",
+      "spec": "scene:g11_2.png",
+      "seg": 61,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_156.jpg"
+    },
+    {
+      "start": 434.71,
+      "end": 438.13,
+      "dur": 3.42,
+      "sub": "Write down what's bothering you and one concrete step for tomorrow,",
+      "spec": "scene:g22_1.png",
+      "seg": 61,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_157.jpg"
+    },
+    {
+      "start": 438.13,
+      "end": 442.6,
+      "dur": 4.47,
+      "sub": "even if it's tiny, like sending one quick message at nine in the morning.",
+      "spec": "scene:g41_2.png",
+      "seg": 61,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_158.jpg"
+    },
+    {
+      "start": 442.6,
+      "end": 445.21,
+      "dur": 2.61,
+      "sub": "Then ask yourself one simple question:",
+      "spec": "scene:g22_2.png",
+      "seg": 62,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_159.jpg"
+    },
+    {
+      "start": 445.21,
+      "end": 449.32,
+      "dur": 4.11,
+      "sub": "\"Is there anything real I can do about this in the next ten minutes?\"",
+      "spec": "scene:g11_3.png",
+      "seg": 62,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_160.jpg"
+    },
+    {
+      "start": 449.32,
+      "end": 453.83,
+      "dur": 4.51,
+      "sub": "If yes, do the smallest, messiest version of it now.",
+      "spec": "scene:g11_4.png",
+      "seg": 63,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_161.jpg"
+    },
+    {
+      "start": 453.83,
+      "end": 456.85,
+      "dur": 3.02,
+      "sub": "Typing one rough sentence breaks the loop way faster",
+      "spec": "scene:g22_3.png",
+      "seg": 63,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_162.jpg"
+    },
+    {
+      "start": 456.85,
+      "end": 460.26,
+      "dur": 3.41,
+      "sub": "than spending an hour writing a perfect one in your head.",
+      "spec": "scene:g41_3.png",
+      "seg": 63,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_163.jpg"
+    },
+    {
+      "start": 460.26,
+      "end": 464.61,
+      "dur": 4.35,
+      "sub": "If the answer is no, drop three words onto tomorrow's list",
+      "spec": "scene:g12_1.png",
+      "seg": 64,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_164.jpg"
+    },
+    {
+      "start": 464.61,
+      "end": 466.82,
+      "dur": 2.21,
+      "sub": "and leave it alone.",
+      "spec": "scene:g22_4.png",
+      "seg": 64,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_165.jpg"
+    },
+    {
+      "start": 466.82,
+      "end": 469.83,
+      "dur": 3.01,
+      "sub": "You don't need a totally quiet mind to feel okay.",
+      "spec": "scene:g41_4.png",
+      "seg": 65,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_166.jpg"
+    },
+    {
+      "start": 469.83,
+      "end": 473.67,
+      "dur": 3.84,
+      "sub": "People who don't overthink still get random anxious thoughts,",
+      "spec": "scene:g23_1.png",
+      "seg": 65,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_167.jpg"
+    },
+    {
+      "start": 473.67,
+      "end": 475.36,
+      "dur": 1.69,
+      "sub": "same as anyone else.",
+      "spec": "scene:g12_2.png",
+      "seg": 65,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_168.jpg"
+    },
+    {
+      "start": 475.36,
+      "end": 477.65,
+      "dur": 2.29,
+      "sub": "They just don't treat every single one like an emergency",
+      "spec": "scene:g12_3.png",
+      "seg": 66,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_169.jpg"
+    },
+    {
+      "start": 477.65,
+      "end": 480.08,
+      "dur": 2.43,
+      "sub": "that has to be solved tonight.",
+      "spec": "scene:g23_2.png",
+      "seg": 66,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_170.jpg"
+    },
+    {
+      "start": 480.08,
+      "end": 483.37,
+      "dur": 3.29,
+      "sub": "Most of the time, the answer isn't thinking harder.",
+      "spec": "host:05_pose_sitting_peaceful.png",
+      "seg": 67,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_171.jpg"
+    },
+    {
+      "start": 483.37,
+      "end": 484.87,
+      "dur": 1.5,
+      "sub": "It's letting an unfinished question",
+      "spec": "scene:g23_3.png",
+      "seg": 67,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_172.jpg"
+    },
+    {
+      "start": 484.87,
+      "end": 487.09,
+      "dur": 2.22,
+      "sub": "wait until morning.",
+      "spec": "scene:g23_4.png",
+      "seg": 67,
+      "act": "ACT_7",
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-03-stop-overthinking/frames_v3_master/f_173.jpg"
+    }
+  ],
+  "sfx": [
+    {
+      "time": 4.2,
+      "file": "83_tv_static_short.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Giant BRAIN speaker blasting soundwaves",
+      "seg": 1
+    },
+    {
+      "time": 6.07,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.13,
+      "reason": "Bright room switches to dark 2 AM bedroom",
+      "seg": 2
+    },
+    {
+      "time": 6.22,
+      "file": "30_crickets_night.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 3.6,
+      "reason": "Ultra-soft pure night crickets bed",
+      "seg": 2
+    },
+    {
+      "time": 7.5,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.35,
+      "max_dur": 1.85,
+      "reason": "Macro 2:00 digital clock close-up",
+      "seg": 2
+    },
+    {
+      "time": 12.25,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Eyes snapping wide open in dark",
+      "seg": 3
+    },
+    {
+      "time": 15.51,
+      "file": "94_projector_film.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.32,
+      "max_dur": 1.5,
+      "reason": "4 DAYS AGO filmstrip looping in head",
+      "seg": 3
+    },
+    {
+      "time": 18.92,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Waving fan of SCRIPT paper cue cards",
+      "seg": 4
+    },
+    {
+      "time": 20.81,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "REPLY 1/2/3 speech bubbles appearing",
+      "seg": 4
+    },
+    {
+      "time": 27.42,
+      "file": "05_record_scratch.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.62,
+      "reason": "Single comedic scratch after bad advice",
+      "seg": 5
+    },
+    {
+      "time": 36.1,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Straining against stubborn THOUGHT boulder",
+      "seg": 7
+    },
+    {
+      "time": 40.98,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.35,
+      "max_dur": 1.4,
+      "reason": "5 SEC stopwatch appears",
+      "seg": 8
+    },
+    {
+      "time": 48.74,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Smug white polar bear pops into cloud",
+      "seg": 9
+    },
+    {
+      "time": 53.5,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Researcher clipboard 1987",
+      "seg": 10
+    },
+    {
+      "time": 64.68,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "White bear thought bubble appears",
+      "seg": 12
+    },
+    {
+      "time": 68.75,
+      "file": "74_bell_desk_ding.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.9,
+      "reason": "Volunteer slams silver desk bell DING!",
+      "seg": 13
+    },
+    {
+      "time": 75.24,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "REBOUND wooden crate bursts open",
+      "seg": 14
+    },
+    {
+      "time": 81.38,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Whiteboard bar chart NOT TOLD vs TOLD NOT TO",
+      "seg": 15
+    },
+    {
+      "time": 87.25,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Brain splits into two halves",
+      "seg": 16
+    },
+    {
+      "time": 99.19,
+      "file": "88_spotlight_turn_on.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Detective shines spotlight onto giant white bear",
+      "seg": 18
+    },
+    {
+      "time": 101.44,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.75,
+      "reason": "Lightbulb OH! realization",
+      "seg": 19
+    },
+    {
+      "time": 105.87,
+      "file": "30_crickets_night.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 3.8,
+      "reason": "Subtle 2 AM bedroom ambience",
+      "seg": 20
+    },
+    {
+      "time": 111.97,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Red 10 SEC reminder bubble pops up",
+      "seg": 21
+    },
+    {
+      "time": 120.82,
+      "file": "11_pencil_write.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 1.05,
+      "reason": "Writing intensely at paper-stacked desk",
+      "seg": 22
+    },
+    {
+      "time": 124.63,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Pinning paper notes on corkboard",
+      "seg": 23
+    },
+    {
+      "time": 135.94,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Raising big wooden CAREFUL shield",
+      "seg": 24
+    },
+    {
+      "time": 138.94,
+      "file": "20_chalk_draw.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.25,
+      "max_dur": 1.1,
+      "reason": "Whiteboard diagram SOLVING vs RUMINATION",
+      "seg": 25
+    },
+    {
+      "time": 158.16,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.5,
+      "reason": "Crossed-out WEAKER ANSWERS clipboard",
+      "seg": 27
+    },
+    {
+      "time": 173.42,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Stepping forward toward green STEP arrow",
+      "seg": 29
+    },
+    {
+      "time": 176.87,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.35,
+      "max_dur": 1.5,
+      "reason": "7 PM -> 11 PM wall clocks ticking",
+      "seg": 30
+    },
+    {
+      "time": 188.19,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Small desk tasks appear",
+      "seg": 31
+    },
+    {
+      "time": 191.55,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Unread email notification icon",
+      "seg": 32
+    },
+    {
+      "time": 200.39,
+      "file": "24_coffee_pour.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 1.25,
+      "reason": "1920s Vienna coffee house pouring coffee",
+      "seg": 33
+    },
+    {
+      "time": 207.22,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Three cafe order thought bubbles appear",
+      "seg": 34
+    },
+    {
+      "time": 216.69,
+      "file": "06_cash_register.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.9,
+      "reason": "Customer pays bill - cash register cha-ching",
+      "seg": 35
+    },
+    {
+      "time": 224.39,
+      "file": "11_pencil_write.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 1.15,
+      "reason": "Bluma Zeigarnik jotting cafe notes",
+      "seg": 36
+    },
+    {
+      "time": 231.66,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Overflowing OPEN reminder slips tray",
+      "seg": 37
+    },
+    {
+      "time": 243.52,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Midnight email notification",
+      "seg": 38
+    },
+    {
+      "time": 260.7,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Turns out, no - clean realization ding",
+      "seg": 39
+    },
+    {
+      "time": 262.68,
+      "file": "11_pencil_write.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 1.4,
+      "reason": "Writing 9:00 AM - EMAIL on notepad",
+      "seg": 40
+    },
+    {
+      "time": 271.3,
+      "file": "21_book_close.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Closed 9 AM notepad on nightstand",
+      "seg": 41
+    },
+    {
+      "time": 286.89,
+      "file": "20_chalk_draw.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.25,
+      "max_dur": 0.9,
+      "reason": "Marking WORRY TIME block on calendar",
+      "seg": 43
+    },
+    {
+      "time": 303.048,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.35,
+      "max_dur": 1.35,
+      "reason": "5:30 PM clock face",
+      "seg": 45
+    },
+    {
+      "time": 310.96,
+      "file": "10_keyboard_type.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 1.0,
+      "reason": "Working peacefully at morning laptop",
+      "seg": 46
+    },
+    {
+      "time": 316.58,
+      "file": "11_pencil_write.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 1.15,
+      "reason": "Jotting three words on notepad",
+      "seg": 47
+    },
+    {
+      "time": 328.14,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.8,
+      "reason": "5:30 PM sunlit window arrives",
+      "seg": 48
+    },
+    {
+      "time": 333.45,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Opening 5:30 PM worry notebook",
+      "seg": 49
+    },
+    {
+      "time": 338.28,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Worry cloud pops into tiny soap bubble",
+      "seg": 49
+    },
+    {
+      "time": 348.09,
+      "file": "21_book_close.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Slamming wooden NEVER! door shut",
+      "seg": 51
+    },
+    {
+      "time": 350.92,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.75,
+      "reason": "Calm NOT RIGHT NOW reveal",
+      "seg": 51
+    },
+    {
+      "time": 359.26,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.4,
+      "reason": "Face squished against giant PROBLEM wall",
+      "seg": 52
+    },
+    {
+      "time": 362.57,
+      "file": "23_phone_vibrate.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.75,
+      "reason": "Close friend calls on smartphone",
+      "seg": 53
+    },
+    {
+      "time": 375.44,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Calendar flipping TODAY -> NEXT MONTH",
+      "seg": 54
+    },
+    {
+      "time": 382.56,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Giant black shadow looms over stickman",
+      "seg": 55
+    },
+    {
+      "time": 395.66,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "I/ME flips into YOU tile",
+      "seg": 57
+    },
+    {
+      "time": 400.68,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "Calm speech bubble appears",
+      "seg": 57
+    },
+    {
+      "time": 408.1,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.75,
+      "reason": "Calm exhaling relief",
+      "seg": 58
+    },
+    {
+      "time": 426.15,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "3-step routine list",
+      "seg": 60
+    },
+    {
+      "time": 431.47,
+      "file": "11_pencil_write.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.19,
+      "max_dur": 1.35,
+      "reason": "Writing down concrete tomorrow step",
+      "seg": 61
+    },
+    {
+      "time": 438.33,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Clicking blue SEND button at 9 AM",
+      "seg": 61
+    },
+    {
+      "time": 442.65,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.35,
+      "max_dur": 1.25,
+      "reason": "10 MIN? kitchen timer",
+      "seg": 62
+    },
+    {
+      "time": 449.4,
+      "file": "10_keyboard_type.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 1.5,
+      "reason": "Typing rough first draft on laptop",
+      "seg": 63
+    },
+    {
+      "time": 464.66,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Placing note gently in TOMORROW tray",
+      "seg": 64
+    },
+    {
+      "time": 477.67,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Emergency alarm unplugged quietly",
+      "seg": 66
+    },
+    {
+      "time": 483.42,
+      "file": "21_book_close.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Closing notebook at bedside desk",
+      "seg": 67
+    },
+    {
+      "time": 484.52,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.13,
+      "reason": "Clicking off bedside lamp",
+      "seg": 67
+    },
+    {
+      "time": 484.97,
+      "file": "30_crickets_night.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 2.8,
+      "reason": "Calm peaceful night bed",
+      "seg": 67
+    }
+  ]
+}

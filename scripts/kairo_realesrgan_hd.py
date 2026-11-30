@@ -99,6 +99,7 @@ def main():
     ap.add_argument("--dn", type=float, default=0.55, help="Denoise blend (0=sharp only, 1=wdn only)")
     ap.add_argument("--width", type=int, default=1920)
     ap.add_argument("--height", type=int, default=1080)
+    ap.add_argument("--ext", choices=["jpg", "png"], default="jpg", help="Output format (default: jpg q=95 4:4:4 — visually identical to PNG, ~8x smaller)")
     args = ap.parse_args()
 
     t0 = time.time()
@@ -107,12 +108,18 @@ def main():
 
     target = (args.width, args.height) if args.width > 0 else None
 
+    def save_sharp(img, path):
+        if path.lower().endswith((".jpg", ".jpeg")):
+            img.save(path, format="JPEG", quality=95, subsampling=0)
+        else:
+            img.save(path)
+
     if os.path.isfile(args.input):
         os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
         ts = time.time()
         im = Image.open(args.input)
         res = upscale_pil(im, model, device, target_size=target)
-        res.save(args.output, quality=96)
+        save_sharp(res, args.output)
         print(f"Upscaled {os.path.basename(args.input)} {im.size} -> {res.size} in {time.time()-ts:.2f}s")
     else:
         os.makedirs(args.output, exist_ok=True)
@@ -122,12 +129,12 @@ def main():
             + glob.glob(os.path.join(args.input, "*.jpeg"))
         )
         for i, fp in enumerate(files, 1):
-            base = os.path.splitext(os.path.basename(fp))[0] + ".png"
+            base = os.path.splitext(os.path.basename(fp))[0] + f".{args.ext}"
             out_fp = os.path.join(args.output, base)
             ts = time.time()
             im = Image.open(fp)
             res = upscale_pil(im, model, device, target_size=target)
-            res.save(out_fp)
+            save_sharp(res, out_fp)
             print(f"  [{i}/{len(files)}] {base}: {im.size} -> {res.size} ({time.time()-ts:.2f}s)")
 
 

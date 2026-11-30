@@ -1,0 +1,2024 @@
+{
+  "duration": 395.45,
+  "voice_duration": 391.9,
+  "total_shots": 155,
+  "host_count": 3,
+  "avg_dur": 2.55,
+  "max_dur": 5.32,
+  "concat": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/concat_full.txt",
+  "frames": [
+    {
+      "start": 0.0,
+      "end": 3.095,
+      "dur": 3.095,
+      "sub": "Your phone knows exactly where you are.",
+      "spec": "scene:g01_1.jpg",
+      "seg": 1,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_001.jpg"
+    },
+    {
+      "start": 3.095,
+      "end": 4.71,
+      "dur": 1.615,
+      "sub": "Even in the middle of the ocean.",
+      "spec": "scene:g01_2.jpg",
+      "seg": 2,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_002.jpg"
+    },
+    {
+      "start": 4.71,
+      "end": 6.695,
+      "dur": 1.985,
+      "sub": "Even with airplane mode on.",
+      "spec": "scene:g01_3.jpg",
+      "seg": 2,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_003.jpg"
+    },
+    {
+      "start": 6.695,
+      "end": 8.2,
+      "dur": 1.505,
+      "sub": "But here's the strange part.",
+      "spec": "scene:g01_4.jpg",
+      "seg": 3,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_004.jpg"
+    },
+    {
+      "start": 8.2,
+      "end": 11.05,
+      "dur": 2.85,
+      "sub": "Those satellites orbiting thousands of miles above you?",
+      "spec": "scene:g02_1.jpg",
+      "seg": 4,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_005.jpg"
+    },
+    {
+      "start": 11.05,
+      "end": 14.0,
+      "dur": 2.95,
+      "sub": "They have absolutely no idea you exist.",
+      "spec": "host:01_pose_shrug_question.png",
+      "seg": 4,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_006.jpg"
+    },
+    {
+      "start": 14.0,
+      "end": 16.105,
+      "dur": 2.105,
+      "sub": "Your phone never sends them a signal.",
+      "spec": "scene:g02_2.jpg",
+      "seg": 5,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_007.jpg"
+    },
+    {
+      "start": 16.105,
+      "end": 17.43,
+      "dur": 1.325,
+      "sub": "Instead, it listens",
+      "spec": "scene:g02_3.jpg",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_008.jpg"
+    },
+    {
+      "start": 17.43,
+      "end": 19.97,
+      "dur": 2.54,
+      "sub": "to invisible radio broadcasts,",
+      "spec": "scene:g03_1.jpg",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_009.jpg"
+    },
+    {
+      "start": 19.97,
+      "end": 21.07,
+      "dur": 1.1,
+      "sub": "measures time with",
+      "spec": "scene:g02_4.jpg",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_010.jpg"
+    },
+    {
+      "start": 21.07,
+      "end": 23.05,
+      "dur": 1.98,
+      "sub": "extraordinary precision,",
+      "spec": "scene:g03_2.jpg",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_011.jpg"
+    },
+    {
+      "start": 23.05,
+      "end": 26.66,
+      "dur": 3.61,
+      "sub": "and uses a theory Einstein published over a century ago.",
+      "spec": "scene:g03_3.jpg",
+      "seg": 6,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_012.jpg"
+    },
+    {
+      "start": 26.66,
+      "end": 27.67,
+      "dur": 1.01,
+      "sub": "And without that theory,",
+      "spec": "host:06_pose_thinking_lookup.png",
+      "seg": 7,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_013.jpg"
+    },
+    {
+      "start": 27.67,
+      "end": 30.885,
+      "dur": 3.215,
+      "sub": "GPS would become useless within days.",
+      "spec": "scene:g03_4.jpg",
+      "seg": 7,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_014.jpg"
+    },
+    {
+      "start": 30.885,
+      "end": 33.583,
+      "dur": 2.698,
+      "sub": "Twelve thousand five hundred miles above your head,",
+      "spec": "scene:g04_1.jpg",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_015.jpg"
+    },
+    {
+      "start": 33.583,
+      "end": 34.87,
+      "dur": 1.287,
+      "sub": "about thirty-one GPS satellites",
+      "spec": "scene:g04_2.jpg",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_016.jpg"
+    },
+    {
+      "start": 34.87,
+      "end": 37.215,
+      "dur": 2.345,
+      "sub": "are circling the Earth twice a day.",
+      "spec": "scene:g10_1.jpg",
+      "seg": 8,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_017.jpg"
+    },
+    {
+      "start": 37.215,
+      "end": 40.87,
+      "dur": 3.655,
+      "sub": "They're spaced out in tilted rings so that wherever you stand\u2014",
+      "spec": "scene:g10_2.jpg",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_018.jpg"
+    },
+    {
+      "start": 40.87,
+      "end": 42.67,
+      "dur": 1.8,
+      "sub": "a busy downtown street,",
+      "spec": "scene:g04_3.jpg",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_019.jpg"
+    },
+    {
+      "start": 42.67,
+      "end": 44.19,
+      "dur": 1.52,
+      "sub": "a remote mountain trail,",
+      "spec": "scene:g04_4.jpg",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_020.jpg"
+    },
+    {
+      "start": 44.19,
+      "end": 49.38,
+      "dur": 5.19,
+      "sub": "or the middle of the Pacific\u2014at least four of them are always in view above the horizon.",
+      "spec": "scene:g05_1.jpg",
+      "seg": 9,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_021.jpg"
+    },
+    {
+      "start": 49.38,
+      "end": 52.25,
+      "dur": 2.87,
+      "sub": "Every fraction of a second, each satellite broadcasts",
+      "spec": "scene:g05_2.jpg",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_022.jpg"
+    },
+    {
+      "start": 52.25,
+      "end": 55.03,
+      "dur": 2.78,
+      "sub": "one simple message in every direction:",
+      "spec": "scene:g10_3.jpg",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_023.jpg"
+    },
+    {
+      "start": 55.03,
+      "end": 59.805,
+      "dur": 4.775,
+      "sub": "Here is where I am in space, and here is the exact time I sent this.",
+      "spec": "scene:g05_3.jpg",
+      "seg": 10,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_024.jpg"
+    },
+    {
+      "start": 59.805,
+      "end": 61.01,
+      "dur": 1.205,
+      "sub": "That's all it does.",
+      "spec": "host:04_pose_eureka_point_up.png",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_025.jpg"
+    },
+    {
+      "start": 61.01,
+      "end": 64.335,
+      "dur": 3.325,
+      "sub": "It works just like an old FM radio station.",
+      "spec": "scene:g05_4.jpg",
+      "seg": 11,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_026.jpg"
+    },
+    {
+      "start": 64.335,
+      "end": 68.33,
+      "dur": 3.995,
+      "sub": "A million cars can listen to the same radio tower at once",
+      "spec": "scene:g06_1.jpg",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_027.jpg"
+    },
+    {
+      "start": 68.33,
+      "end": 71.825,
+      "dur": 3.495,
+      "sub": "without the tower knowing a single driver is tuned in.",
+      "spec": "scene:g10_4.jpg",
+      "seg": 12,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_028.jpg"
+    },
+    {
+      "start": 71.825,
+      "end": 74.29,
+      "dur": 2.465,
+      "sub": "Because GPS is strictly one-way,",
+      "spec": "scene:g06_4.jpg",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_029.jpg"
+    },
+    {
+      "start": 74.29,
+      "end": 77.83,
+      "dur": 3.54,
+      "sub": "billions of phones can use it at the exact same moment\u2014",
+      "spec": "scene:g06_2.jpg",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_030.jpg"
+    },
+    {
+      "start": 77.83,
+      "end": 83.045,
+      "dur": 5.215,
+      "sub": "without overloading anything, and without needing Wi-Fi or a cell tower.",
+      "spec": "scene:g06_3.jpg",
+      "seg": 13,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_031.jpg"
+    },
+    {
+      "start": 83.045,
+      "end": 86.45,
+      "dur": 3.405,
+      "sub": "Turning those quiet timestamps into a blue dot on your screen",
+      "spec": "scene:g11_1.jpg",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_032.jpg"
+    },
+    {
+      "start": 86.45,
+      "end": 91.65,
+      "dur": 5.2,
+      "sub": "comes down to one simple fact: radio waves travel at the speed of light.",
+      "spec": "scene:g07_1.jpg",
+      "seg": 14,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_033.jpg"
+    },
+    {
+      "start": 91.65,
+      "end": 94.21,
+      "dur": 2.56,
+      "sub": "When a signal from Satellite One hits your phone,",
+      "spec": "scene:g07_2.jpg",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_034.jpg"
+    },
+    {
+      "start": 94.21,
+      "end": 98.125,
+      "dur": 3.915,
+      "sub": "your phone checks how long the message spent traveling through space.",
+      "spec": "scene:g38_1.jpg",
+      "seg": 15,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_035.jpg"
+    },
+    {
+      "start": 98.125,
+      "end": 100.45,
+      "dur": 2.325,
+      "sub": "Travel time multiplied by the speed of light",
+      "spec": "scene:g07_3.jpg",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_036.jpg"
+    },
+    {
+      "start": 100.45,
+      "end": 104.91,
+      "dur": 4.46,
+      "sub": "gives you one thing\u2014your exact distance from that satellite.",
+      "spec": "scene:g07_4.jpg",
+      "seg": 16,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_037.jpg"
+    },
+    {
+      "start": 104.91,
+      "end": 107.73,
+      "dur": 2.82,
+      "sub": "On a map, one distance doesn't pinpoint you.",
+      "spec": "scene:g08_1.jpg",
+      "seg": 17,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_038.jpg"
+    },
+    {
+      "start": 107.73,
+      "end": 112.475,
+      "dur": 4.745,
+      "sub": "It just draws a giant ring of every possible spot you could be standing.",
+      "spec": "scene:g38_2.jpg",
+      "seg": 17,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_039.jpg"
+    },
+    {
+      "start": 112.475,
+      "end": 116.59,
+      "dur": 4.115,
+      "sub": "So your phone listens to Satellite Two. Now two rings overlap,",
+      "spec": "scene:g08_2.jpg",
+      "seg": 18,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_040.jpg"
+    },
+    {
+      "start": 116.59,
+      "end": 120.475,
+      "dur": 3.885,
+      "sub": "narrowing your location down to just two possible spots on Earth.",
+      "spec": "scene:g38_3.jpg",
+      "seg": 18,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_041.jpg"
+    },
+    {
+      "start": 120.475,
+      "end": 125.24,
+      "dur": 4.765,
+      "sub": "Add Satellite Three, and only one spot matches all three rings at once.",
+      "spec": "scene:g08_3.jpg",
+      "seg": 19,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_042.jpg"
+    },
+    {
+      "start": 125.24,
+      "end": 127.05,
+      "dur": 1.81,
+      "sub": "Clean, simple geometry.",
+      "spec": "scene:g11_2.jpg",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_043.jpg"
+    },
+    {
+      "start": 127.05,
+      "end": 128.55,
+      "dur": 1.5,
+      "sub": "On paper, three satellites",
+      "spec": "scene:g08_4.jpg",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_044.jpg"
+    },
+    {
+      "start": 128.55,
+      "end": 131.595,
+      "dur": 3.045,
+      "sub": "should be enough to find anyone on the planet.",
+      "spec": "scene:g11_3.jpg",
+      "seg": 20,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_045.jpg"
+    },
+    {
+      "start": 131.595,
+      "end": 133.27,
+      "dur": 1.675,
+      "sub": "In real life, three satellites",
+      "spec": "scene:g11_4.jpg",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_046.jpg"
+    },
+    {
+      "start": 133.27,
+      "end": 136.375,
+      "dur": 3.105,
+      "sub": "would drop your blue dot in the wrong state.",
+      "spec": "scene:g09_4.jpg",
+      "seg": 21,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_047.jpg"
+    },
+    {
+      "start": 136.375,
+      "end": 139.43,
+      "dur": 3.055,
+      "sub": "Here's why: light moves absurdly fast.",
+      "spec": "scene:g12_1.jpg",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_048.jpg"
+    },
+    {
+      "start": 139.43,
+      "end": 141.51,
+      "dur": 2.08,
+      "sub": "Which means one tiny timing error",
+      "spec": "scene:g12_3.jpg",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_049.jpg"
+    },
+    {
+      "start": 141.51,
+      "end": 143.82,
+      "dur": 2.31,
+      "sub": "becomes a massive location error.",
+      "spec": "scene:g09_2.jpg",
+      "seg": 22,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_050.jpg"
+    },
+    {
+      "start": 143.82,
+      "end": 147.23,
+      "dur": 3.41,
+      "sub": "If your phone's clock is off by just a single thousandth of a second,",
+      "spec": "scene:g12_2.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_051.jpg"
+    },
+    {
+      "start": 147.23,
+      "end": 149.21,
+      "dur": 1.98,
+      "sub": "your distance calculation misses the mark",
+      "spec": "scene:g09_3.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_052.jpg"
+    },
+    {
+      "start": 149.21,
+      "end": 151.31,
+      "dur": 2.1,
+      "sub": "by nearly two hundred miles.",
+      "spec": "scene:g12_4.jpg",
+      "seg": 23,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_053.jpg"
+    },
+    {
+      "start": 151.31,
+      "end": 152.73,
+      "dur": 1.42,
+      "sub": "You'd open your map in New York",
+      "spec": "scene:g13_1.jpg",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_054.jpg"
+    },
+    {
+      "start": 152.73,
+      "end": 154.01,
+      "dur": 1.28,
+      "sub": "and watch your blue dot",
+      "spec": "scene:g09_1.jpg",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_055.jpg"
+    },
+    {
+      "start": 154.01,
+      "end": 155.78,
+      "dur": 1.77,
+      "sub": "show up near Boston.",
+      "spec": "scene:g13_2.jpg",
+      "seg": 24,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_056.jpg"
+    },
+    {
+      "start": 155.78,
+      "end": 159.79,
+      "dur": 4.01,
+      "sub": "GPS satellites solve this by carrying atomic clocks on board\u2014",
+      "spec": "scene:g13_3.jpg",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_057.jpg"
+    },
+    {
+      "start": 159.79,
+      "end": 162.37,
+      "dur": 2.58,
+      "sub": "instruments worth hundreds of thousands of dollars",
+      "spec": "scene:g13_4.jpg",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_058.jpg"
+    },
+    {
+      "start": 162.37,
+      "end": 166.51,
+      "dur": 4.14,
+      "sub": "that stay accurate down to a few billionths of a second.",
+      "spec": "scene:g14_1.jpg",
+      "seg": 25,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_059.jpg"
+    },
+    {
+      "start": 166.51,
+      "end": 168.49,
+      "dur": 1.98,
+      "sub": "Your phone? It has a cheap quartz clock",
+      "spec": "scene:g14_4.jpg",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_060.jpg"
+    },
+    {
+      "start": 168.49,
+      "end": 169.91,
+      "dur": 1.42,
+      "sub": "that costs less than a dollar",
+      "spec": "scene:g14_2.jpg",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_061.jpg"
+    },
+    {
+      "start": 169.91,
+      "end": 172.13,
+      "dur": 2.22,
+      "sub": "and drifts every single day.",
+      "spec": "scene:g14_3.jpg",
+      "seg": 26,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_062.jpg"
+    },
+    {
+      "start": 172.13,
+      "end": 174.61,
+      "dur": 2.48,
+      "sub": "So engineers added a fourth satellite.",
+      "spec": "scene:g15_1.jpg",
+      "seg": 27,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_063.jpg"
+    },
+    {
+      "start": 174.61,
+      "end": 176.75,
+      "dur": 2.14,
+      "sub": "With four satellites instead of three,",
+      "spec": "scene:g38_4.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_064.jpg"
+    },
+    {
+      "start": 176.75,
+      "end": 180.03,
+      "dur": 3.28,
+      "sub": "your phone compares all four distance rings at once.",
+      "spec": "scene:g15_2.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_065.jpg"
+    },
+    {
+      "start": 180.03,
+      "end": 182.23,
+      "dur": 2.2,
+      "sub": "If its own cheap clock is slightly off,",
+      "spec": "scene:g15_4.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_066.jpg"
+    },
+    {
+      "start": 182.23,
+      "end": 186.4,
+      "dur": 4.17,
+      "sub": "the four rings won't quite meet\u2014there'll be an awkward gap right in the middle.",
+      "spec": "scene:g15_3.jpg",
+      "seg": 28,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_067.jpg"
+    },
+    {
+      "start": 186.4,
+      "end": 187.91,
+      "dur": 1.51,
+      "sub": "So your phone nudges its own clock",
+      "spec": "scene:g16_1.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_068.jpg"
+    },
+    {
+      "start": 187.91,
+      "end": 188.95,
+      "dur": 1.04,
+      "sub": "forward or backward",
+      "spec": "scene:g16_2.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_069.jpg"
+    },
+    {
+      "start": 188.95,
+      "end": 191.71,
+      "dur": 2.76,
+      "sub": "until all four rings snap cleanly",
+      "spec": "scene:g16_3.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_070.jpg"
+    },
+    {
+      "start": 191.71,
+      "end": 193.34,
+      "dur": 1.63,
+      "sub": "onto one single point.",
+      "spec": "scene:g16_4.jpg",
+      "seg": 29,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_071.jpg"
+    },
+    {
+      "start": 193.34,
+      "end": 195.17,
+      "dur": 1.83,
+      "sub": "Without ever carrying an atomic clock,",
+      "spec": "scene:g17_1.jpg",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_072.jpg"
+    },
+    {
+      "start": 195.17,
+      "end": 197.47,
+      "dur": 2.3,
+      "sub": "your phone borrows atomic accuracy",
+      "spec": "scene:g17_2.jpg",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_073.jpg"
+    },
+    {
+      "start": 197.47,
+      "end": 199.19,
+      "dur": 1.72,
+      "sub": "straight from space.",
+      "spec": "scene:g17_3.jpg",
+      "seg": 30,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_074.jpg"
+    },
+    {
+      "start": 199.19,
+      "end": 201.55,
+      "dur": 2.36,
+      "sub": "At this point, you've got four satellites,",
+      "spec": "scene:g17_4.jpg",
+      "seg": 31,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_075.jpg"
+    },
+    {
+      "start": 201.55,
+      "end": 205.59,
+      "dur": 4.04,
+      "sub": "pinpoint geometry, and atomic clocks synced across the sky.",
+      "spec": "scene:g18_1.jpg",
+      "seg": 31,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_076.jpg"
+    },
+    {
+      "start": 205.59,
+      "end": 207.27,
+      "dur": 1.68,
+      "sub": "It should work flawlessly.",
+      "spec": "scene:g18_2.jpg",
+      "seg": 31,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_077.jpg"
+    },
+    {
+      "start": 207.27,
+      "end": 210.45,
+      "dur": 3.18,
+      "sub": "Except time itself doesn't tick at the same speed in orbit",
+      "spec": "scene:g18_3.jpg",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_078.jpg"
+    },
+    {
+      "start": 210.45,
+      "end": 212.695,
+      "dur": 2.245,
+      "sub": "as it does down here on the ground.",
+      "spec": "scene:g18_4.jpg",
+      "seg": 32,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_079.jpg"
+    },
+    {
+      "start": 212.695,
+      "end": 214.57,
+      "dur": 1.875,
+      "sub": "More than a hundred years ago, Albert Einstein",
+      "spec": "scene:g19_1.jpg",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_080.jpg"
+    },
+    {
+      "start": 214.57,
+      "end": 217.73,
+      "dur": 3.16,
+      "sub": "proved two strange things about time.",
+      "spec": "scene:g19_2.jpg",
+      "seg": 33,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_081.jpg"
+    },
+    {
+      "start": 217.73,
+      "end": 221.15,
+      "dur": 3.42,
+      "sub": "First, moving fast slows time down.",
+      "spec": "scene:g20_3.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_082.jpg"
+    },
+    {
+      "start": 221.15,
+      "end": 222.87,
+      "dur": 1.72,
+      "sub": "GPS satellites whip around Earth",
+      "spec": "scene:g19_3.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_083.jpg"
+    },
+    {
+      "start": 222.87,
+      "end": 224.055,
+      "dur": 1.185,
+      "sub": "at nearly nine thousand miles an hour,",
+      "spec": "scene:g19_4.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_084.jpg"
+    },
+    {
+      "start": 224.055,
+      "end": 227.47,
+      "dur": 3.415,
+      "sub": "and that sheer speed makes their onboard clocks",
+      "spec": "scene:g20_1.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_085.jpg"
+    },
+    {
+      "start": 227.47,
+      "end": 229.33,
+      "dur": 1.86,
+      "sub": "tick slightly slower than clocks",
+      "spec": "scene:g20_4.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_086.jpg"
+    },
+    {
+      "start": 229.33,
+      "end": 231.505,
+      "dur": 2.175,
+      "sub": "sitting still on your kitchen counter.",
+      "spec": "scene:g20_2.jpg",
+      "seg": 34,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_087.jpg"
+    },
+    {
+      "start": 231.505,
+      "end": 233.91,
+      "dur": 2.405,
+      "sub": "Second, gravity slows time down too\u2014",
+      "spec": "scene:g21_1.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_088.jpg"
+    },
+    {
+      "start": 233.91,
+      "end": 237.47,
+      "dur": 3.56,
+      "sub": "the closer you are to a massive planet, the slower your clock runs.",
+      "spec": "scene:g21_2.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_089.jpg"
+    },
+    {
+      "start": 237.47,
+      "end": 242.13,
+      "dur": 4.66,
+      "sub": "Because GPS satellites sit twelve thousand miles up in much weaker gravity,",
+      "spec": "scene:g21_3.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_090.jpg"
+    },
+    {
+      "start": 242.13,
+      "end": 244.81,
+      "dur": 2.68,
+      "sub": "their clocks actually tick faster than ours.",
+      "spec": "scene:g21_4.jpg",
+      "seg": 35,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_091.jpg"
+    },
+    {
+      "start": 244.81,
+      "end": 247.13,
+      "dur": 2.32,
+      "sub": "So you end up with a cosmic tug-of-war.",
+      "spec": "scene:g22_3.jpg",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_092.jpg"
+    },
+    {
+      "start": 247.13,
+      "end": 250.49,
+      "dur": 3.36,
+      "sub": "Speed pulls satellite time slightly backward.",
+      "spec": "scene:g22_1.jpg",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_093.jpg"
+    },
+    {
+      "start": 250.49,
+      "end": 251.95,
+      "dur": 1.46,
+      "sub": "Weaker gravity pushes it",
+      "spec": "scene:g22_2.jpg",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_094.jpg"
+    },
+    {
+      "start": 251.95,
+      "end": 253.475,
+      "dur": 1.525,
+      "sub": "much further forward.",
+      "spec": "scene:g22_4.jpg",
+      "seg": 36,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_095.jpg"
+    },
+    {
+      "start": 253.475,
+      "end": 256.07,
+      "dur": 2.595,
+      "sub": "When you add both effects together,",
+      "spec": "scene:g23_1.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_096.jpg"
+    },
+    {
+      "start": 256.07,
+      "end": 259.33,
+      "dur": 3.26,
+      "sub": "every GPS satellite clock naturally runs ahead of Earth clocks",
+      "spec": "scene:g23_3.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_097.jpg"
+    },
+    {
+      "start": 259.33,
+      "end": 263.025,
+      "dur": 3.695,
+      "sub": "by about thirty-eight millionths of a second every single day.",
+      "spec": "scene:g23_2.jpg",
+      "seg": 37,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_098.jpg"
+    },
+    {
+      "start": 263.025,
+      "end": 266.55,
+      "dur": 3.525,
+      "sub": "Thirty-eight millionths of a second sounds completely harmless.",
+      "spec": "scene:g23_4.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_099.jpg"
+    },
+    {
+      "start": 266.55,
+      "end": 267.69,
+      "dur": 1.14,
+      "sub": "Remember the rule, though:",
+      "spec": "scene:g24_2.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_100.jpg"
+    },
+    {
+      "start": 267.69,
+      "end": 269.43,
+      "dur": 1.74,
+      "sub": "one tiny timing error",
+      "spec": "scene:g24_3.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_101.jpg"
+    },
+    {
+      "start": 269.43,
+      "end": 272.385,
+      "dur": 2.955,
+      "sub": "becomes a massive location error.",
+      "spec": "scene:g24_1.jpg",
+      "seg": 38,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_102.jpg"
+    },
+    {
+      "start": 272.385,
+      "end": 274.91,
+      "dur": 2.525,
+      "sub": "Left uncorrected, that tiny daily gap",
+      "spec": "scene:g24_4.jpg",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_103.jpg"
+    },
+    {
+      "start": 274.91,
+      "end": 280.23,
+      "dur": 5.32,
+      "sub": "would push your GPS location off by six to seven miles every single day.",
+      "spec": "scene:g25_1.jpg",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_104.jpg"
+    },
+    {
+      "start": 280.23,
+      "end": 281.55,
+      "dur": 1.32,
+      "sub": "Day one, you're across town.",
+      "spec": "scene:g25_2.jpg",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_105.jpg"
+    },
+    {
+      "start": 281.55,
+      "end": 283.082,
+      "dur": 1.532,
+      "sub": "By day five, your map thinks",
+      "spec": "scene:g25_3.jpg",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_106.jpg"
+    },
+    {
+      "start": 283.082,
+      "end": 285.57,
+      "dur": 2.488,
+      "sub": "you're thirty miles off the highway.",
+      "spec": "scene:g25_4.jpg",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_107.jpg"
+    },
+    {
+      "start": 285.57,
+      "end": 288.955,
+      "dur": 3.385,
+      "sub": "Within a week, the entire system would be unusable.",
+      "spec": "scene:g26_1.jpg",
+      "seg": 39,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_108.jpg"
+    },
+    {
+      "start": 288.955,
+      "end": 292.17,
+      "dur": 3.215,
+      "sub": "So before a GPS satellite ever leaves the launchpad,",
+      "spec": "scene:g26_2.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_109.jpg"
+    },
+    {
+      "start": 292.17,
+      "end": 294.73,
+      "dur": 2.56,
+      "sub": "engineers deliberately tune its atomic clock",
+      "spec": "scene:g26_3.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_110.jpg"
+    },
+    {
+      "start": 294.73,
+      "end": 297.51,
+      "dur": 2.78,
+      "sub": "to tick slightly too slow on Earth.",
+      "spec": "scene:g26_4.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_111.jpg"
+    },
+    {
+      "start": 297.51,
+      "end": 299.69,
+      "dur": 2.18,
+      "sub": "The moment it settles into orbit,",
+      "spec": "scene:g27_1.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_112.jpg"
+    },
+    {
+      "start": 299.69,
+      "end": 300.91,
+      "dur": 1.22,
+      "sub": "Einstein's gravity shift",
+      "spec": "scene:g27_2.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_113.jpg"
+    },
+    {
+      "start": 300.91,
+      "end": 302.61,
+      "dur": 1.7,
+      "sub": "speeds it right back up",
+      "spec": "scene:g27_3.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_114.jpg"
+    },
+    {
+      "start": 302.61,
+      "end": 304.86,
+      "dur": 2.25,
+      "sub": "to match clocks on the ground.",
+      "spec": "scene:g27_4.jpg",
+      "seg": 40,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_115.jpg"
+    },
+    {
+      "start": 304.86,
+      "end": 307.43,
+      "dur": 2.57,
+      "sub": "One everyday question still throws people off:",
+      "spec": "scene:g28_3.jpg",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_116.jpg"
+    },
+    {
+      "start": 307.43,
+      "end": 309.45,
+      "dur": 2.02,
+      "sub": "if GPS doesn't need the internet,",
+      "spec": "scene:g28_4.jpg",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_117.jpg"
+    },
+    {
+      "start": 309.45,
+      "end": 311.13,
+      "dur": 1.68,
+      "sub": "why does your map screen turn blank",
+      "spec": "scene:g28_2.jpg",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_118.jpg"
+    },
+    {
+      "start": 311.13,
+      "end": 313.29,
+      "dur": 2.16,
+      "sub": "the moment you lose cell service?",
+      "spec": "scene:g28_1.jpg",
+      "seg": 41,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_119.jpg"
+    },
+    {
+      "start": 313.29,
+      "end": 316.69,
+      "dur": 3.4,
+      "sub": "Because GPS only hands your phone raw coordinates\u2014",
+      "spec": "scene:g29_1.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_120.jpg"
+    },
+    {
+      "start": 316.69,
+      "end": 320.61,
+      "dur": 3.92,
+      "sub": "latitude, longitude, and elevation straight from space.",
+      "spec": "scene:g29_2.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_121.jpg"
+    },
+    {
+      "start": 320.61,
+      "end": 324.61,
+      "dur": 4.0,
+      "sub": "The roads, street names, and live traffic are separate map files",
+      "spec": "scene:g29_3.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_122.jpg"
+    },
+    {
+      "start": 324.61,
+      "end": 326.65,
+      "dur": 2.04,
+      "sub": "downloaded through your data plan.",
+      "spec": "scene:g29_4.jpg",
+      "seg": 42,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_123.jpg"
+    },
+    {
+      "start": 326.65,
+      "end": 329.89,
+      "dur": 3.24,
+      "sub": "If you save an offline map before a hike or a flight,",
+      "spec": "scene:g30_1.jpg",
+      "seg": 43,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_124.jpg"
+    },
+    {
+      "start": 329.89,
+      "end": 332.43,
+      "dur": 2.54,
+      "sub": "flip on airplane mode, and open the app,",
+      "spec": "scene:g30_2.jpg",
+      "seg": 43,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_125.jpg"
+    },
+    {
+      "start": 332.43,
+      "end": 335.15,
+      "dur": 2.72,
+      "sub": "that little blue dot will still glide down every road",
+      "spec": "scene:g30_3.jpg",
+      "seg": 43,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_126.jpg"
+    },
+    {
+      "start": 335.15,
+      "end": 337.27,
+      "dur": 2.12,
+      "sub": "without a single bar of signal.",
+      "spec": "scene:g30_4.jpg",
+      "seg": 43,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_127.jpg"
+    },
+    {
+      "start": 337.27,
+      "end": 340.645,
+      "dur": 3.375,
+      "sub": "And it's free for the exact same reason FM radio is free.",
+      "spec": "scene:g31_1.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_128.jpg"
+    },
+    {
+      "start": 340.645,
+      "end": 345.63,
+      "dur": 4.985,
+      "sub": "The U.S. military built the constellation starting in the seventies",
+      "spec": "scene:g31_2.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_129.jpg"
+    },
+    {
+      "start": 345.63,
+      "end": 347.81,
+      "dur": 2.18,
+      "sub": "and originally scrambled the public signal",
+      "spec": "scene:g31_3.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_130.jpg"
+    },
+    {
+      "start": 347.81,
+      "end": 349.21,
+      "dur": 1.4,
+      "sub": "on purpose",
+      "spec": "scene:g31_4.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_131.jpg"
+    },
+    {
+      "start": 349.21,
+      "end": 352.54,
+      "dur": 3.33,
+      "sub": "so civilian receivers could only get within a football field.",
+      "spec": "scene:g32_1.jpg",
+      "seg": 44,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_132.jpg"
+    },
+    {
+      "start": 352.54,
+      "end": 353.89,
+      "dur": 1.35,
+      "sub": "In May of 2000,",
+      "spec": "scene:g32_2.jpg",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_133.jpg"
+    },
+    {
+      "start": 353.89,
+      "end": 356.33,
+      "dur": 2.44,
+      "sub": "they turned that blur off permanently,",
+      "spec": "scene:g32_3.jpg",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_134.jpg"
+    },
+    {
+      "start": 356.33,
+      "end": 359.57,
+      "dur": 3.24,
+      "sub": "opening pinpoint accuracy to the whole world.",
+      "spec": "scene:g32_4.jpg",
+      "seg": 45,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_135.jpg"
+    },
+    {
+      "start": 359.57,
+      "end": 360.45,
+      "dur": 0.88,
+      "sub": "Now think about that ordinary",
+      "spec": "scene:g33_1.jpg",
+      "seg": 46,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_136.jpg"
+    },
+    {
+      "start": 360.45,
+      "end": 361.37,
+      "dur": 0.92,
+      "sub": "slab of glass",
+      "spec": "scene:g33_3.jpg",
+      "seg": 46,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_137.jpg"
+    },
+    {
+      "start": 361.37,
+      "end": 363.43,
+      "dur": 2.06,
+      "sub": "sitting in your pocket right now.",
+      "spec": "scene:g33_2.jpg",
+      "seg": 46,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_138.jpg"
+    },
+    {
+      "start": 363.43,
+      "end": 365.65,
+      "dur": 2.22,
+      "sub": "The next time you pull it out in a strange city,",
+      "spec": "scene:g34_1.jpg",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_139.jpg"
+    },
+    {
+      "start": 365.65,
+      "end": 368.15,
+      "dur": 2.5,
+      "sub": "or glance down at that quiet blue dot",
+      "spec": "scene:g34_2.jpg",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_140.jpg"
+    },
+    {
+      "start": 368.15,
+      "end": 370.19,
+      "dur": 2.04,
+      "sub": "while turning onto a side street,",
+      "spec": "scene:g34_3.jpg",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_141.jpg"
+    },
+    {
+      "start": 370.19,
+      "end": 371.73,
+      "dur": 1.54,
+      "sub": "remember what's actually happening",
+      "spec": "scene:g33_4.jpg",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_142.jpg"
+    },
+    {
+      "start": 371.73,
+      "end": 373.075,
+      "dur": 1.345,
+      "sub": "behind the screen.",
+      "spec": "scene:g34_4.jpg",
+      "seg": 47,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_143.jpg"
+    },
+    {
+      "start": 373.075,
+      "end": 376.01,
+      "dur": 2.935,
+      "sub": "Your phone isn't asking anyone where you are.",
+      "spec": "scene:g35_1.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_144.jpg"
+    },
+    {
+      "start": 376.01,
+      "end": 378.616,
+      "dur": 2.606,
+      "sub": "It's silently catching faint whispers of light",
+      "spec": "scene:g35_2.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_145.jpg"
+    },
+    {
+      "start": 378.616,
+      "end": 380.981,
+      "dur": 2.365,
+      "sub": "from thirty-one falling atomic clocks",
+      "spec": "scene:g35_3.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_146.jpg"
+    },
+    {
+      "start": 380.981,
+      "end": 382.65,
+      "dur": 1.669,
+      "sub": "twelve thousand miles overhead,",
+      "spec": "scene:g35_4.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_147.jpg"
+    },
+    {
+      "start": 382.65,
+      "end": 385.47,
+      "dur": 2.82,
+      "sub": "solving a four-way geometry puzzle in real time,",
+      "spec": "scene:g36_1.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_148.jpg"
+    },
+    {
+      "start": 385.47,
+      "end": 387.21,
+      "dur": 1.74,
+      "sub": "and correcting for the warping",
+      "spec": "scene:g36_2.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_149.jpg"
+    },
+    {
+      "start": 387.21,
+      "end": 389.21,
+      "dur": 2.0,
+      "sub": "of space and time itself\u2014",
+      "spec": "scene:g36_3.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_150.jpg"
+    },
+    {
+      "start": 389.21,
+      "end": 389.95,
+      "dur": 0.74,
+      "sub": "all just so",
+      "spec": "scene:g36_4.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_151.jpg"
+    },
+    {
+      "start": 389.95,
+      "end": 391.9,
+      "dur": 1.95,
+      "sub": "you don't miss your left turn.",
+      "spec": "scene:g37_1.jpg",
+      "seg": 48,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_152.jpg"
+    },
+    {
+      "start": 391.9,
+      "end": 393.05,
+      "dur": 1.15,
+      "sub": "",
+      "spec": "scene:g37_2.jpg",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_153.jpg"
+    },
+    {
+      "start": 393.05,
+      "end": 394.15,
+      "dur": 1.1,
+      "sub": "",
+      "spec": "scene:g37_3.jpg",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_154.jpg"
+    },
+    {
+      "start": 394.15,
+      "end": 395.45,
+      "dur": 1.3,
+      "sub": "",
+      "spec": "scene:g37_4.jpg",
+      "seg": 49,
+      "file": "/Applications/code/science-knowledge/ytb-tools/episodes/ep-05-how-gps-works/frames_full/f_155.jpg"
+    }
+  ],
+  "sfx": [
+    {
+      "time": 0.37,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Blue GPS pin pulsing cleanly onto smartphone map"
+    },
+    {
+      "time": 4.76,
+      "file": "136_airplane_cabin_drone.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 2.4,
+      "reason": "Subtle -37dBFS airplane cabin ambience for Airplane Mode ON"
+    },
+    {
+      "time": 4.96,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.16,
+      "reason": "Orange Airplane Mode switch toggled ON"
+    },
+    {
+      "time": 9.05,
+      "file": "05_record_scratch.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Golden satellite shrugging WHO? above tiny Earth"
+    },
+    {
+      "time": 14.2,
+      "file": "04_stamp_red_x.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Giant red X blocking upward smartphone signal arrow"
+    },
+    {
+      "time": 17.58,
+      "file": "106_sonar_satellite_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.75,
+      "reason": "Satellite beaming invisible cyan radio waves through clouds"
+    },
+    {
+      "time": 21.19,
+      "file": "87_stopwatch_beep.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Golden PRECISION TIME stopwatch click"
+    },
+    {
+      "time": 23.35,
+      "file": "20_chalk_draw.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 1.05,
+      "reason": "Stickman Einstein drawing TIME arrow on chalkboard"
+    },
+    {
+      "time": 27.97,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.48,
+      "reason": "Red USELESS IN DAYS badge flashing over chaotic route"
+    },
+    {
+      "time": 30.905,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act II transition zooming 12,500 miles above Earth"
+    },
+    {
+      "time": 33.633,
+      "file": "109_outer_space_orbit_bed.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 6.8,
+      "reason": "Subtle -37dBFS outer space orbital bed across 31 satellites"
+    },
+    {
+      "time": 40.92,
+      "file": "139_city_traffic_bed.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 2.8,
+      "reason": "Subtle -37dBFS city street ambience for downtown scene"
+    },
+    {
+      "time": 44.59,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.6,
+      "reason": "Four satellites pinging cleanly over Pacific horizon"
+    },
+    {
+      "time": 52.45,
+      "file": "102_digital_watch_beep.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Satellite dish beaming digital 12:00:00.000 clock pulse"
+    },
+    {
+      "time": 61.31,
+      "file": "110_radio_dial_clicks.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Old FM radio tower broadcasting concentric sound waves"
+    },
+    {
+      "time": 74.49,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Billions of stickmen popping up raising phones around Earth"
+    },
+    {
+      "time": 79.28,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Crossed Wi-Fi/cell towers beside green GPS OK checkmark"
+    },
+    {
+      "time": 83.345,
+      "file": "80_iphone_ding.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Smartphone screen lighting up TIME RECEIVED from satellite"
+    },
+    {
+      "time": 87.8,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Golden SPEED OF LIGHT arrow streaking across deep space"
+    },
+    {
+      "time": 91.95,
+      "file": "106_sonar_satellite_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "SAT 1 signal hitting smartphone with 0.067 SEC stopwatch"
+    },
+    {
+      "time": 101.0,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.35,
+      "reason": "Taut blue measuring tape locking exact SAT 1 distance"
+    },
+    {
+      "time": 106.36,
+      "file": "45_bubble_pop_soft.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.26,
+      "reason": "SAT 1 blue distance ring drawn across world map"
+    },
+    {
+      "time": 113.625,
+      "file": "01_pop_appear.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "SAT 2 green ring overlapping to mark 2 SPOTS"
+    },
+    {
+      "time": 121.575,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "SAT 3 orange ring snapping cleanly to 1 SPOT checkmark"
+    },
+    {
+      "time": 125.29,
+      "file": "52_paper_slide.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Crisp 3 SATS = 1 DOT geometry compass blueprint"
+    },
+    {
+      "time": 131.695,
+      "file": "05_record_scratch.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.52,
+      "reason": "Plot twist red warning map jumping wildly across states"
+    },
+    {
+      "time": 133.67,
+      "file": "130_cartoon_deflate_fail.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Sticky-Note Exec dismayed at WRONG STATE phone screen"
+    },
+    {
+      "time": 136.975,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "Blinding 186,000 MI/S light beam blowing stickman back"
+    },
+    {
+      "time": 141.76,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2",
+      "trim_start": 0.25,
+      "max_dur": 0.5,
+      "reason": "TINY TIME ERROR -> HUGE MAP ERROR rule impact"
+    },
+    {
+      "time": 144.67,
+      "file": "87_stopwatch_beep.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Magnifying glass zooming onto tiny 0.001 SEC tick"
+    },
+    {
+      "time": 154.16,
+      "file": "132_suction_pop_pull.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.35,
+      "reason": "BOSTON?! lobster waving beside misplaced harbor blue pin"
+    },
+    {
+      "time": 160.04,
+      "file": "06_cash_register.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "$200,000+ green price tag dangling off golden atomic clock"
+    },
+    {
+      "time": 162.52,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Glowing cesium atom pulsing BILLIONTH OF A SEC precision"
+    },
+    {
+      "time": 170.06,
+      "file": "127_clock_wind_mechanical.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Sweating DRIFTS DAILY quartz wristwatch wobbling off-beat"
+    },
+    {
+      "time": 172.48,
+      "file": "133_tympani_bing_reveal.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.8,
+      "reason": "Dramatic SAT #4! golden sunburst reveal in night sky"
+    },
+    {
+      "time": 182.93,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Red arrow pointing to misaligned white diamond GAP!"
+    },
+    {
+      "time": 186.75,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.35,
+      "reason": "Tiny silver wrench nudging phone clock hand +0.001s"
+    },
+    {
+      "time": 189.2,
+      "file": "119_deadbolt_lock_snap.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "All 4 colored rings locking cleanly onto PERFECT LOCK!"
+    },
+    {
+      "time": 195.32,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.6,
+      "reason": "Crowned smartphone glowing with ATOMIC ACCURACY"
+    },
+    {
+      "time": 199.21,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act V transition across four synced orbiting satellites"
+    },
+    {
+      "time": 205.99,
+      "file": "121_glass_shatter_small.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Green FLAWLESS? ribbon snapping right down the middle"
+    },
+    {
+      "time": 207.47,
+      "file": "07_clock_ticking.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 1.15,
+      "reason": "Split-screen ORBIT TIME != GROUND TIME clocks ticking"
+    },
+    {
+      "time": 213.145,
+      "file": "20_chalk_draw.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.95,
+      "reason": "Stickman Einstein pointing to 1905 / 1915 chalkboard"
+    },
+    {
+      "time": 221.3,
+      "file": "14_swoosh_fast.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.36,
+      "reason": "9,000 MPH GPS satellite streaking across starry space"
+    },
+    {
+      "time": 224.205,
+      "file": "97_clock_tick_slow.mp3",
+      "tier": "t1",
+      "trim_start": 0.35,
+      "max_dur": 1.15,
+      "reason": "Icy blue SLOWER satellite clock dragging sluggishly"
+    },
+    {
+      "time": 231.655,
+      "file": "34_bass_drop.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.95,
+      "reason": "Heavy Earth bending purple spacetime gravity well"
+    },
+    {
+      "time": 242.38,
+      "file": "74_bell_desk_ding.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Golden FASTER! high-orbit clock sparkling rapidly"
+    },
+    {
+      "time": 250.64,
+      "file": "131_balloon_inflate_expand.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Giant muscular orange GRAVITY yanking tug-of-war rope"
+    },
+    {
+      "time": 254.025,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "-7 + +45 = +38 MICROSECONDS glowing balance reveal"
+    },
+    {
+      "time": 264.325,
+      "file": "59_cartoon_blink.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Stickman squinting playfully HARMLESS? through magnifying glass"
+    },
+    {
+      "time": 267.89,
+      "file": "113_go_stone_woodblock.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.4,
+      "reason": "38 us domino chain tipping toward MILES OFF tower"
+    },
+    {
+      "time": 275.46,
+      "file": "64_error_buzzer_short.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.48,
+      "reason": "+6-7 MILES / DAY drift gauge surging into red zone"
+    },
+    {
+      "time": 281.9,
+      "file": "130_cartoon_deflate_fail.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Bewildered convertible driver staring at cow in wheat field"
+    },
+    {
+      "time": 286.67,
+      "file": "15_stamp_thud.mp3",
+      "tier": "t2",
+      "trim_start": 0.25,
+      "max_dur": 0.5,
+      "reason": "Huge red DAY 7 UNUSABLE! rubber stamp slamming map"
+    },
+    {
+      "time": 292.42,
+      "file": "127_clock_wind_mechanical.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Engineer screwdriver dialing atomic clock PRE-TUNED SLOW"
+    },
+    {
+      "time": 294.93,
+      "file": "134_suspense_riser_clean.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.95,
+      "reason": "Rocket roaring off launchpad into twilight sky"
+    },
+    {
+      "time": 301.06,
+      "file": "16_correct_chime.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.6,
+      "reason": "Orbit and Earth clocks pulsing in PERFECT SYNC"
+    },
+    {
+      "time": 304.88,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Act VI transition to Sticky-Note Exec asking WAIT-WHY?"
+    },
+    {
+      "time": 311.33,
+      "file": "108_power_down_mute_sweep.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Forest hiker losing signal bars to NO SERVICE"
+    },
+    {
+      "time": 313.59,
+      "file": "103_computer_data_process.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Satellite beaming raw 37.77N 122.41W coordinates onto grid"
+    },
+    {
+      "time": 324.86,
+      "file": "52_paper_slide.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.45,
+      "reason": "Two transparent coordinate and road map layers sliding together"
+    },
+    {
+      "time": 327.1,
+      "file": "111_button_push_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.25,
+      "reason": "Stickman tapping green SAVE OFFLINE MAP button"
+    },
+    {
+      "time": 330.14,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.16,
+      "reason": "Thumb flipping orange AIRPLANE MODE ON switch"
+    },
+    {
+      "time": 335.5,
+      "file": "105_gps_locator_ping.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "0 BARS paired cleanly with green GPS LOCKED badge"
+    },
+    {
+      "time": 340.845,
+      "file": "94_projector_film.mp3",
+      "tier": "t1",
+      "trim_start": 0.32,
+      "max_dur": 1.15,
+      "reason": "Retro 1970s military radar command room flashback"
+    },
+    {
+      "time": 347.91,
+      "file": "35_electric_spark.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Red SIGNAL BLUR: ON switch zapping golden radio waves"
+    },
+    {
+      "time": 352.64,
+      "file": "09_page_flip.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.39,
+      "reason": "Dramatic calendar flipping crisply to MAY 2000"
+    },
+    {
+      "time": 354.29,
+      "file": "76_light_switch_click.mp3",
+      "tier": "t2",
+      "trim_start": 0.0,
+      "max_dur": 0.16,
+      "reason": "Hand flipping SIGNAL BLUR breaker firmly OFF CLICK!"
+    },
+    {
+      "time": 356.68,
+      "file": "03_ding_eureka.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Blurry red error zone snapping down to PINPOINT checkmark"
+    },
+    {
+      "time": 359.59,
+      "file": "128_chapter_whoosh_clean.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.65,
+      "reason": "Gentle Act VII transition to denim pocket smartphone"
+    },
+    {
+      "time": 361.47,
+      "file": "32_footsteps.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.9,
+      "reason": "Stickman strolling calmly down golden-hour sidewalk"
+    },
+    {
+      "time": 370.34,
+      "file": "104_digital_signal_hum.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.85,
+      "reason": "Glowing cyan-gold orbital circuitry awakening beneath glass"
+    },
+    {
+      "time": 371.78,
+      "file": "109_outer_space_orbit_bed.mp3",
+      "tier": "t3",
+      "trim_start": 0.0,
+      "max_dur": 12.5,
+      "reason": "Subtle -37dBFS cosmic orbital bed across grand finale"
+    },
+    {
+      "time": 376.21,
+      "file": "106_sonar_satellite_ping.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.7,
+      "reason": "Golden starlight radio whispers drifting through night clouds"
+    },
+    {
+      "time": 383.1,
+      "file": "107_microscope_tech_click.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.35,
+      "reason": "Holographic 4-ring geometry puzzle snapping over phone"
+    },
+    {
+      "time": 389.26,
+      "file": "02_whoosh_card.mp3",
+      "tier": "t1",
+      "trim_start": 0.0,
+      "max_dur": 0.55,
+      "reason": "Cinematic zoom back from space onto phone turn arrow"
+    },
+    {
+      "time": 394.23,
+      "file": "100_calm_chime_end.mp3",
+      "tier": "t2_soft",
+      "trim_start": 0.0,
+      "max_dur": 1.35,
+      "reason": "Starry KAIRO SPARK outro card with winking GPS satellite"
+    }
+  ]
+}

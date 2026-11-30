@@ -1,0 +1,795 @@
+1
+00:00:00,000 --> 00:00:00,930
+Is your phone really
+
+2
+00:00:00,940 --> 00:00:02,230
+listening to you?
+
+3
+00:00:02,240 --> 00:00:04,650
+Ever mention something random to a friend,
+
+4
+00:00:04,660 --> 00:00:06,180
+and ten minutes later it pops up
+
+5
+00:00:06,180 --> 00:00:07,670
+in your feed as an ad?
+
+6
+00:00:07,680 --> 00:00:09,500
+Your phone stayed face down on the
+
+7
+00:00:09,500 --> 00:00:10,350
+coffee table—
+
+8
+00:00:10,360 --> 00:00:12,510
+you never searched a single word.
+
+9
+00:00:12,520 --> 00:00:13,700
+You scroll three posts,
+
+10
+00:00:13,700 --> 00:00:15,840
+and there's that exact espresso machine,
+
+11
+00:00:15,840 --> 00:00:17,270
+on sale.
+
+12
+00:00:17,280 --> 00:00:18,950
+Most of us blame the microphone.
+
+13
+00:00:18,960 --> 00:00:20,190
+Turns out, your phone didn't need
+
+14
+00:00:20,200 --> 00:00:21,390
+to hear a word.
+
+15
+00:00:21,390 --> 00:00:23,540
+Start with simple engineering.
+
+16
+00:00:23,540 --> 00:00:25,820
+If major apps were quietly recording and
+
+17
+00:00:25,820 --> 00:00:28,100
+uploading conversations from billions of
+
+18
+00:00:28,100 --> 00:00:28,870
+phones all day,
+
+19
+00:00:28,880 --> 00:00:31,755
+it would be almost impossible to hide.
+
+20
+00:00:31,755 --> 00:00:34,690
+Constant audio recording drains batteries,
+
+21
+00:00:34,700 --> 00:00:37,190
+burns noticeable amounts of mobile data,
+
+22
+00:00:37,200 --> 00:00:39,170
+triggers the microphone indicator dots
+
+23
+00:00:39,180 --> 00:00:41,030
+built into modern phones,
+
+24
+00:00:41,040 --> 00:00:43,100
+and leaves a giant trail for any
+
+25
+00:00:43,100 --> 00:00:44,090
+security researcher
+
+26
+00:00:44,100 --> 00:00:46,055
+watching network traffic.
+
+27
+00:00:46,055 --> 00:00:48,540
+In 2018, computer scientists at
+
+28
+00:00:48,540 --> 00:00:49,470
+Northeastern University
+
+29
+00:00:49,480 --> 00:00:51,650
+decided to check anyway.
+
+30
+00:00:51,650 --> 00:00:53,390
+They built an automated testing system
+
+31
+00:00:53,400 --> 00:00:56,000
+and monitored more than seventeen thousand
+
+32
+00:00:56,000 --> 00:00:57,350
+popular Android apps—
+
+33
+00:00:57,360 --> 00:01:00,220
+including over nine thousand that already
+
+34
+00:01:00,220 --> 00:01:02,150
+had microphone permission—
+
+35
+00:01:02,160 --> 00:01:03,980
+watching every stream of data leaving
+
+36
+00:01:03,980 --> 00:01:04,985
+the phones.
+
+37
+00:01:05,100 --> 00:01:07,280
+They looked specifically for apps secretly
+
+38
+00:01:07,280 --> 00:01:09,410
+recording background conversations
+
+39
+00:01:09,420 --> 00:01:11,915
+and sending audio to advertisers.
+
+40
+00:01:11,915 --> 00:01:12,990
+They found zero—
+
+41
+00:01:13,000 --> 00:01:13,945
+not one.
+
+42
+00:01:13,945 --> 00:01:15,220
+They did catch a handful of apps
+
+43
+00:01:15,220 --> 00:01:16,790
+quietly recording people's screens
+
+44
+00:01:16,800 --> 00:01:17,950
+without telling them,
+
+45
+00:01:17,960 --> 00:01:20,110
+so privacy leaks are very real—
+
+46
+00:01:20,120 --> 00:01:21,820
+just not the microphone wiretap
+
+47
+00:01:21,820 --> 00:01:23,235
+everyone suspects.
+
+48
+00:01:23,235 --> 00:01:25,020
+So if your phone isn't eavesdropping
+
+49
+00:01:25,020 --> 00:01:25,650
+through the mic,
+
+50
+00:01:25,660 --> 00:01:27,360
+how does an ad for your exact
+
+51
+00:01:27,360 --> 00:01:29,780
+conversation land on your screen ten
+
+52
+00:01:29,780 --> 00:01:30,915
+minutes later?
+
+53
+00:01:30,915 --> 00:01:33,130
+Pause and think about how that espresso machine
+
+54
+00:01:33,140 --> 00:01:35,020
+even entered the conversation.
+
+55
+00:01:35,040 --> 00:01:37,420
+Topics rarely drop out of thin air.
+
+56
+00:01:37,420 --> 00:01:38,780
+If your friend brought up a specific
+
+57
+00:01:38,780 --> 00:01:40,210
+model at coffee,
+
+58
+00:01:40,220 --> 00:01:41,720
+there's a good chance they were already
+
+59
+00:01:41,720 --> 00:01:42,590
+looking at it—
+
+60
+00:01:42,600 --> 00:01:44,630
+googling reviews the night before,
+
+61
+00:01:44,640 --> 00:01:46,210
+watching a short clip about it,
+
+62
+00:01:46,220 --> 00:01:47,170
+or leaving it sitting
+
+63
+00:01:47,180 --> 00:01:49,085
+in an online shopping cart.
+
+64
+00:01:49,085 --> 00:01:51,070
+You never searched for it—they did.
+
+65
+00:01:51,070 --> 00:01:52,830
+Now look at the table between you.
+
+66
+00:01:52,840 --> 00:01:54,560
+Both of your phones are connected to
+
+67
+00:01:54,560 --> 00:01:56,470
+the same coffee shop Wi-Fi,
+
+68
+00:01:56,480 --> 00:01:59,705
+sharing the exact same public IP address.
+
+69
+00:01:59,705 --> 00:02:02,240
+Both phones are reporting nearly identical
+
+70
+00:02:02,240 --> 00:02:03,830
+GPS coordinates.
+
+71
+00:02:03,840 --> 00:02:05,540
+And you're probably already linked in
+
+72
+00:02:05,540 --> 00:02:06,250
+app databases
+
+73
+00:02:06,260 --> 00:02:07,910
+through saved contacts,
+
+74
+00:02:07,920 --> 00:02:08,790
+tagged photos,
+
+75
+00:02:08,800 --> 00:02:10,135
+and mutual messages.
+
+76
+00:02:10,135 --> 00:02:12,160
+Ad networks spend billions maintaining
+
+77
+00:02:12,160 --> 00:02:14,150
+massive identity graphs—
+
+78
+00:02:14,160 --> 00:02:16,460
+giant maps linking devices that live in
+
+79
+00:02:16,460 --> 00:02:17,450
+the same home,
+
+80
+00:02:17,460 --> 00:02:18,890
+work in the same office,
+
+81
+00:02:18,900 --> 00:02:20,260
+or sit next to each other for
+
+82
+00:02:20,260 --> 00:02:21,180
+an hour.
+
+83
+00:02:21,180 --> 00:02:23,430
+When one phone shows strong buying interest
+
+84
+00:02:23,440 --> 00:02:26,610
+and spends an afternoon beside a second phone,
+
+85
+00:02:26,620 --> 00:02:29,400
+the algorithm doesn't treat it as a coincidence.
+
+86
+00:02:29,400 --> 00:02:31,420
+It assumes you share tastes or might
+
+87
+00:02:31,420 --> 00:02:33,010
+be shopping for the same thing—
+
+88
+00:02:33,020 --> 00:02:34,880
+so it pushes that product onto your
+
+89
+00:02:34,880 --> 00:02:35,890
+feed too.
+
+90
+00:02:35,890 --> 00:02:37,600
+Your phone didn't hear your friend mention
+
+91
+00:02:37,600 --> 00:02:38,950
+the espresso machine.
+
+92
+00:02:38,960 --> 00:02:40,830
+It just knew who you were sitting with—
+
+93
+00:02:40,840 --> 00:02:42,915
+and what they searched last night.
+
+94
+00:02:42,915 --> 00:02:45,000
+Of course, sometimes you swear neither of
+
+95
+00:02:45,000 --> 00:02:47,030
+you searched for the product at all.
+
+96
+00:02:47,040 --> 00:02:48,760
+That's where the quieter layer of tracking
+
+97
+00:02:48,760 --> 00:02:49,995
+takes over.
+
+98
+00:02:49,995 --> 00:02:52,360
+Almost every major website and shopping app
+
+99
+00:02:52,360 --> 00:02:55,350
+contains tiny invisible pieces of tracking code—
+
+100
+00:02:55,360 --> 00:02:58,445
+often called pixels or embedded trackers.
+
+101
+00:02:58,445 --> 00:03:00,630
+They follow which pages you visit,
+
+102
+00:03:00,640 --> 00:03:01,890
+what you hover over,
+
+103
+00:03:01,900 --> 00:03:03,730
+and what you abandon in a cart,
+
+104
+00:03:03,740 --> 00:03:04,750
+tying your phone and laptop
+
+105
+00:03:04,760 --> 00:03:07,865
+back to one anonymous advertising ID.
+
+106
+00:03:07,865 --> 00:03:09,590
+Even without clicking a single link,
+
+107
+00:03:09,600 --> 00:03:11,390
+apps measure dwell time:
+
+108
+00:03:11,400 --> 00:03:12,840
+how many tenths of a second your
+
+109
+00:03:12,840 --> 00:03:13,850
+thumb slows down
+
+110
+00:03:13,860 --> 00:03:15,820
+as you scroll past a video of
+
+111
+00:03:15,820 --> 00:03:17,715
+someone pouring latte art.
+
+112
+00:03:17,715 --> 00:03:19,810
+You forget you paused for two seconds.
+
+113
+00:03:19,820 --> 00:03:21,605
+The algorithm writes it down.
+
+114
+00:03:21,605 --> 00:03:22,580
+On top of that,
+
+115
+00:03:22,580 --> 00:03:25,290
+offline data brokers legally buy and merge
+
+116
+00:03:25,300 --> 00:03:26,890
+loyalty card records,
+
+117
+00:03:26,900 --> 00:03:28,070
+store receipts,
+
+118
+00:03:28,080 --> 00:03:29,570
+neighborhood buying trends,
+
+119
+00:03:29,580 --> 00:03:31,075
+and seasonal patterns.
+
+120
+00:03:31,075 --> 00:03:33,590
+Put enough of those tiny signals together,
+
+121
+00:03:33,600 --> 00:03:35,100
+and an ad engine doesn't need to
+
+122
+00:03:35,100 --> 00:03:37,190
+wait until you search for something.
+
+123
+00:03:37,190 --> 00:03:38,800
+By comparing you to millions of people
+
+124
+00:03:38,800 --> 00:03:41,770
+with similar ages, cities, routines,
+
+125
+00:03:41,780 --> 00:03:43,110
+and browsing habits,
+
+126
+00:03:43,120 --> 00:03:44,580
+it can predict what you're about to
+
+127
+00:03:44,580 --> 00:03:45,650
+get interested in—
+
+128
+00:03:45,660 --> 00:03:48,170
+sometimes days before you say it out loud.
+
+129
+00:03:48,170 --> 00:03:50,010
+All of that data turns into an ad
+
+130
+00:03:50,020 --> 00:03:51,815
+faster than you can blink.
+
+131
+00:03:51,815 --> 00:03:53,460
+The instant you open an app or
+
+132
+00:03:53,460 --> 00:03:54,510
+load a webpage,
+
+133
+00:03:54,520 --> 00:03:56,980
+a silent automated marketplace kicks off
+
+134
+00:03:56,980 --> 00:03:58,120
+behind the screen.
+
+135
+00:03:58,120 --> 00:04:00,380
+It's called Real-Time Bidding.
+
+136
+00:04:00,380 --> 00:04:02,700
+Before the page even finishes appearing,
+
+137
+00:04:02,700 --> 00:04:04,390
+your advertising profile—
+
+138
+00:04:04,400 --> 00:04:06,380
+your rough location, recent browsing
+
+139
+00:04:06,380 --> 00:04:08,230
+trails, dwell signals,
+
+140
+00:04:08,240 --> 00:04:10,610
+and nearby friend or household clusters—
+
+141
+00:04:10,620 --> 00:04:13,240
+gets broadcast to hundreds of automated ad
+
+142
+00:04:13,240 --> 00:04:14,820
+buyers at once.
+
+143
+00:04:14,840 --> 00:04:17,270
+Each buyer's software checks your profile,
+
+144
+00:04:17,280 --> 00:04:18,940
+calculates what your attention is worth
+
+145
+00:04:18,940 --> 00:04:19,670
+right now,
+
+146
+00:04:19,680 --> 00:04:21,510
+and fires back a bid.
+
+147
+00:04:21,520 --> 00:04:23,150
+The highest bidder wins,
+
+148
+00:04:23,160 --> 00:04:25,315
+and their ad drops into your feed.
+
+149
+00:04:25,315 --> 00:04:26,510
+A human eye blink takes
+
+150
+00:04:26,520 --> 00:04:28,330
+about three hundred milliseconds.
+
+151
+00:04:28,340 --> 00:04:29,690
+That entire global auction—
+
+152
+00:04:29,700 --> 00:04:31,610
+from page tap to winning ad—
+
+153
+00:04:31,620 --> 00:04:34,745
+finishes in under a hundred milliseconds.
+
+154
+00:04:34,745 --> 00:04:36,700
+There's one last piece of the puzzle,
+
+155
+00:04:36,700 --> 00:04:38,810
+and it doesn't live in a server farm.
+
+156
+00:04:38,820 --> 00:04:40,950
+It lives in your own attention.
+
+157
+00:04:40,950 --> 00:04:42,160
+Every week, you scroll past
+
+158
+00:04:42,160 --> 00:04:45,450
+hundreds—sometimes thousands—of targeted ads.
+
+159
+00:04:45,460 --> 00:04:47,110
+You ignore nearly all of them.
+
+160
+00:04:47,120 --> 00:04:49,760
+Your eyes glide right over mattresses,
+
+161
+00:04:49,760 --> 00:04:52,270
+sneakers, kitchen gadgets, and travel bags
+
+162
+00:04:52,280 --> 00:04:54,550
+without storing a single memory.
+
+163
+00:04:54,550 --> 00:04:56,200
+That espresso machine might have already
+
+164
+00:04:56,200 --> 00:04:58,450
+flashed across your screen on Tuesday,
+
+165
+00:04:58,460 --> 00:05:00,220
+completely unnoticed.
+
+166
+00:05:00,220 --> 00:05:01,940
+Then on Friday, your friend mentions
+
+167
+00:05:01,940 --> 00:05:04,170
+espresso machines over coffee.
+
+168
+00:05:04,180 --> 00:05:06,700
+Suddenly, your brain flags that object
+
+169
+00:05:06,700 --> 00:05:08,190
+as relevant.
+
+170
+00:05:08,190 --> 00:05:10,970
+Psychologists call this the frequency illusion:
+
+171
+00:05:10,980 --> 00:05:12,840
+once something enters your awareness,
+
+172
+00:05:12,840 --> 00:05:14,590
+you start spotting it everywhere—
+
+173
+00:05:14,600 --> 00:05:16,680
+even though it was already showing up
+
+174
+00:05:16,680 --> 00:05:18,605
+at the exact same rate.
+
+175
+00:05:18,605 --> 00:05:21,200
+You vividly remember the one uncanny hit
+
+176
+00:05:21,200 --> 00:05:22,910
+that matched your conversation.
+
+177
+00:05:22,920 --> 00:05:24,580
+You completely forget the nine hundred
+
+178
+00:05:24,580 --> 00:05:25,030
+and ninety-nine
+
+179
+00:05:25,040 --> 00:05:27,350
+random ads that missed.
+
+180
+00:05:27,350 --> 00:05:28,580
+So the next time you mention a
+
+181
+00:05:28,580 --> 00:05:29,570
+pair of boots,
+
+182
+00:05:29,580 --> 00:05:30,410
+a hotel,
+
+183
+00:05:30,420 --> 00:05:32,690
+or an espresso machine to a friend—
+
+184
+00:05:32,700 --> 00:05:34,160
+and watch it appear on your screen
+
+185
+00:05:34,160 --> 00:05:35,530
+a few minutes later—
+
+186
+00:05:35,540 --> 00:05:37,560
+you probably don't have a secret wiretap
+
+187
+00:05:37,560 --> 00:05:38,735
+in your pocket.
+
+188
+00:05:38,735 --> 00:05:41,070
+What's happening is both less dramatic
+
+189
+00:05:41,080 --> 00:05:43,070
+and far more revealing.
+
+190
+00:05:43,070 --> 00:05:44,920
+Ad networks don't need to listen to
+
+191
+00:05:44,920 --> 00:05:46,740
+your conversations, because they've already
+
+192
+00:05:46,740 --> 00:05:48,690
+mapped who sits across from you,
+
+193
+00:05:48,700 --> 00:05:49,710
+where you go,
+
+194
+00:05:49,720 --> 00:05:52,090
+what slows your thumb down for two seconds,
+
+195
+00:05:52,100 --> 00:05:53,860
+and what people just like you tend
+
+196
+00:05:53,860 --> 00:05:55,080
+to buy next.
+
+197
+00:05:55,080 --> 00:05:56,470
+They don't have to hear what you say—
+
+198
+00:05:56,480 --> 00:05:58,600
+when your everyday footprints already say
+
+199
+00:05:58,600 --> 00:05:59,590
+it for you.

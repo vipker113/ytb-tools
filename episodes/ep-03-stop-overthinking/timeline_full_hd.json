@@ -1,0 +1,1612 @@
+{
+  "total_duration": 500.75,
+  "act_starts": {
+    "ACT_1": 0.0,
+    "ACT_2": 51.22,
+    "ACT_3": 130.01,
+    "ACT_4": 200.49,
+    "ACT_5": 284.01,
+    "ACT_6": 359.63,
+    "ACT_7": 427.93
+  },
+  "sfx_events": [
+    [
+      0.0,
+      "30_crickets_night.mp3",
+      -23,
+      2.5
+    ],
+    [
+      10.94,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      16.93,
+      "14_swoosh_fast.mp3",
+      -17,
+      0.36
+    ],
+    [
+      24.42,
+      "09_page_flip.mp3",
+      -17,
+      0.4
+    ],
+    [
+      30.33,
+      "26_sigh_exhausted.mp3",
+      -19,
+      1.0
+    ],
+    [
+      35.38,
+      "15_stamp_thud.mp3",
+      -18,
+      0.8
+    ],
+    [
+      51.22,
+      "02_whoosh_card.mp3",
+      -17,
+      0.6
+    ],
+    [
+      66.28,
+      "09_page_flip.mp3",
+      -17,
+      0.4
+    ],
+    [
+      70.52,
+      "01_pop_appear.mp3",
+      -16,
+      0.6
+    ],
+    [
+      76.01,
+      "03_ding_eureka.mp3",
+      -16,
+      1.2
+    ],
+    [
+      81.09,
+      "14_swoosh_fast.mp3",
+      -16,
+      0.36
+    ],
+    [
+      90.82,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      108.88,
+      "03_ding_eureka.mp3",
+      -18,
+      1.0
+    ],
+    [
+      119.96,
+      "07_clock_ticking.mp3",
+      -19,
+      1.6
+    ],
+    [
+      130.01,
+      "02_whoosh_card.mp3",
+      -17,
+      0.6
+    ],
+    [
+      137.78,
+      "09_page_flip.mp3",
+      -17,
+      0.4
+    ],
+    [
+      157.38,
+      "20_chalk_draw.mp3",
+      -20,
+      1.4
+    ],
+    [
+      173.95,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      181.68,
+      "16_correct_chime.mp3",
+      -18,
+      1.0
+    ],
+    [
+      190.44,
+      "32_footsteps.mp3",
+      -20,
+      1.8
+    ],
+    [
+      200.49,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      213.7,
+      "24_coffee_pour.mp3",
+      -20,
+      1.4
+    ],
+    [
+      226.82,
+      "06_cash_register.mp3",
+      -18,
+      1.1
+    ],
+    [
+      232.93,
+      "09_page_flip.mp3",
+      -17,
+      0.4
+    ],
+    [
+      242.06,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      252.59,
+      "39_mystery_chime.mp3",
+      -20,
+      1.4
+    ],
+    [
+      262.66,
+      "16_correct_chime.mp3",
+      -18,
+      1.0
+    ],
+    [
+      266.8,
+      "11_pencil_write.mp3",
+      -19,
+      1.8
+    ],
+    [
+      278.52,
+      "21_book_close.mp3",
+      -18,
+      0.7
+    ],
+    [
+      292.29,
+      "02_whoosh_card.mp3",
+      -17,
+      0.6
+    ],
+    [
+      300.0,
+      "04_stamp_red_x.mp3",
+      -17,
+      0.8
+    ],
+    [
+      304.68,
+      "16_correct_chime.mp3",
+      -18,
+      1.0
+    ],
+    [
+      307.18,
+      "07_clock_ticking.mp3",
+      -19,
+      1.4
+    ],
+    [
+      320.96,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      324.31,
+      "11_pencil_write.mp3",
+      -19,
+      1.4
+    ],
+    [
+      332.28,
+      "03_ding_eureka.mp3",
+      -18,
+      1.0
+    ],
+    [
+      351.42,
+      "16_correct_chime.mp3",
+      -19,
+      1.0
+    ],
+    [
+      359.63,
+      "02_whoosh_card.mp3",
+      -17,
+      0.6
+    ],
+    [
+      365.16,
+      "23_phone_vibrate.mp3",
+      -20,
+      0.9
+    ],
+    [
+      379.77,
+      "34_bass_drop.mp3",
+      -18,
+      1.1
+    ],
+    [
+      385.61,
+      "09_page_flip.mp3",
+      -17,
+      0.4
+    ],
+    [
+      403.18,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      410.26,
+      "26_sigh_exhausted.mp3",
+      -20,
+      1.0
+    ],
+    [
+      422.4,
+      "14_swoosh_fast.mp3",
+      -17,
+      0.36
+    ],
+    [
+      424.6,
+      "16_correct_chime.mp3",
+      -18,
+      1.0
+    ],
+    [
+      427.93,
+      "04_stamp_red_x.mp3",
+      -18,
+      0.8
+    ],
+    [
+      432.84,
+      "16_correct_chime.mp3",
+      -18,
+      1.0
+    ],
+    [
+      436.26,
+      "11_pencil_write.mp3",
+      -19,
+      1.5
+    ],
+    [
+      449.0,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      456.72,
+      "10_keyboard_type.mp3",
+      -20,
+      1.6
+    ],
+    [
+      466.96,
+      "21_book_close.mp3",
+      -18,
+      0.7
+    ],
+    [
+      482.56,
+      "01_pop_appear.mp3",
+      -17,
+      0.6
+    ],
+    [
+      493.66,
+      "21_book_close.mp3",
+      -18,
+      0.7
+    ],
+    [
+      496.58,
+      "39_mystery_chime.mp3",
+      -21,
+      1.8
+    ]
+  ],
+  "frames": [
+    {
+      "act": "ACT_1",
+      "seg": 1,
+      "start": 0.0,
+      "end": 2.823,
+      "sub": "It's two in the morning. The room is quiet,",
+      "spec": "scene:g01_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 1,
+      "start": 2.823,
+      "end": 5.58,
+      "sub": "your phone is face-down on the nightstand,",
+      "spec": "scene:g01_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 1,
+      "start": 5.58,
+      "end": 8.26,
+      "sub": "and tomorrow's alarm is already set.",
+      "spec": "scene:g13_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 1,
+      "start": 8.26,
+      "end": 10.94,
+      "sub": "Nothing is actually wrong right now.",
+      "spec": "scene:g13_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 2,
+      "start": 10.94,
+      "end": 14.34,
+      "sub": "And yet you're wide awake, replaying a slightly awkward comment",
+      "spec": "scene:g01_2.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 2,
+      "start": 14.34,
+      "end": 16.93,
+      "sub": "you made in a meeting four days ago.",
+      "spec": "scene:g01_2.png+closeup:1400,380,1.30"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 3,
+      "start": 16.93,
+      "end": 18.928,
+      "sub": "Or you're rehearsing an argument with",
+      "spec": "scene:g01_3.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 3,
+      "start": 18.928,
+      "end": 20.98,
+      "sub": "someone that hasn't even happened yet,",
+      "spec": "scene:g01_3.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 3,
+      "start": 20.98,
+      "end": 24.42,
+      "sub": "trying out three different replies just in case.",
+      "spec": "scene:g01_3.png+closeup:960,480,1.08"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 4,
+      "start": 24.42,
+      "end": 27.34,
+      "sub": "Most advice tells you to simply let it go,",
+      "spec": "scene:g01_4.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 4,
+      "start": 27.34,
+      "end": 30.33,
+      "sub": "clear your head, or stop thinking about it.",
+      "spec": "scene:g01_4.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 5,
+      "start": 30.33,
+      "end": 32.675,
+      "sub": "Anyone who has stared at the ceiling at",
+      "spec": "scene:g13_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 5,
+      "start": 32.675,
+      "end": 35.38,
+      "sub": "two in the morning knows how well that works.",
+      "spec": "scene:g13_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 5,
+      "start": 35.38,
+      "end": 38.359,
+      "sub": "The harder you tell yourself to drop a thought,",
+      "spec": "scene:g02_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 5,
+      "start": 38.359,
+      "end": 40.45,
+      "sub": "the louder it seems to come back.",
+      "spec": "scene:g02_1.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 6,
+      "start": 40.45,
+      "end": 44.02,
+      "sub": "Overthinking doesn't stick around because you lack discipline.",
+      "spec": "host:01_pose_shrug_question.png"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 6,
+      "start": 44.02,
+      "end": 47.304,
+      "sub": "It sticks around because trying to wrestle a thought",
+      "spec": "scene:g02_1.png+closeup:1120,440,1.22"
+    },
+    {
+      "act": "ACT_1",
+      "seg": 6,
+      "start": 47.304,
+      "end": 51.22,
+      "sub": "out of your head works directly against how attention behaves.",
+      "spec": "scene:g02_1.png+closeup:1120,440,1.22"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 7,
+      "start": 51.22,
+      "end": 55.052,
+      "sub": "Psychologist Daniel Wegner demonstrated this back",
+      "spec": "scene:g02_2.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 7,
+      "start": 55.052,
+      "end": 58.65,
+      "sub": "in 1987 with a surprisingly simple experiment.",
+      "spec": "scene:g02_2.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 8,
+      "start": 58.65,
+      "end": 61.296,
+      "sub": "He brought volunteers into a quiet room and",
+      "spec": "scene:g02_3.png+reveal_left:1080"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 8,
+      "start": 61.296,
+      "end": 63.88,
+      "sub": "asked them to talk out loud about whatever",
+      "spec": "scene:g02_3.png+reveal_left:1080"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 8,
+      "start": 63.88,
+      "end": 66.28,
+      "sub": "came into their heads for five minutes.",
+      "spec": "scene:g02_3.png+reveal_left:1080"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 9,
+      "start": 66.28,
+      "end": 68.097,
+      "sub": "There was only one rule:",
+      "spec": "scene:g02_3.png+reveal_left:1080"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 9,
+      "start": 68.097,
+      "end": 70.52,
+      "sub": "do not think about a white bear.",
+      "spec": "scene:g02_3.png+reveal_left:1080"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 9,
+      "start": 70.52,
+      "end": 73.201,
+      "sub": "If a white bear crossed their mind anyway,",
+      "spec": "scene:g02_3.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 9,
+      "start": 73.201,
+      "end": 76.01,
+      "sub": "they were asked to ring a bell on the table.",
+      "spec": "scene:g02_3.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 10,
+      "start": 76.01,
+      "end": 77.678,
+      "sub": "Even with full effort,",
+      "spec": "scene:g02_4.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 10,
+      "start": 77.678,
+      "end": 81.09,
+      "sub": "people rang the bell about once every minute.",
+      "spec": "scene:g02_4.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 11,
+      "start": 81.09,
+      "end": 83.195,
+      "sub": "Afterward, when Wegner told them they were",
+      "spec": "scene:g03_1.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 11,
+      "start": 83.195,
+      "end": 85.4,
+      "sub": "finally allowed to think about a white bear,",
+      "spec": "scene:g03_1.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 11,
+      "start": 85.4,
+      "end": 88.261,
+      "sub": "they thought about it even more often than volunteers who",
+      "spec": "scene:g03_1.png+closeup:780,540,1.22"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 11,
+      "start": 88.261,
+      "end": 90.82,
+      "sub": "had never been told to avoid it in the first place.",
+      "spec": "scene:g03_1.png+closeup:780,540,1.22"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 12,
+      "start": 90.82,
+      "end": 94.032,
+      "sub": "Wegner noticed that trying to push a thought",
+      "spec": "scene:g03_2.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 12,
+      "start": 94.032,
+      "end": 97.61,
+      "sub": "away creates two habits running at the same time.",
+      "spec": "scene:g03_2.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 13,
+      "start": 97.61,
+      "end": 101.621,
+      "sub": "Part of your mind searches for distractions: your grocery list,",
+      "spec": "scene:g13_2.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 13,
+      "start": 101.621,
+      "end": 104.55,
+      "sub": "tomorrow's weather, a song stuck in your head.",
+      "spec": "scene:g13_2.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 14,
+      "start": 104.55,
+      "end": 107.04,
+      "sub": "Meanwhile, another quieter part keeps checking",
+      "spec": "scene:g03_2.png+closeup:1460,500,1.38"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 14,
+      "start": 107.04,
+      "end": 108.88,
+      "sub": "in to make sure you're succeeding:",
+      "spec": "scene:g03_2.png+closeup:1460,500,1.38"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 14,
+      "start": 108.88,
+      "end": 111.32,
+      "sub": "\"Am I thinking about the white bear right now?\"",
+      "spec": "scene:g03_3.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 15,
+      "start": 111.32,
+      "end": 114.179,
+      "sub": "The problem is obvious once you hear it. Just",
+      "spec": "scene:g03_3.png+closeup:960,500,1.10"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 15,
+      "start": 114.179,
+      "end": 117.165,
+      "sub": "checking to see whether a thought is gone pulls",
+      "spec": "scene:g03_3.png+closeup:960,500,1.10"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 15,
+      "start": 117.165,
+      "end": 119.96,
+      "sub": "that exact thought straight back into focus.",
+      "spec": "scene:g03_3.png+closeup:960,500,1.10"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 16,
+      "start": 119.96,
+      "end": 122.243,
+      "sub": "When you lie in bed telling yourself,",
+      "spec": "scene:g03_4.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 16,
+      "start": 122.243,
+      "end": 124.34,
+      "sub": "\"Stop worrying, just go to sleep,\"",
+      "spec": "scene:g03_4.png"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 16,
+      "start": 124.34,
+      "end": 126.762,
+      "sub": "your mind checks every ten seconds to see",
+      "spec": "scene:g03_4.png+closeup:1160,520,1.25"
+    },
+    {
+      "act": "ACT_2",
+      "seg": 16,
+      "start": 126.762,
+      "end": 130.01,
+      "sub": "if you're still worrying, and keeps resetting the loop.",
+      "spec": "scene:g03_4.png+closeup:1160,520,1.25"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 17,
+      "start": 130.01,
+      "end": 134.775,
+      "sub": "There's another reason overthinking is so hard to walk away from:",
+      "spec": "scene:g04_1.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 17,
+      "start": 134.775,
+      "end": 137.78,
+      "sub": "it disguises itself as being responsible.",
+      "spec": "scene:g04_1.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 18,
+      "start": 137.78,
+      "end": 141.561,
+      "sub": "When you replay a mistake ten times, or map out five",
+      "spec": "scene:g04_2.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 18,
+      "start": 141.561,
+      "end": 146.65,
+      "sub": "worst-case scenarios for next week, it rarely feels like wasting time.",
+      "spec": "scene:g04_2.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 19,
+      "start": 146.65,
+      "end": 149.687,
+      "sub": "It feels like preparing. It feels like if you",
+      "spec": "scene:g04_2.png+closeup:960,480,1.08"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 19,
+      "start": 149.687,
+      "end": 153.331,
+      "sub": "just examine the situation from one more angle, you'll",
+      "spec": "scene:g04_2.png+closeup:960,480,1.08"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 19,
+      "start": 153.331,
+      "end": 157.38,
+      "sub": "finally find an answer that makes the uncertainty disappear.",
+      "spec": "scene:g04_2.png+closeup:960,480,1.08"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 20,
+      "start": 157.38,
+      "end": 164.27,
+      "sub": "Psychologist Susan Nolen-Hoeksema spent decades studying the difference between real problem-solving and rumination,",
+      "spec": "scene:g04_3.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 20,
+      "start": 164.27,
+      "end": 167.24,
+      "sub": "circling the same worries without moving anywhere.",
+      "spec": "scene:g04_3.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 21,
+      "start": 167.24,
+      "end": 169.869,
+      "sub": "In her research, people who spent long",
+      "spec": "scene:g04_4.png+reveal_left:955"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 21,
+      "start": 169.869,
+      "end": 173.95,
+      "sub": "stretches ruminating didn't come up with sharper solutions.",
+      "spec": "scene:g04_4.png+reveal_left:955"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 22,
+      "start": 173.95,
+      "end": 176.433,
+      "sub": "They actually came up with weaker ones, felt",
+      "spec": "scene:g04_4.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 22,
+      "start": 176.433,
+      "end": 179.085,
+      "sub": "less confident carrying them out, and were much",
+      "spec": "scene:g04_4.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 22,
+      "start": 179.085,
+      "end": 181.68,
+      "sub": "more likely to freeze and delay taking action.",
+      "spec": "scene:g04_4.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 23,
+      "start": 181.68,
+      "end": 186.331,
+      "sub": "Real problem-solving has a direction. You name what's wrong,",
+      "spec": "scene:g05_1.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 23,
+      "start": 186.331,
+      "end": 190.44,
+      "sub": "weigh two or three realistic options, and choose one.",
+      "spec": "scene:g05_1.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 24,
+      "start": 190.44,
+      "end": 192.488,
+      "sub": "Overthinking feels busy from the inside,",
+      "spec": "scene:g13_3.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 24,
+      "start": 192.488,
+      "end": 195.1,
+      "sub": "but you're really just pacing around the same room,",
+      "spec": "scene:g13_3.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 24,
+      "start": 195.1,
+      "end": 198.17,
+      "sub": "checking the same locked doors over and over,",
+      "spec": "scene:g05_2.png"
+    },
+    {
+      "act": "ACT_3",
+      "seg": 24,
+      "start": 198.17,
+      "end": 200.49,
+      "sub": "hoping one of them suddenly opens.",
+      "spec": "scene:g05_2.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 25,
+      "start": 200.49,
+      "end": 204.723,
+      "sub": "Sometimes the thoughts keeping you awake aren't even deep fears.",
+      "spec": "scene:g05_3.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 25,
+      "start": 204.723,
+      "end": 206.84,
+      "sub": "They're small unfinished things:",
+      "spec": "scene:g05_3.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 25,
+      "start": 206.84,
+      "end": 210.425,
+      "sub": "an email you haven't answered, a bill you forgot to check,",
+      "spec": "scene:g05_3.png+closeup:960,460,1.22"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 25,
+      "start": 210.425,
+      "end": 213.7,
+      "sub": "a conversation you've been putting off since Tuesday.",
+      "spec": "scene:g05_3.png+closeup:960,460,1.22"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 26,
+      "start": 213.7,
+      "end": 218.314,
+      "sub": "Back in the 1920s, psychologist Bluma Zeigarnik noticed something",
+      "spec": "scene:g05_4.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 26,
+      "start": 218.314,
+      "end": 221.65,
+      "sub": "curious while sitting in a busy cafe in Vienna.",
+      "spec": "scene:g05_4.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 27,
+      "start": 221.65,
+      "end": 226.82,
+      "sub": "Waiters could remember long, complicated unpaid orders without writing them down.",
+      "spec": "scene:g06_1.png+reveal_left:940"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 27,
+      "start": 226.82,
+      "end": 229.493,
+      "sub": "Yet the moment the customer paid the bill,",
+      "spec": "scene:g06_1.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 27,
+      "start": 229.493,
+      "end": 232.93,
+      "sub": "those exact details vanished from the waiter's memory.",
+      "spec": "scene:g06_1.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 28,
+      "start": 232.93,
+      "end": 236.529,
+      "sub": "Follow-up lab tests found the same pattern everywhere:",
+      "spec": "scene:g06_2.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 28,
+      "start": 236.529,
+      "end": 242.06,
+      "sub": "unfinished tasks stay active in our working memory much longer than completed ones.",
+      "spec": "scene:g06_2.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 29,
+      "start": 242.06,
+      "end": 244.977,
+      "sub": "When your mind brings up an awkward email at midnight,",
+      "spec": "scene:g06_3.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 29,
+      "start": 244.977,
+      "end": 247.3,
+      "sub": "it isn't necessarily trying to torment you.",
+      "spec": "scene:g06_3.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 29,
+      "start": 247.3,
+      "end": 249.795,
+      "sub": "It's keeping an open reminder on the table because",
+      "spec": "scene:g06_3.png+closeup:940,520,1.22"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 29,
+      "start": 249.795,
+      "end": 252.59,
+      "sub": "it doesn't trust that you'll remember it in the morning.",
+      "spec": "scene:g06_3.png+closeup:940,520,1.22"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 30,
+      "start": 252.59,
+      "end": 257.917,
+      "sub": "In 2011, researchers E.J. Masicampo and Roy Baumeister tested whether you",
+      "spec": "scene:g06_4.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 30,
+      "start": 257.917,
+      "end": 262.66,
+      "sub": "actually have to finish a task to quiet those constant reminders.",
+      "spec": "scene:g06_4.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 31,
+      "start": 262.66,
+      "end": 266.8,
+      "sub": "What they found was reassuring. You don't have to finish it.",
+      "spec": "host:04_pose_eureka_point_up.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 32,
+      "start": 266.8,
+      "end": 269.651,
+      "sub": "Simply writing down a specific, concrete plan,",
+      "spec": "scene:g07_1.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 32,
+      "start": 269.651,
+      "end": 273.06,
+      "sub": "when you'll handle it and what the first small step is,",
+      "spec": "scene:g07_1.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 32,
+      "start": 273.06,
+      "end": 276.045,
+      "sub": "quieted the mental interference almost as",
+      "spec": "scene:g07_1.png+closeup:960,480,1.22"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 32,
+      "start": 276.045,
+      "end": 278.52,
+      "sub": "much as finishing the task itself.",
+      "spec": "scene:g07_1.png+closeup:960,480,1.22"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 33,
+      "start": 278.52,
+      "end": 281.379,
+      "sub": "Once it lives on paper with a clear time attached,",
+      "spec": "scene:g07_2.png"
+    },
+    {
+      "act": "ACT_4",
+      "seg": 33,
+      "start": 281.379,
+      "end": 284.01,
+      "sub": "your memory stops tapping you on the shoulder.",
+      "spec": "scene:g07_2.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 34,
+      "start": 284.01,
+      "end": 286.81,
+      "sub": "So if pushing thoughts away makes them rebound,",
+      "spec": "host:06_pose_thinking_lookup.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 34,
+      "start": 286.81,
+      "end": 289.61,
+      "sub": "and trying to figure everything out at midnight",
+      "spec": "host:06_pose_thinking_lookup.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 34,
+      "start": 289.61,
+      "end": 292.29,
+      "sub": "leads nowhere, what actually calms the noise?",
+      "spec": "host:06_pose_thinking_lookup.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 35,
+      "start": 292.29,
+      "end": 295.549,
+      "sub": "One of the most effective tools came from",
+      "spec": "scene:g07_3.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 35,
+      "start": 295.549,
+      "end": 300.0,
+      "sub": "psychologist Thomas Borkovec at Penn State back in 1983.",
+      "spec": "scene:g07_3.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 36,
+      "start": 300.0,
+      "end": 303.081,
+      "sub": "Instead of asking chronic worriers to stop worrying,",
+      "spec": "scene:g07_4.png+reveal_left:950"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 36,
+      "start": 303.081,
+      "end": 304.68,
+      "sub": "which almost always failed,",
+      "spec": "scene:g07_4.png+reveal_left:950"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 36,
+      "start": 304.68,
+      "end": 307.18,
+      "sub": "he asked them to postpone it.",
+      "spec": "scene:g07_4.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 37,
+      "start": 307.18,
+      "end": 311.582,
+      "sub": "Participants chose one ordinary thirty-minute window each day,",
+      "spec": "scene:g08_1.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 37,
+      "start": 311.582,
+      "end": 316.48,
+      "sub": "say five-thirty in the afternoon, sitting in the same specific chair.",
+      "spec": "scene:g08_1.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 38,
+      "start": 316.48,
+      "end": 318.807,
+      "sub": "Whenever a worry interrupted them at ten",
+      "spec": "clock:10|10:00 AM|MORNING WORK"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 38,
+      "start": 318.807,
+      "end": 320.96,
+      "sub": "in the morning or right before sleep,",
+      "spec": "clock:10|10:00 AM|MORNING WORK"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 38,
+      "start": 320.96,
+      "end": 324.31,
+      "sub": "they didn't argue with it or try to erase it.",
+      "spec": "scene:g08_2.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 39,
+      "start": 324.31,
+      "end": 326.439,
+      "sub": "They wrote three or four words on a",
+      "spec": "scene:g08_2.png+closeup:960,470,1.08"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 39,
+      "start": 326.439,
+      "end": 329.42,
+      "sub": "notepad, told themselves, \"I'll deal with this at",
+      "spec": "scene:g08_2.png+closeup:960,470,1.08"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 39,
+      "start": 329.42,
+      "end": 332.28,
+      "sub": "five-thirty,\" and went right back to their day.",
+      "spec": "scene:g08_2.png+closeup:960,470,1.08"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 40,
+      "start": 332.28,
+      "end": 336.7,
+      "sub": "When five-thirty actually rolled around, something interesting happened.",
+      "spec": "clock:5|5:30 PM|WORRY WINDOW|30"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 40,
+      "start": 336.7,
+      "end": 338.851,
+      "sub": "Half of the worries that felt urgent at",
+      "spec": "scene:g08_3.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 40,
+      "start": 338.851,
+      "end": 341.277,
+      "sub": "eleven in the morning had already lost their",
+      "spec": "scene:g08_3.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 40,
+      "start": 341.277,
+      "end": 344.2,
+      "sub": "grip. They barely seemed worth talking about anymore.",
+      "spec": "scene:g08_3.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 41,
+      "start": 344.2,
+      "end": 348.114,
+      "sub": "And the few issues that genuinely mattered were far easier",
+      "spec": "scene:g08_3.png+closeup:860,480,1.22"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 41,
+      "start": 348.114,
+      "end": 351.42,
+      "sub": "to look at calmly in daylight with a pen in hand.",
+      "spec": "scene:g08_3.png+closeup:860,480,1.22"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 42,
+      "start": 351.42,
+      "end": 355.865,
+      "sub": "Scheduling worry sounds counterintuitive at first, yet giving it a small",
+      "spec": "scene:g08_4.png"
+    },
+    {
+      "act": "ACT_5",
+      "seg": 42,
+      "start": 355.865,
+      "end": 359.63,
+      "sub": "container keeps it from spilling across the rest of your day.",
+      "spec": "scene:g08_4.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 43,
+      "start": 359.63,
+      "end": 362.472,
+      "sub": "Another quiet reason we spiral is how",
+      "spec": "scene:g09_1.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 43,
+      "start": 362.472,
+      "end": 365.16,
+      "sub": "close we stand to our own thoughts.",
+      "spec": "scene:g09_1.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 44,
+      "start": 365.16,
+      "end": 368.096,
+      "sub": "Think about how steady and clear you sound when a",
+      "spec": "scene:g09_2.png+reveal_left:960"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 44,
+      "start": 368.096,
+      "end": 371.99,
+      "sub": "close friend calls you stressed about an awkward mistake at work.",
+      "spec": "scene:g09_2.png+reveal_left:960"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 45,
+      "start": 371.99,
+      "end": 375.401,
+      "sub": "Within two minutes, you can see the whole picture: \"Yeah,",
+      "spec": "scene:g09_2.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 45,
+      "start": 375.401,
+      "end": 379.77,
+      "sub": "that's uncomfortable today, but nobody's going to care a month from now.\"",
+      "spec": "scene:g09_2.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 46,
+      "start": 379.77,
+      "end": 383.479,
+      "sub": "Yet when the exact same mistake happens to you,",
+      "spec": "scene:g09_3.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 46,
+      "start": 383.479,
+      "end": 385.61,
+      "sub": "it feels ten times heavier.",
+      "spec": "scene:g09_3.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 47,
+      "start": 385.61,
+      "end": 389.906,
+      "sub": "Psychologist Ethan Kross at the University of Michigan studied",
+      "spec": "scene:g09_4.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 47,
+      "start": 389.906,
+      "end": 394.48,
+      "sub": "a remarkably simple shift that recreates that outside perspective.",
+      "spec": "scene:g09_4.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 48,
+      "start": 394.48,
+      "end": 397.42,
+      "sub": "In a set of 2014 studies, people facing stressful",
+      "spec": "scene:g10_1.png+reveal_left:925"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 48,
+      "start": 397.42,
+      "end": 400.42,
+      "sub": "situations were asked to reflect on them either in",
+      "spec": "scene:g10_1.png+reveal_left:925"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 48,
+      "start": 400.42,
+      "end": 403.18,
+      "sub": "the first person, \"Why am I messing this up?\",",
+      "spec": "scene:g10_1.png+reveal_left:925"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 48,
+      "start": 403.18,
+      "end": 406.874,
+      "sub": "or by stepping back and using \"you\" or their own first name:",
+      "spec": "scene:g10_1.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 48,
+      "start": 406.874,
+      "end": 410.26,
+      "sub": "\"Okay, what's the calmest next move you can make here?\"",
+      "spec": "scene:g10_1.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 49,
+      "start": 410.26,
+      "end": 414.132,
+      "sub": "That tiny shift in phrasing measurably reduced emotional",
+      "spec": "scene:g10_2.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 49,
+      "start": 414.132,
+      "end": 418.28,
+      "sub": "strain and helped people reason more clearly under pressure.",
+      "spec": "scene:g10_2.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 50,
+      "start": 418.28,
+      "end": 420.244,
+      "sub": "Talking to yourself the way you'd talk to",
+      "spec": "scene:g13_4.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 50,
+      "start": 420.244,
+      "end": 422.4,
+      "sub": "a friend doesn't magically erase a hard week.",
+      "spec": "scene:g13_4.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 50,
+      "start": 422.4,
+      "end": 424.6,
+      "sub": "It just pulls the problem back a few feet",
+      "spec": "scene:g10_3.png"
+    },
+    {
+      "act": "ACT_6",
+      "seg": 50,
+      "start": 424.6,
+      "end": 427.93,
+      "sub": "so it stops filling your entire windshield.",
+      "spec": "scene:g10_4.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 51,
+      "start": 427.93,
+      "end": 429.486,
+      "sub": "If you put all of this together,",
+      "spec": "scene:g11_1.png+reveal_left:950"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 51,
+      "start": 429.486,
+      "end": 432.84,
+      "sub": "getting out of overthinking stops looking like a battle for willpower",
+      "spec": "scene:g11_1.png+reveal_left:950"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 51,
+      "start": 432.84,
+      "end": 436.26,
+      "sub": "and starts looking like a simple routine.",
+      "spec": "scene:g11_1.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 52,
+      "start": 436.26,
+      "end": 439.82,
+      "sub": "First, get the loop out of your head and onto paper.",
+      "spec": "scene:g11_2.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 52,
+      "start": 439.82,
+      "end": 442.678,
+      "sub": "Write down the exact thing circling in your mind and",
+      "spec": "scene:g11_2.png+closeup:960,500,1.20"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 52,
+      "start": 442.678,
+      "end": 446.031,
+      "sub": "the smallest concrete step you'll take tomorrow, even if it's",
+      "spec": "scene:g11_2.png+closeup:960,500,1.20"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 52,
+      "start": 446.031,
+      "end": 449.0,
+      "sub": "just sending one brief message at nine in the morning.",
+      "spec": "scene:g11_2.png+closeup:960,500,1.20"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 53,
+      "start": 449.0,
+      "end": 453.074,
+      "sub": "Second, ask yourself one plain question: \"Is there a real",
+      "spec": "scene:g11_3.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 53,
+      "start": 453.074,
+      "end": 456.72,
+      "sub": "action I can take on this in the next ten minutes?\"",
+      "spec": "scene:g11_3.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 54,
+      "start": 456.72,
+      "end": 460.075,
+      "sub": "If the answer is yes, do the smallest, messiest version of",
+      "spec": "scene:g11_4.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 54,
+      "start": 460.075,
+      "end": 463.835,
+      "sub": "it right away. Writing one rough sentence breaks the spell faster",
+      "spec": "scene:g11_4.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 54,
+      "start": 463.835,
+      "end": 466.96,
+      "sub": "than an hour of rehearsing a perfect one in your head.",
+      "spec": "scene:g11_4.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 55,
+      "start": 466.96,
+      "end": 469.761,
+      "sub": "If the answer is no, add three words to",
+      "spec": "scene:g12_1.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 55,
+      "start": 469.761,
+      "end": 473.64,
+      "sub": "your worry list for tomorrow's window and let it wait.",
+      "spec": "scene:g12_1.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 56,
+      "start": 473.64,
+      "end": 476.297,
+      "sub": "You don't need a completely silent mind to",
+      "spec": "scene:g12_2.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 56,
+      "start": 476.297,
+      "end": 479.081,
+      "sub": "live calmly or make good choices. People who",
+      "spec": "scene:g12_2.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 56,
+      "start": 479.081,
+      "end": 482.56,
+      "sub": "don't overthink aren't walking around with empty heads.",
+      "spec": "scene:g12_2.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 56,
+      "start": 482.56,
+      "end": 485.394,
+      "sub": "They just stop treating every passing thought",
+      "spec": "scene:g12_3.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 56,
+      "start": 485.394,
+      "end": 488.48,
+      "sub": "like an emergency that demands an answer tonight.",
+      "spec": "scene:g12_3.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 57,
+      "start": 488.48,
+      "end": 490.498,
+      "sub": "Often, the quickest way out of",
+      "spec": "host:05_pose_sitting_peaceful.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 57,
+      "start": 490.498,
+      "end": 493.66,
+      "sub": "overthinking isn't finding the perfect thought.",
+      "spec": "host:05_pose_sitting_peaceful.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 58,
+      "start": 493.66,
+      "end": 496.58,
+      "sub": "It's closing the notebook, turning off the lamp,",
+      "spec": "scene:g12_4.png"
+    },
+    {
+      "act": "ACT_7",
+      "seg": 58,
+      "start": 496.58,
+      "end": 500.75,
+      "sub": "and letting an unfinished question wait until morning.",
+      "spec": "scene:g12_4.png+closeup:960,520,1.16"
+    }
+  ]
+}

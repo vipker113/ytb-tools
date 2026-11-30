@@ -1,0 +1,24 @@
+# Gấu Kairo test 16:9 — meme SFX pass v2
+# file | start | gain dB | max length
+# 0-3s: goofy squeaky footsteps (one squeak per footfall)
+mixkit/mk_squeaky_toy_hits.mp3|0.30|-11|0.28
+mixkit/mk_squeaky_toy_hits.mp3|0.90|-11|0.28
+mixkit/mk_squeaky_toy_hits.mp3|1.50|-11|0.28
+mixkit/mk_squeaky_toy_hits.mp3|2.10|-11|0.28
+mixkit/mk_squeaky_toy_hits.mp3|2.70|-11|0.28
+# 3.4s wave
+mixkit/mk_boing_hit.mp3|3.40|-16|0.6
+# 7.0s thinking
+mixkit/mk_toy_whistle.mp3|7.00|-11|1.1
+# 8.6s idea punch-in: vine boom + dizzy sparkle
+56_vine_boom.mp3|8.62|-13|1.2
+mixkit/mk_dazzle_hit_birds.mp3|8.90|-20|1.0
+# 10.0s shock: scratch then fail tone
+05_record_scratch.mp3|10.00|-3|0.6
+mixkit/mk_fail_low_tone.mp3|10.35|-9|1.0
+# 11.6s smug orbit: slide + "yeah boy"
+mixkit/mk_game_slide.mp3|11.60|-6|0.5
+yeah-boy.mp3|11.95|9|1.6
+# 13.4s laugh ending: ba-dum-tss + sitcom laugh
+mixkit/mk_drum_joke_accent.mp3|13.40|-10|1.6
+mixkit/mk_crowd_laugh.mp3|13.55|-2|1.45

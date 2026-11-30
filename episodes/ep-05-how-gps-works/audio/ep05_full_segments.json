@@ -1,0 +1,341 @@
+{
+  "duration": 391.9,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.02,
+      "end": 2.915,
+      "pause": 0.18,
+      "text": "Your phone knows exactly where you are."
+    },
+    {
+      "id": 2,
+      "start": 3.095,
+      "end": 6.475,
+      "pause": 0.22,
+      "text": "Even in the middle of the ocean. Even with airplane mode on."
+    },
+    {
+      "id": 3,
+      "start": 6.695,
+      "end": 8.0,
+      "pause": 0.2,
+      "text": "But here's the strange part."
+    },
+    {
+      "id": 4,
+      "start": 8.2,
+      "end": 13.8,
+      "pause": 0.2,
+      "text": "Those satellites orbiting thousands of miles above you? They have absolutely no idea you exist."
+    },
+    {
+      "id": 5,
+      "start": 14.0,
+      "end": 15.905,
+      "pause": 0.2,
+      "text": "Your phone never sends them a signal."
+    },
+    {
+      "id": 6,
+      "start": 16.105,
+      "end": 26.48,
+      "pause": 0.18,
+      "text": "Instead, it listens to invisible radio broadcasts, measures time with extraordinary precision, and uses a theory Einstein published over a century ago."
+    },
+    {
+      "id": 7,
+      "start": 26.66,
+      "end": 30.585,
+      "pause": 0.3,
+      "text": "And without that theory, GPS would become useless within days."
+    },
+    {
+      "id": 8,
+      "start": 30.885,
+      "end": 37.035,
+      "pause": 0.18,
+      "text": "Twelve thousand five hundred miles above your head, about thirty-one GPS satellites are circling the Earth twice a day."
+    },
+    {
+      "id": 9,
+      "start": 37.215,
+      "end": 49.18,
+      "pause": 0.2,
+      "text": "They're spaced out in tilted rings so that wherever you stand\u2014a busy downtown street, a remote mountain trail, or the middle of the Pacific\u2014at least four of them are always in view above the horizon."
+    },
+    {
+      "id": 10,
+      "start": 49.38,
+      "end": 59.625,
+      "pause": 0.18,
+      "text": "Every fraction of a second, each satellite broadcasts one simple message in every direction: Here is where I am in space, and here is the exact time I sent this."
+    },
+    {
+      "id": 11,
+      "start": 59.805,
+      "end": 64.155,
+      "pause": 0.18,
+      "text": "That's all it does. It works just like an old FM radio station."
+    },
+    {
+      "id": 12,
+      "start": 64.335,
+      "end": 71.645,
+      "pause": 0.18,
+      "text": "A million cars can listen to the same radio tower at once without the tower knowing a single driver is tuned in."
+    },
+    {
+      "id": 13,
+      "start": 71.825,
+      "end": 82.745,
+      "pause": 0.3,
+      "text": "Because GPS is strictly one-way, billions of phones can use it at the exact same moment\u2014without overloading anything, and without needing Wi-Fi or a cell tower."
+    },
+    {
+      "id": 14,
+      "start": 83.045,
+      "end": 91.47,
+      "pause": 0.18,
+      "text": "Turning those quiet timestamps into a blue dot on your screen comes down to one simple fact: radio waves travel at the speed of light."
+    },
+    {
+      "id": 15,
+      "start": 91.65,
+      "end": 97.965,
+      "pause": 0.16,
+      "text": "When a signal from Satellite One hits your phone, your phone checks how long the message spent traveling through space."
+    },
+    {
+      "id": 16,
+      "start": 98.125,
+      "end": 104.73,
+      "pause": 0.18,
+      "text": "Travel time multiplied by the speed of light gives you one thing\u2014your exact distance from that satellite."
+    },
+    {
+      "id": 17,
+      "start": 104.91,
+      "end": 112.295,
+      "pause": 0.18,
+      "text": "On a map, one distance doesn't pinpoint you. It just draws a giant ring of every possible spot you could be standing."
+    },
+    {
+      "id": 18,
+      "start": 112.475,
+      "end": 120.295,
+      "pause": 0.18,
+      "text": "So your phone listens to Satellite Two. Now two rings overlap, narrowing your location down to just two possible spots on Earth."
+    },
+    {
+      "id": 19,
+      "start": 120.475,
+      "end": 125.04,
+      "pause": 0.2,
+      "text": "Add Satellite Three, and only one spot matches all three rings at once."
+    },
+    {
+      "id": 20,
+      "start": 125.24,
+      "end": 131.415,
+      "pause": 0.18,
+      "text": "Clean, simple geometry. On paper, three satellites should be enough to find anyone on the planet."
+    },
+    {
+      "id": 21,
+      "start": 131.595,
+      "end": 136.075,
+      "pause": 0.3,
+      "text": "In real life, three satellites would drop your blue dot in the wrong state."
+    },
+    {
+      "id": 22,
+      "start": 136.375,
+      "end": 143.64,
+      "pause": 0.18,
+      "text": "Here's why: light moves absurdly fast. Which means one tiny timing error becomes a massive location error."
+    },
+    {
+      "id": 23,
+      "start": 143.82,
+      "end": 151.15,
+      "pause": 0.16,
+      "text": "If your phone's clock is off by just a single thousandth of a second, your distance calculation misses the mark by nearly two hundred miles."
+    },
+    {
+      "id": 24,
+      "start": 151.31,
+      "end": 155.58,
+      "pause": 0.2,
+      "text": "You'd open your map in New York and watch your blue dot show up near Boston."
+    },
+    {
+      "id": 25,
+      "start": 155.78,
+      "end": 166.33,
+      "pause": 0.18,
+      "text": "GPS satellites solve this by carrying atomic clocks on board\u2014instruments worth hundreds of thousands of dollars that stay accurate down to a few billionths of a second."
+    },
+    {
+      "id": 26,
+      "start": 166.51,
+      "end": 171.93,
+      "pause": 0.2,
+      "text": "Your phone? It has a cheap quartz clock that costs less than a dollar and drifts every single day."
+    },
+    {
+      "id": 27,
+      "start": 172.13,
+      "end": 174.41,
+      "pause": 0.2,
+      "text": "So engineers added a fourth satellite."
+    },
+    {
+      "id": 28,
+      "start": 174.61,
+      "end": 186.22,
+      "pause": 0.18,
+      "text": "With four satellites instead of three, your phone compares all four distance rings at once. If its own cheap clock is slightly off, the four rings won't quite meet\u2014there'll be an awkward gap right in the middle."
+    },
+    {
+      "id": 29,
+      "start": 186.4,
+      "end": 193.16,
+      "pause": 0.18,
+      "text": "So your phone nudges its own clock forward or backward until all four rings snap cleanly onto one single point."
+    },
+    {
+      "id": 30,
+      "start": 193.34,
+      "end": 198.89,
+      "pause": 0.3,
+      "text": "Without ever carrying an atomic clock, your phone borrows atomic accuracy straight from space."
+    },
+    {
+      "id": 31,
+      "start": 199.19,
+      "end": 207.09,
+      "pause": 0.18,
+      "text": "At this point, you've got four satellites, pinpoint geometry, and atomic clocks synced across the sky. It should work flawlessly."
+    },
+    {
+      "id": 32,
+      "start": 207.27,
+      "end": 212.495,
+      "pause": 0.2,
+      "text": "Except time itself doesn't tick at the same speed in orbit as it does down here on the ground."
+    },
+    {
+      "id": 33,
+      "start": 212.695,
+      "end": 217.55,
+      "pause": 0.18,
+      "text": "More than a hundred years ago, Albert Einstein proved two strange things about time."
+    },
+    {
+      "id": 34,
+      "start": 217.73,
+      "end": 231.325,
+      "pause": 0.18,
+      "text": "First, moving fast slows time down. GPS satellites whip around Earth at nearly nine thousand miles an hour, and that sheer speed makes their onboard clocks tick slightly slower than clocks sitting still on your kitchen counter."
+    },
+    {
+      "id": 35,
+      "start": 231.505,
+      "end": 244.63,
+      "pause": 0.18,
+      "text": "Second, gravity slows time down too\u2014the closer you are to a massive planet, the slower your clock runs. Because GPS satellites sit twelve thousand miles up in much weaker gravity, their clocks actually tick faster than ours."
+    },
+    {
+      "id": 36,
+      "start": 244.81,
+      "end": 253.295,
+      "pause": 0.18,
+      "text": "So you end up with a cosmic tug-of-war. Speed pulls satellite time slightly backward. Weaker gravity pushes it much further forward."
+    },
+    {
+      "id": 37,
+      "start": 253.475,
+      "end": 262.825,
+      "pause": 0.2,
+      "text": "When you add both effects together, every GPS satellite clock naturally runs ahead of Earth clocks by about thirty-eight millionths of a second every single day."
+    },
+    {
+      "id": 38,
+      "start": 263.025,
+      "end": 272.205,
+      "pause": 0.18,
+      "text": "Thirty-eight millionths of a second sounds completely harmless. Remember the rule, though: one tiny timing error becomes a massive location error."
+    },
+    {
+      "id": 39,
+      "start": 272.385,
+      "end": 288.755,
+      "pause": 0.2,
+      "text": "Left uncorrected, that tiny daily gap would push your GPS location off by six to seven miles every single day. Day one, you're across town. By day five, your map thinks you're thirty miles off the highway. Within a week, the entire system would be unusable."
+    },
+    {
+      "id": 40,
+      "start": 288.955,
+      "end": 304.56,
+      "pause": 0.3,
+      "text": "So before a GPS satellite ever leaves the launchpad, engineers deliberately tune its atomic clock to tick slightly too slow on Earth. The moment it settles into orbit, Einstein's gravity shift speeds it right back up to match clocks on the ground."
+    },
+    {
+      "id": 41,
+      "start": 304.86,
+      "end": 313.11,
+      "pause": 0.18,
+      "text": "One everyday question still throws people off: if GPS doesn't need the internet, why does your map screen turn blank the moment you lose cell service?"
+    },
+    {
+      "id": 42,
+      "start": 313.29,
+      "end": 326.47,
+      "pause": 0.18,
+      "text": "Because GPS only hands your phone raw coordinates\u2014latitude, longitude, and elevation straight from space. The roads, street names, and live traffic are separate map files downloaded through your data plan."
+    },
+    {
+      "id": 43,
+      "start": 326.65,
+      "end": 337.07,
+      "pause": 0.2,
+      "text": "If you save an offline map before a hike or a flight, flip on airplane mode, and open the app, that little blue dot will still glide down every road without a single bar of signal."
+    },
+    {
+      "id": 44,
+      "start": 337.27,
+      "end": 352.38,
+      "pause": 0.16,
+      "text": "And it's free for the exact same reason FM radio is free. The U.S. military built the constellation starting in the seventies and originally scrambled the public signal on purpose so civilian receivers could only get within a football field."
+    },
+    {
+      "id": 45,
+      "start": 352.54,
+      "end": 359.27,
+      "pause": 0.3,
+      "text": "In May of 2000, they turned that blur off permanently, opening pinpoint accuracy to the whole world."
+    },
+    {
+      "id": 46,
+      "start": 359.57,
+      "end": 363.23,
+      "pause": 0.2,
+      "text": "Now think about that ordinary slab of glass sitting in your pocket right now."
+    },
+    {
+      "id": 47,
+      "start": 363.43,
+      "end": 372.895,
+      "pause": 0.18,
+      "text": "The next time you pull it out in a strange city, or glance down at that quiet blue dot while turning onto a side street, remember what's actually happening behind the screen."
+    },
+    {
+      "id": 48,
+      "start": 373.075,
+      "end": 391.62,
+      "pause": 0.28,
+      "text": "Your phone isn't asking anyone where you are. It's silently catching faint whispers of light from thirty-one falling atomic clocks twelve thousand miles overhead, solving a four-way geometry puzzle in real time, and correcting for the warping of space and time itself\u2014all just so you don't miss your left turn."
+    }
+  ]
+}

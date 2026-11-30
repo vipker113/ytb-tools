@@ -21,8 +21,8 @@ os.environ["PYTORCH_ENABLE_MPS_FALLBACK"] = "1"
 
 EP_DIR = "/Applications/code/science-knowledge/ytb-tools/episodes/pilot-01-why-5-days"
 REF_SRC_MP3 = os.path.join(EP_DIR, "audio/voice_master_14lufs.mp3")
-REF_CLIP_WAV = os.path.join(EP_DIR, "audio/ref_kairo_voice_12s.wav")
-SAMPLES_DIR = os.path.join(EP_DIR, "audio/chatterbox_samples")
+REF_CLIP_WAV = "/Applications/code/science-knowledge/ytb-tools/public/kairo-stickman/voice/ref_kairo_voice_12s.wav"
+SAMPLES_DIR = "/Applications/code/science-knowledge/ytb-tools/public/kairo-stickman/voice/samples"
 os.makedirs(SAMPLES_DIR, exist_ok=True)
 
 
@@ -75,10 +75,109 @@ def clean_text_for_chatterbox(text):
     return t
 
 
-def synthesize_chunks(model, chunks, out_mp3, audio_prompt_path=None, exaggeration=0.65, cfg_weight=0.40):
+def trim_chunk_edges(wav_np, sr, thresh_db=-40.0, pad_lead=0.025, pad_trail=0.055):
+    """Trim Chatterbox's hidden 0.55-0.70s trailing silence (and leading dead air) without clipping soft consonants."""
+    if len(wav_np) < int(sr * 0.1):
+        return wav_np
+    win = max(1, int(sr * 0.010))
+    hop = max(1, int(sr * 0.005))
+    peak = float(np.max(np.abs(wav_np))) + 1e-9
+    abs_thresh = max(peak * (10.0 ** (thresh_db / 20.0)), 10.0 ** (-44.0 / 20.0))
+    rms = np.array([
+        float(np.sqrt(np.mean(wav_np[i:i + win] ** 2)))
+        for i in range(0, max(1, len(wav_np) - win + 1), hop)
+    ])
+    active = np.where(rms >= abs_thresh)[0]
+    if len(active) == 0:
+        return wav_np
+    s_idx = max(0, int(active[0] * hop - sr * pad_lead))
+    e_idx = min(len(wav_np), int(active[-1] * hop + win + sr * pad_trail))
+    trimmed = wav_np[s_idx:e_idx].copy()
+    # Micro 10ms fade-in / 15ms fade-out so joins are click-free
+    fi = min(int(sr * 0.010), len(trimmed) // 4)
+    fo = min(int(sr * 0.015), len(trimmed) // 4)
+    if fi > 1:
+        trimmed[:fi] *= np.linspace(0.0, 1.0, fi, dtype=np.float32)
+    if fo > 1:
+        trimmed[-fo:] *= np.linspace(1.0, 0.0, fo, dtype=np.float32)
+    return trimmed
+
+
+def compress_long_silences(wav_np, sr, thresh_db=-38.0, trigger_sec=0.26, target_sec=0.18, lead_sec=0.03, trail_sec=0.20):
+    """Compress any internal/inter-sentence dead-air pauses > trigger_sec down to crisp target_sec (zero clicks)."""
+    win = max(1, int(sr * 0.010))
+    hop = max(1, int(sr * 0.005))
+    peak = float(np.max(np.abs(wav_np))) + 1e-9
+    abs_thresh = max(peak * (10.0 ** (thresh_db / 20.0)), 10.0 ** (-42.0 / 20.0))
+    n_frames = max(1, (len(wav_np) - win) // hop + 1)
+    silent = np.array([
+        float(np.sqrt(np.mean(wav_np[i * hop:i * hop + win] ** 2))) < abs_thresh
+        for i in range(n_frames)
+    ], dtype=bool)
+
+    # Find contiguous silent spans in samples
+    spans = []
+    in_s = False
+    st = 0
+    for i, flag in enumerate(silent):
+        if flag and not in_s:
+            in_s, st = True, i * hop
+        elif not flag and in_s:
+            in_s = False
+            spans.append((st, i * hop + win))
+    if in_s:
+        spans.append((st, len(wav_np)))
+
+    out_parts = []
+    pos = 0
+    xf = int(sr * 0.012)
+    for idx, (s0, s1) in enumerate(spans):
+        dur_s = (s1 - s0) / sr
+        is_lead = (s0 == 0)
+        is_trail = (s1 >= len(wav_np) - win)
+        if is_lead:
+            keep = int(sr * lead_sec)
+            if s1 > keep:
+                pos = s1 - keep
+            continue
+        if is_trail:
+            out_parts.append(wav_np[pos:min(len(wav_np), s0 + int(sr * trail_sec))])
+            pos = len(wav_np)
+            break
+        if dur_s > trigger_sec:
+            # Keep soft decay after word + tight gap + soft lead before next word
+            keep_pre = int(sr * min(0.08, target_sec * 0.45))
+            keep_post = int(sr * max(0.04, target_sec - 0.08))
+            cut_a = min(s1, s0 + keep_pre)
+            cut_b = max(cut_a, s1 - keep_post)
+            seg_a = wav_np[pos:cut_a].copy()
+            # Apply gentle fadeout on cut_a edge and fadein on cut_b edge
+            fo = min(xf, len(seg_a) // 2)
+            if fo > 1:
+                seg_a[-fo:] *= np.linspace(1.0, 0.0, fo, dtype=np.float32)
+            out_parts.append(seg_a)
+            # Insert clean zero gap if needed to guarantee target_sec
+            actual_kept = (cut_a - s0) + (s1 - cut_b)
+            need_gap = int(sr * target_sec) - actual_kept
+            if need_gap > 0:
+                out_parts.append(np.zeros(need_gap, dtype=np.float32))
+            pos = cut_b
+            if pos < len(wav_np):
+                # Micro fade-in on resumed audio
+                fi = min(xf, len(wav_np) - pos)
+                if fi > 1:
+                    seg_b_head = wav_np[pos:pos + fi].copy() * np.linspace(0.0, 1.0, fi, dtype=np.float32)
+                    out_parts.append(seg_b_head)
+                    pos += fi
+    if pos < len(wav_np):
+        out_parts.append(wav_np[pos:])
+    return np.concatenate(out_parts) if out_parts else wav_np
+
+
+def synthesize_chunks(model, chunks, out_mp3, audio_prompt_path=None, exaggeration=0.65, cfg_weight=0.40, pause_sec=0.18):
     wav_parts = []
     sr = model.sr
-    pause_short = np.zeros(int(sr * 0.28), dtype=np.float32)
+    pause_short = np.zeros(int(sr * pause_sec), dtype=np.float32)
 
     for i, (text, exag_override) in enumerate(chunks):
         clean_t = clean_text_for_chatterbox(text)
@@ -93,11 +192,17 @@ def synthesize_chunks(model, chunks, out_mp3, audio_prompt_path=None, exaggerati
         }
         if audio_prompt_path:
             kwargs["audio_prompt_path"] = audio_prompt_path
-        wav_tensor = model.generate(clean_t, **kwargs)
-        wav_np = wav_tensor.squeeze().detach().cpu().numpy().astype(np.float32)
+        with torch.inference_mode():
+            wav_tensor = model.generate(clean_t, **kwargs)
+            wav_np = wav_tensor.squeeze().detach().cpu().numpy().astype(np.float32)
+        del wav_tensor
+        if torch.backends.mps.is_available():
+            torch.mps.empty_cache()
+        wav_np = trim_chunk_edges(wav_np, sr)
+        wav_np = compress_long_silences(wav_np, sr, trigger_sec=0.28, target_sec=0.18, lead_sec=0.02, trail_sec=0.05)
         wav_parts.append(wav_np)
         wav_parts.append(pause_short)
-        print(f"     -> {len(wav_np)/sr:.2f}s audio in {time.time() - t0:.1f}s")
+        print(f"     -> {len(wav_np)/sr:.2f}s trimmed audio in {time.time() - t0:.1f}s")
 
     full_wav = np.concatenate(wav_parts)
     tmp_wav = out_mp3.replace(".mp3", ".wav")

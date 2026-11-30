@@ -6,7 +6,7 @@
 
 ## 1. Nhận diện kênh & Định hướng nội dung
 
-- **Tên kênh:** **Kairo Spark** (YouTube US English, ngách 2D Stickman Explainer dài `8–10 phút`).
+- **Tên kênh:** **Kairo Spark** (YouTube US English, ngách 2D Stickman Explainer dài chuẩn **`6–7 phút` / `950–1,050 từ`**).
 - **Kênh chuẩn tham chiếu (Benchmark):** *Ink Explainer* (`@inkexplainer96`) — category `People & Blogs`, phong cách vẽ 2D Adobe Flash / Adobe Animate phẳng, nhịp cắt nhanh theo từng mệnh đề, không hiệu ứng zoom/pan giả, không màu mè AI.
 - **Linh vật độc quyền (`Sticky-Note Exec` — KHÔNG BAO GIỜ viết tên nội bộ này lên trong tranh):**
   - Đầu tròn màu trắng tinh `#FFFFFF` (tuyệt đối không phủ màu kem/sepia cổ điển lên đầu).
@@ -28,36 +28,30 @@ Dự án được lưu trên GitHub repo `git@github.com:vipker113/ytb-tools.git
 science-knowledge/
 ├── KAIRO_SPARK_PROJECT_CONTEXT.md          # File ngữ cảnh tổng hợp này (cũng mirror trong ytb-tools/)
 ├── .agents/rules/
-│   ├── kairo-stickman-style.md             # 16 luật hình ảnh, phụ đề, SFX, QA, thumbnail & YouTube metadata
-│   └── kairo-script-and-voice.md           # Bộ Human Writing Standard & 5 cổng kiểm duyệt kịch bản chống AI
-├── youtube-shorts-channel/
-│   └── assets/fonts/BeVietnamPro-Bold.ttf  # Font phụ đề pow_studio cinema_boxless
-└── ytb-tools/                              # Submodule chính chứa toàn bộ production pipeline Kairo Spark
+│   ├── kairo-stickman-style.md             # 18 luật hình ảnh, phụ đề, SFX quản trị, QA, thumbnail & cleanup
+│   └── kairo-script-and-voice.md           # Bộ Human Writing Standard (6-7p) & 5 cổng kiểm duyệt kịch bản chống AI
+└── ytb-tools/                              # Submodule chính tự chứa 100% production pipeline Kairo Spark
+    ├── .venv-chatterbox/                   # 1 môi trường Python duy nhất (Chatterbox TTS + Real-ESRGAN MPS + faster-whisper + Pillow)
     ├── public/kairo-stickman/
     │   ├── flash-pack/                     # 12 sprite PNG trong suốt + 2 ảnh benchmark khóa phong cách 2D Flash
     │   ├── handdrawn-pack/                 # Bộ vector PyCairo
-    │   └── sfx/                            # 44 file MP3 hiệu ứng âm thanh chuẩn + sfx_catalog.json
+    │   ├── fonts/BeVietnamPro-Bold.ttf     # Font phụ đề pow_studio cinema_boxless
+    │   ├── voice/ref_kairo_voice_12s.wav   # File giọng mẫu 12s chuẩn Kairo Spark để Chatterbox clone
+    │   └── sfx/                            # 148 file MP3 độc nhất (94 đã nghe duyệt VERIFIED_CLEAN) + sfx_catalog.json
     ├── scripts/
-    │   ├── kairo_chatterbox_tts.py         # TTS local miễn phí (Chatterbox TTS trên Apple Silicon MPS / CUDA)
-    │   ├── kairo_realesrgan_hd.py          # Upscale neural Real-ESRGAN x4v3 (dn=0.55) -> 1080p siêu nét như vector
+    │   ├── kairo_chatterbox_tts.py         # TTS local miễn phí (MPS + tự động cắt khoảng lặng chết)
+    │   ├── kairo_realesrgan_hd.py          # Upscale neural Real-ESRGAN x4v3 -> 1080p .jpg (q=95, 4:4:4) siêu nét, nhẹ 8×
     │   ├── kairo_flash_sprite_extractor.py # Tách sprite RGBA trong suốt từ sheet nhân vật
-    │   ├── start_flow_profile5.sh          # Khởi động Chrome CDP port 9222 cho Google Flow MCP (tùy chọn)
+    │   ├── kairo_stickman_assets.py        # Bộ tiện ích vector stickman
     │   └── models/
-    │       ├── realesr-general-x4v3.pth    # Weights Real-ESRGAN 4× sắc nét (đã commit sẵn)
-    │       └── realesr-general-wdn-x4v3.pth# Weights Real-ESRGAN 4× khử nhiễu JPEG (đã commit sẵn)
+    │       ├── realesr-general-x4v3.pth    # Weights Real-ESRGAN 4× sắc nét
+    │       └── realesr-general-wdn-x4v3.pth# Weights Real-ESRGAN 4× khử nhiễu JPEG
     └── episodes/
-        ├── pilot-01-why-5-days/            # Tập #1 (HOÀN TẤT 100%)
-        │   ├── audio/ref_kairo_voice_12s.wav  # File giọng mẫu 12s chuẩn Kairo Spark để Chatterbox clone (đã commit!)
-        │   ├── script_elevenlabs_v2_human.md
-        │   ├── build_pilot_01_video.py
-        │   ├── pilot_01_subtitles.srt
-        │   ├── pilot_01_thumbnail_5days_final.jpg
-        │   └── YOUTUBE_UPLOAD_INFO.md
-        └── ep-02-pointless-lies/           # Tập #2 (HOÀN TẤT 100%)
-            ├── script_verified_human.md    # Kịch bản 1,279 từ đã qua 5 cổng Human Writing Audit
-            ├── gen_ep02_full_voice.py      # Script tạo giọng full 60 đoạn Chatterbox TTS
-            ├── build_ep02_full_video.py    # Pipeline chuẩn mới nhất (Real-ESRGAN 4× HD, 0 PIL slop!)
-            ├── ep02_pointless_lies_subtitles.srt
+        ├── pilot-01-why-5-days/            # Tập #1 (HOÀN TẤT 100%, đã dọn gọn ~84 MB)
+        ├── ep-02-pointless-lies/           # Tập #2 (HOÀN TẤT 100%, đã dọn gọn ~84 MB)
+        ├── ep-03-stop-overthinking/        # Tập #3 v3 Master (HOÀN TẤT 100%, đã dọn gọn ~88 MB)
+        └── ep-04-how-qr-codes-work/        # Tập #4 Master (HOÀN TẤT 100%, đã dọn gọn ~74 MB)
+```
             ├── ep02_thumbnail_final.jpg
             └── YOUTUBE_UPLOAD_INFO.md
 ```
@@ -72,6 +66,7 @@ science-knowledge/
 | :--- | :--- | :--- | :--- | :--- |
 | **Ep #1** | *Why Do We Work 5 Days a Week?* | `9m 01.5s` (`541.48s`) | **100% Ready to Publish** | 140 cảnh vẽ 2D Flash, 234 khung hình, 57 SFX, Thumbnail Variant 1 (`WHY DO WE HAVE TO WORK / 5 DAYS A WEEK?!`). |
 | **Ep #2** | *Why Do We Lie For No Reason?* (`ep-02-pointless-lies`) | `7m 56.8s` (`476.80s`) | **100% Ready to Publish** | Kịch bản chuẩn Human Writing Standard (4 nghiên cứu: DePaulo 1996, Feldman 2002, Sharot & Garrett 2016, Aldert Vrij); giọng **Chatterbox TTS local miễn phí** clone từ `ref_kairo_voice_12s.wav`; **88 cảnh sáng tạo độc lập upscale Real-ESRGAN 4× HD (`dn=0.55`)**; **0% PIL AI slop** (bong bóng thoại vẽ tay trong tranh); `165` khung hình + `74` SFX; Thumbnail Variant 1 (`WHY DO WE LIE / FOR NO REASON?!`). |
+| **Ep #3** | *How to Actually Stop Overthinking* (`ep-03-stop-overthinking`) | `8m 20.8s` (`500.75s`) | **100% Ready to Publish** | Kịch bản chuẩn Human Writing Standard (5 nghiên cứu thật: Wegner 1987 White Bear, Nolen-Hoeksema Rumination, Zeigarnik 1927 + Masicampo & Baumeister 2011, Borkovec 1983 Worry Time, Kross 2014 Distanced Self-Talk); giọng Chatterbox TTS local miễn phí; **52 cảnh sáng tạo độc lập upscale Real-ESRGAN 4× HD (`dn=0.55`)**; **0% PIL AI slop**; `159` khung hình + `47` SFX; Thumbnail Variant 1 (`HOW TO ACTUALLY / STOP OVERTHINKING!`). |
 
 ---
 
@@ -147,3 +142,21 @@ Chủ kênh có tài khoản **Google AI ULTRA (25,000 credits/tháng)** và đ�
 ## 7. Prompt Khởi Động Nhanh Khi Chuyển Sang Máy Mới (Copy & Paste)
 
 > *"Hãy đọc [KAIRO_SPARK_PROJECT_CONTEXT.md](KAIRO_SPARK_PROJECT_CONTEXT.md), [.agents/rules/kairo-stickman-style.md](.agents/rules/kairo-stickman-style.md), và [.agents/rules/kairo-script-and-voice.md](.agents/rules/kairo-script-and-voice.md) để nắm toàn bộ ngữ cảnh kênh YouTube stickman **Kairo Spark** (đã hoàn thành Tập #1 & Tập #2). Giờ hãy giúp tôi sản xuất **Tập #3** về chủ đề: `[nhập chủ đề]` theo đúng chuẩn Human Writing Standard + Chatterbox TTS local + 2D Flash sáng tạo + Real-ESRGAN 4× HD (0% PIL slop)."*
+
+---
+
+## 8. Thử Nghiệm Linh Vật 3D — Gấu Kairo (three.js, đang phát triển)
+
+Benchmark: `@RicksClips3000` (Shorts hoạt hình 3D toon). Chi tiết phân tích, tỉ lệ, thư viện dáng: [ytb-tools/docs/KAIRO_3D_CHARACTER_SPEC.md](ytb-tools/docs/KAIRO_3D_CHARACTER_SPEC.md).
+
+- **Nhân vật:** Gấu trúc toon (đầu tròn trắng, tai/vai đen, cà vạt), **mặt vẽ kiểu meme "gấu trúc cười Trung Quốc"** — khuôn mặt vẽ gốc trên CanvasTexture, KHÔNG dùng ảnh người thật. 16 biểu cảm meme + 16 biểu cảm hoạt hình, 20 dáng (15 tĩnh + talk/walk/run/wave/cheer), giấy note `? ! ?! zzz X`.
+- **Code** (`ytb-tools/public/kairo-stickman/3d/`): `kairo3d.js` (toon shading, rig khớp, controller dáng/biểu cảm, người que), `mascot-bear.js` (thân gấu), `face-meme.js` (mặt meme), `index.html` (viewer: chọn nhân vật/dáng/biểu cảm, xuất PNG/GLB, sheet), `render.html` (cảnh test 16:9 15s có timeline + camera).
+- **Xem:** `python3 -m http.server 8765 --directory ytb-tools/public/kairo-stickman/3d` → `http://localhost:8765/` (không mở bằng `file://`, ES module bị chặn).
+- **Render video:**
+  ```bash
+  node ytb-tools/scripts/render_bear_3d.mjs <framesDir>            # Playwright headless, 450 frame JPEG
+  ytb-tools/scripts/encode_bear_3d.sh <framesDir> <out.mp4> ytb-tools/episodes/test-gau-kairo-3d/sfx_cues_v2_meme.txt
+  ```
+  File cue: mỗi dòng `file|giây_bắt_đầu|gain_dB|độ_dài_tối_đa` (đường dẫn tương đối `public/kairo-stickman/sfx`). Đổi âm thanh chỉ cần sửa cue rồi encode lại, không cần render lại hình.
+- **SFX meme:** 18 file Mixkit trong `sfx/mixkit/` (giấy phép Mixkit: dùng thương mại, không cần ghi nguồn, không phân phối lẻ) — trạng thái `MACHINE_CHECKED_PENDING_EAR_AUDITION`, phải nghe duyệt trước khi dùng cho tập thật. `56_vine_boom.mp3`, `yeah-boy.mp3` chưa rõ nguồn bản quyền → thay bằng Mixkit nếu kiếm tiền.
+- **Trạng thái:** bản test `gau_kairo_test_16x9_meme_sfx.mp4` đã render (mp4 bị gitignore); đang tinh chỉnh tiếp âm thanh/chuyển động.
