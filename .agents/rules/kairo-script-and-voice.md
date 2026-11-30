@@ -4,6 +4,8 @@
 The Kairo Spark narrator is **not** a stand-up comedian, a clickbait YouTuber, or an AI trying to sound relatable. The narrator sounds like a thoughtful, observant person explaining an interesting aspect of human behavior because they genuinely care about the subject.
 - **Balanced Tone:** At times lightly dry or amused, at times serious, and at times simply clear and straightforward without trying to manufacture surprise on every sentence.
 - **No Fake Casual Filler:** NEVER try to simulate humanity by injecting forced slang or filler like `"bro"`, `"seriously"`, `"you know what I mean"`, `"Boom. Done."`, or `"Hold on, stop right there."`.
+- **Target Runtime & Word Count (Locked Efficiency Standard):**
+  - Target **`6 – 7 minutes`** final runtime = **`950 – 1,050 words`** (4–6 tight Acts). This keeps viewer retention high, cuts Chatterbox voiceover time ~25%, and fits cleanly inside **35–42 bespoke 2×2 art grids** (~140–170 unique HD shots) so image-generation quota never hits `429` mid-episode.
 - **Natural Imperfection Allowed:** Plain, ordinary, even slightly understated sentences are often far more human than clever epigrams. Not every sentence needs a punchline.
 
 ---
@@ -20,12 +22,17 @@ The Kairo Spark narrator is **not** a stand-up comedian, a clickbait YouTuber, o
   - *Avoid:* `"Your brain is aggressively, brilliantly lazy. It's an energy-saving shortcut. It's choosing the paved highway over hacking through the jungle with a machete."`
   - *Prefer:* `"Sometimes, telling the truth is just more trouble than it's worth. Not because you're afraid of getting caught. You just don't feel like explaining yourself."`
 
-### Rule 2: Break the Formulaic 7-Step AI Beat Loop
-- **Banned Formulaic Pattern:** Do NOT repeat the exact same rhythm in every section (`Curiosity Question -> Relatable Skit -> Quirky Joke -> Scientist Name-Drop -> Brain Mechanism -> Closing Punchline -> Hype Transition`).
-- **Structural Variety:** Vary how acts open and close across an episode:
-  - One section can open directly with an observation before asking any question.
-  - One section can flow straight from a real-life example into a study without announcing a "secret mechanism."
-  - One section can end on a quiet, reflective thought rather than a crisp joke or cliffhanger.
+### Rule 2: Break Template Symmetry & Vary How Research Enters
+- **Banned Academic Essay Loop:** NEVER repeat the exact same section template (`Problem -> "Psychologist [Name] back in [Year]..." -> Study -> Mechanism -> Tidy Metaphor Wrap`). Even well-written sentences feel AI-generated if every section opens with a scientist bio and closes with a poetic metaphor!
+- **Ban Repetitive Study Openers:** NEVER open 3+ sections with `"Psychologist [Name]..."` or `"In [Year], researchers..."`. You do NOT even need to state every researcher's full name, year, and university in narration — keep scientific accuracy 100% real while varying how evidence enters:
+  1. **Interactive viewer prompt first** (`"Try something for five seconds..."`), naming the researcher casually mid-story.
+  2. **Everyday contradiction / feeling first** (`"Here's the tricky part, though. Overthinking often feels useful..."`), bringing the study in halfway through.
+  3. **Vivid real-world scene/anecdote first** (e.g., waiters in a 1920s Vienna cafe), revealing the psychologist only as part of the story.
+  4. **Practical habit / instruction first** (`"One of the strangest—and most useful—habits is to schedule your worrying."`), referencing the study casually as proof.
+  5. **Relatable social observation first** (`"Think about how calm you sound when a friend calls you stressed..."`), referencing the research lightly (`"Studies out of Michigan looked at..."`).
+- **Metaphor Restraint & Imperfect Spoken Rhythm:**
+  - Do NOT end every section with a clever literary metaphor (`"checking locked doors"`, `"filling your entire windshield"`, `"tapping you on the shoulder"`). Plain everyday phrasing beats literary polish (`"You can spend an entire evening thinking about the same problem and still be exactly where you started"`).
+  - Avoid uniformly polished sentence length: weave in short, blunt, conversational beats (`"Doesn't work, does it?"`, `"Turns out, no."`, `"And you mean it."`, `"You're just saying 'not right now.'"`) so it sounds like a real person talking, not an essay being read aloud.
 
 ### Rule 3: Zero Predictable AI Transitions & Hype Phrasing
 - **Strictly Banned Transitions:**
@@ -66,7 +73,9 @@ Every new script MUST pass these 5 verification gates before moving to audio gen
 
 ### Option A: Local Chatterbox TTS (Free, Apple Silicon MPS)
 - **Script:** `/Applications/code/science-knowledge/ytb-tools/scripts/kairo_chatterbox_tts.py`
-- **Settings:** Use moderate natural expression (`exaggeration = 0.50–0.65`, `cfg_weight = 0.38–0.45`) for reflective explanatory sections — avoid pushing `exaggeration > 0.75` for long 9-minute scripts unless hitting a rare emotional peak, otherwise delivery sounds theatrical rather than sincere.
+- **Settings:** Use moderate natural expression (`exaggeration = 0.50–0.60`, `cfg_weight = 0.36–0.42`) for explanatory sections — avoid pushing `exaggeration > 0.70`, otherwise delivery sounds tense or theatrical rather than sincere.
+- **Opening Hook Question (`0:00`, S1) Pacing Lock:** Deliver the opening hook question **~8–10% slower, calmly emphasized, with ZERO vocal tension** (`exaggeration = 0.46–0.50`, `cfg_weight = 0.28–0.32`, subtle pitch-preserved `atempo=0.91`), followed by a **`0.42s – 0.48s`** clean pause before Act I's story starts.
+- **Natural Sentence Breath Gaps (Mandatory):** NEVER rush sentences back-to-back at `0.15s–0.18s`! Leave **`0.32s – 0.36s`** between consecutive sentences inside a chunk and **`0.38s – 0.42s`** between chunks/thought shifts (with silence-compression `trigger_sec=0.38, target_sec=0.26`) so every idea breathes cleanly and lands on the viewer's ear.
 - **Input Cleanliness:** Pass plain punctuation prose without bracketed stage directions (or let `clean_text_for_chatterbox` strip rare brackets), chunked by coherent 2–4 sentence beats so pacing breathes naturally.
 
 ### Option B: ElevenLabs v3 (If Used)
