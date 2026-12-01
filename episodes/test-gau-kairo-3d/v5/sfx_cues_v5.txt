@@ -1,0 +1,19 @@
+# file|startSec|gainDb|maxLenSec[|loop]  (100% VERIFIED_CLEAN catalog + original v5 physical foley; ZERO 2005 slapstick!)
+139_city_traffic_bed.mp3|0.00|-27|21.04|loop
+96_crowd_murmur_cafe.mp3|0.00|-29|21.04|loop
+139_city_traffic_bed.mp3|28.40|-26|3.07|loop
+96_crowd_murmur_cafe.mp3|28.40|-25|3.07|loop
+/Applications/code/science-knowledge/ytb-tools/episodes/test-gau-kairo-3d/v5/salt_shake_v5.wav|0.10|-10|1.40
+59_cartoon_blink.mp3|2.40|-16|0.45
+02_whoosh_card.mp3|6.00|-17|0.45
+129_cartoon_pop_clean.mp3|10.90|-15|0.40
+122_glass_toast_clink.mp3|13.17|-15|0.50
+133_tympani_bing_reveal.mp3|15.20|-15|0.75
+121_glass_shatter_small.mp3|17.21|-15|0.65
+108_power_down_mute_sweep.mp3|18.93|-15|0.75
+128_chapter_whoosh_clean.mp3|21.04|-17|0.55
+/Applications/code/science-knowledge/ytb-tools/episodes/test-gau-kairo-3d/v5/salt_shake_v5.wav|24.25|-12|1.10
+129_cartoon_pop_clean.mp3|26.48|-16|0.35
+/Applications/code/science-knowledge/ytb-tools/episodes/test-gau-kairo-3d/v5/soup_drip_v5.wav|28.44|-8|0.28
+32_footsteps.mp3|28.45|-15|1.25
+06_cash_register.mp3|30.25|-12|0.95

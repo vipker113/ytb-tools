@@ -11,7 +11,8 @@ export const MEME_EXPRESSIONS = {
   smile:      { label: 'Mỉm cười',        eyes: 'squintSoft', brows: [-6, -6], mouth: 'smallSmile', folds: 0.6, blush: true, crow: true },
   happy:      { label: 'Cười tươi',       eyes: 'squint',  brows: [-8, -8],   raise: [3, 3],  mouth: 'grin', folds: 1, blush: true, crow: true, cheeks: true },
   laugh:      { label: 'Cười sặc (meme)',  eyes: 'squint',  brows: [-16, -16], raise: [6, 6],  mouth: 'laugh', folds: 1, blush: true, crow: true, cheeks: true, tears: true, forehead: true },
-  smug:       { label: 'Đắc ý (meme)',     eyes: 'smug',    brows: [-12, 12],  raise: [10, 0], mouth: 'smug', folds: 0.9, blush: true, crow: true, cheeks: true },
+  smug:       { label: 'Đắc ý (meme)',     eyes: 'smug',    brows: [-12, 12],  raise: [10, 0], mouth: 'smug', folds: 0.75, crow: true, cheeks: true },
+  deadpan:    { label: 'Tỉnh bơ (meme)',   eyes: 'side',    brows: [4, 4],     mouth: 'flatLong', folds: 0.25 },
   sideEye:    { label: 'Liếc mắt',        eyes: 'side',    brows: [8, 4],     mouth: 'flat',      folds: 0.4 },
   excited:    { label: 'Hào hứng',        eyes: 'wide',    brows: [-14, -14], raise: [8, 8],  mouth: 'grin', folds: 1, cheeks: true, forehead: true },
   confused:   { label: 'Bối rối',         eyes: 'normal',  brows: [18, -16],  raise: [0, 8],  mouth: 'pout', folds: 0.4, sweat: true },
@@ -32,7 +33,7 @@ function grainPattern(ctx) {
     const g = c.getContext('2d'), img = g.createImageData(128, 128);
     for (let i = 0; i < img.data.length; i += 4) {
       const v = Math.random() * 255;
-      img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 18;
+      img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 10;
     }
     g.putImageData(img, 0, 0); grain = c;
   }
@@ -49,10 +50,10 @@ export function drawMemeFace(ctx, ex, { blink = 0, mouthOpen = 0 } = {}) {
   ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, FW, FH);
   ctx.lineCap = 'round'; ctx.lineJoin = 'round';
 
-  // --- "pasted photo" face patch: soft gray oval that fades into the white head
-  soft(ctx, 16, () => {
-    ctx.fillStyle = 'rgba(0,0,0,0.075)'; ctx.beginPath(); ctx.ellipse(cx, fy(-6), 112, 128, 0, 0, 7); ctx.fill();
-    ctx.fillStyle = 'rgba(0,0,0,0.06)'; ctx.beginPath(); ctx.ellipse(cx, fy(-42), 70, 20, 0, 0, 7); ctx.fill(); // under-jaw
+  // --- "pasted photo" face patch: crisp subtle oval so Kairo harmonizes with 3D toon cast
+  soft(ctx, 14, () => {
+    ctx.fillStyle = 'rgba(0,0,0,0.042)'; ctx.beginPath(); ctx.ellipse(cx, fy(-6), 108, 122, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = 'rgba(0,0,0,0.04)'; ctx.beginPath(); ctx.ellipse(cx, fy(-42), 66, 18, 0, 0, 7); ctx.fill();
   });
   if (ex.gloom) soft(ctx, 3, () => {
     ctx.strokeStyle = 'rgba(70,80,110,0.45)'; ctx.lineWidth = 4;

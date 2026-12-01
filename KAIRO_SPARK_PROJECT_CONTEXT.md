@@ -147,6 +147,8 @@ Chủ kênh có tài khoản **Google AI ULTRA (25,000 credits/tháng)** và đ�
 
 ## 8. Thử Nghiệm Linh Vật 3D — Gấu Kairo (three.js, đang phát triển)
 
+> **Agent mới làm phần 3D: đọc [ytb-tools/docs/KAIRO_3D_HANDOFF.md](ytb-tools/docs/KAIRO_3D_HANDOFF.md) trước** (trạng thái mới nhất v4, bản đồ file, quy trình chạy, quy tắc, việc tiếp theo).
+
 Benchmark: `@RicksClips3000` (Shorts hoạt hình 3D toon). Chi tiết phân tích, tỉ lệ, thư viện dáng: [ytb-tools/docs/KAIRO_3D_CHARACTER_SPEC.md](ytb-tools/docs/KAIRO_3D_CHARACTER_SPEC.md).
 
 - **Nhân vật:** Gấu trúc toon (đầu tròn trắng, tai/vai đen, cà vạt), **mặt vẽ kiểu meme "gấu trúc cười Trung Quốc"** — khuôn mặt vẽ gốc trên CanvasTexture, KHÔNG dùng ảnh người thật. 16 biểu cảm meme + 16 biểu cảm hoạt hình, 20 dáng (15 tĩnh + talk/walk/run/wave/cheer), giấy note `? ! ?! zzz X`.
@@ -159,4 +161,4 @@ Benchmark: `@RicksClips3000` (Shorts hoạt hình 3D toon). Chi tiết phân tí
   ```
   File cue: mỗi dòng `file|giây_bắt_đầu|gain_dB|độ_dài_tối_đa` (đường dẫn tương đối `public/kairo-stickman/sfx`). Đổi âm thanh chỉ cần sửa cue rồi encode lại, không cần render lại hình.
 - **SFX meme:** 18 file Mixkit trong `sfx/mixkit/` (giấy phép Mixkit: dùng thương mại, không cần ghi nguồn, không phân phối lẻ) — trạng thái `MACHINE_CHECKED_PENDING_EAR_AUDITION`, phải nghe duyệt trước khi dùng cho tập thật. `56_vine_boom.mp3`, `yeah-boy.mp3` chưa rõ nguồn bản quyền → thay bằng Mixkit nếu kiếm tiền.
-- **Trạng thái:** bản test `gau_kairo_test_16x9_meme_sfx.mp4` đã render (mp4 bị gitignore); đang tinh chỉnh tiếp âm thanh/chuyển động.
+- **Trạng thái (01/12/2026):** đã có bản truyện v4 `episodes/test-gau-kairo-3d/v3/gau_kairo_story_v4_16x9.mp4` (giọng kể + 19 shot + diễn xuất theo từ + cast có trang phục + âm nền). Chi tiết trong file handoff.

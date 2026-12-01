@@ -12,7 +12,7 @@ const D2R = Math.PI / 180;
 
 export const BEAR_SPEC = {
   headRadius: 0.6, headScale: [1.12, 0.92, 1.0],
-  body: 0.8, upperArm: 0.24, foreArm: 0.22, armRadius: 0.095, pawRadius: 0.115,
+  body: 0.8, upperArm: 0.28, foreArm: 0.26, armRadius: 0.092, pawRadius: 0.112,
   thigh: 0.2, shin: 0.2, ankle: 0.1, legRadius: 0.12,
   get height() { return this.ankle + this.thigh + this.shin + 0.72 + 0.46 + this.headRadius * this.headScale[1]; },
   colors: {
@@ -194,6 +194,9 @@ const POSE_OVERRIDES = {
   sitGround: { hips: { y: -0.38 }, spine: { x: -6 } },
   sitChair: { hips: { y: 0.2 } },
   tired: { hips: { y: -0.02 } },
+  slumpDeep: { spine: { x: 14 }, head: { x: 10 }, hips: { y: -0.04 } }, // prevent giant bear head from ducking into camera/props
+  peer: { spine: { x: 14 }, head: { x: 8 } },
+  leanIn: { spine: { x: 12, z: 4 }, head: { x: -4, z: 6 } },
   idea: { face: 'excited' },
   shocked: { face: 'shocked' },
   coolLean: { face: 'smug' },
@@ -267,6 +270,7 @@ export function createBear(opts = {}) {
   head.add(note.mesh);
 
   const joints = { hips, spine, neck, head };
+  const sockets = { head };
   for (const [name, side] of [['L', 1], ['R', -1]]) {
     const sh = new THREE.Group(); sh.name = 'arm' + name; sh.position.set(side * 0.33, 0.58, 0); sh.rotation.order = 'ZXY';
     sh.add(limb(B.upperArm, B.armRadius, black));
@@ -274,6 +278,9 @@ export function createBear(opts = {}) {
     el.add(limb(B.foreArm, B.armRadius, black));
     const paw = new THREE.Mesh(new THREE.SphereGeometry(B.pawRadius, 18, 14), black);
     paw.scale.set(1, 1.05, 0.9); paw.position.y = -B.foreArm - 0.02; paw.castShadow = true; el.add(paw);
+    // True rig paw-socket parented at exact paw center (Rule 1: ZERO floating world-space props!)
+    const sock = new THREE.Group(); sock.name = 'handSocket' + name; sock.position.set(0, -B.foreArm - 0.02, 0);
+    el.add(sock); sockets['hand' + name] = sock;
     sh.add(el); spine.add(sh);
     joints['arm' + name] = sh; joints['elbow' + name] = el;
   }
@@ -290,9 +297,27 @@ export function createBear(opts = {}) {
     joints['leg' + name] = hp; joints['knee' + name] = kn; joints['ankle' + name] = an;
   }
 
-  return attachController({
-    root, joints, hips, hipY, faceCtx, faceTex, note, noteCtx,
+  // Cool deal-with-it 3D sunglasses (hidden by default; toggle with bear.setSunglasses(true))
+  const shades = new THREE.Group();
+  const sMat = toon('#111111'), glintMat = new THREE.MeshBasicMaterial({ color: '#ffffff' });
+  for (const s of [-1, 1]) {
+    const lens = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.12, 0.04), sMat);
+    lens.position.set(s * 0.16, 0.49, 0.59); shades.add(lens);
+    const gl = new THREE.Mesh(new THREE.PlaneGeometry(0.06, 0.025), glintMat);
+    gl.position.set(s * 0.16 - 0.04, 0.51, 0.612); gl.rotation.z = 0.45; shades.add(gl);
+  }
+  const br = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.035, 0.04), sMat);
+  br.position.set(0, 0.51, 0.595); shades.add(br);
+  shades.visible = false;
+  head.add(shades);
+
+  const ctrl = attachController({
+    root, joints, sockets, hips, hipY, faceCtx, faceTex, note, noteCtx,
     exprSet: meme ? MEME_EXPRESSIONS : BEAR_EXPRESSIONS, drawFaceFn: meme ? drawMemeFace : drawBearFace,
     poseOverrides: POSE_OVERRIDES, exprFallback: EXPR_FALLBACK, armRaiseMin: 24,
+    headMesh, headRadius: B.headRadius * B.headScale[0], tie,
   });
+  ctrl.shades = shades;
+  ctrl.setSunglasses = (on) => { shades.visible = !!on; };
+  return ctrl;
 }

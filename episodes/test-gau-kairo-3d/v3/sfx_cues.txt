@@ -1,0 +1,8 @@
+# file|startSec|gainDb|maxLenSec  (relative to public/kairo-stickman/sfx) — sparse, only on gags/twists, >=1.2s apart
+mixkit/mk_crowd_laugh.mp3|1.95|-9|1.9
+mixkit/mk_toy_whistle.mp3|15.05|-13|1.1
+mixkit/mk_falling_whistle.mp3|18.70|-12|1.5
+05_record_scratch.mp3|20.62|-6|0.55
+mixkit/mk_fast_splat.mp3|26.42|-10|0.6
+mixkit/mk_trombone_disappoint.mp3|27.90|-14|1.2
+mixkit/mk_crowd_laugh_applause.mp3|29.40|-15|3.2

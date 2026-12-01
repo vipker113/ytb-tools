@@ -92,6 +92,8 @@ export const EXPRESSIONS = {
   sad:        { label: 'Buồn',          eyes: 'dot',    brows: [-20, -20], mouth: 'frown' },
   sleepy:     { label: 'Buồn ngủ',      eyes: 'closed', brows: [-4, -4],   mouth: 'smallO' },
   determined: { label: 'Quyết tâm',     eyes: 'dot',    brows: [16, 16],   mouth: 'flatWide' },
+  deadpan:    { label: 'Tỉnh bơ',       eyes: 'lidded', brows: [2, 2],     mouth: 'flat' },
+  disgust:    { label: 'Gớm ghiếc',     eyes: 'closed', brows: [20, 20],   mouth: 'wavy' },
 };
 
 function drawFace(ctx, ex, { blink = 0, mouthOpen = 0 } = {}) {
@@ -340,9 +342,9 @@ function buildStick(opts = {}) {
   tie.name = 'tie';
   spine.add(tie);
 
-  // neck + head
+  // neck + head (extended cleanly into both torso and head bottom so zero black gap ever shows!)
   const neck = new THREE.Group(); neck.name = 'neck'; neck.position.y = S.torso; spine.add(neck);
-  const neckMesh = limb(S.neck + 0.06, 0.032, ink); neckMesh.position.y = S.neck + 0.06; neck.add(neckMesh);
+  const neckMesh = limb(S.neck + 0.16, 0.044, ink); neckMesh.position.y = S.neck + 0.10; neck.add(neckMesh);
   const head = new THREE.Group(); head.name = 'head'; head.position.y = S.neck; neck.add(head);
 
   const faceCanvas = document.createElement('canvas');
@@ -371,6 +373,7 @@ function buildStick(opts = {}) {
   const shoulderY = isShirt ? S.torso - 0.17 : S.torso - 0.06;
   const shoulderX = isShirt ? 0.215 : 0.0;
   const joints = {};
+  const sockets = { head };
   for (const [name, side] of [['L', 1], ['R', -1]]) {
     const sh = new THREE.Group(); sh.name = 'arm' + name; sh.position.set(side * shoulderX, shoulderY, 0);
     sh.rotation.order = 'ZXY';
@@ -380,6 +383,9 @@ function buildStick(opts = {}) {
     const hand = new THREE.Mesh(new THREE.SphereGeometry(S.handRadius, 16, 12), ink);
     hand.scale.set(1, 1.1, 0.85); hand.position.y = -S.foreArm - 0.02; hand.castShadow = true;
     el.add(hand);
+    // True rig hand-socket parented at exact hand sphere center (Rule 1: ZERO floating world-space props!)
+    const sock = new THREE.Group(); sock.name = 'handSocket' + name; sock.position.set(0, -S.foreArm - 0.02, 0);
+    el.add(sock); sockets['hand' + name] = sock;
     sh.add(el); spine.add(sh);
     joints['arm' + name] = sh; joints['elbow' + name] = el;
   }
@@ -399,7 +405,7 @@ function buildStick(opts = {}) {
   }
   Object.assign(joints, { hips, spine, neck, head });
 
-  return { root, joints, hips, hipY, faceCtx, faceTex, note, noteCtx, exprSet: EXPRESSIONS, drawFaceFn: drawFace };
+  return { root, joints, sockets, hips, hipY, faceCtx, faceTex, note, noteCtx, exprSet: EXPRESSIONS, drawFaceFn: drawFace, headMesh, headRadius: S.headRadius, tie };
 }
 
 function mergePose(base, ov) {
@@ -409,12 +415,12 @@ function mergePose(base, ov) {
     for (const k in ov) out[k] = typeof ov[k] === 'object' && !Array.isArray(ov[k]) ? { ...(b[k] || {}), ...ov[k] } : ov[k];
     return out;
   };
-  if (base.frame) return { ...base, frame: (t) => merge(base.frame(t)) };
+  if (base.frame) return { ...base, frame: (t, lt) => merge(base.frame(t, lt)) };
   return merge(base);
 }
 
 // Shared pose/face controller for every mascot body (stick, shirt, bear...)
-export function attachController({ root, joints, hips, hipY, faceCtx, faceTex, note, noteCtx, exprSet, drawFaceFn, poseOverrides = {}, exprFallback = {}, armRaiseMin = 0 }) {
+export function attachController({ root, joints, sockets = {}, hips, hipY, faceCtx, faceTex, note, noteCtx, exprSet, drawFaceFn, poseOverrides = {}, exprFallback = {}, armRaiseMin = 0, headMesh = null, headRadius = 0.5, tie = null }) {
   const EXPRESSIONS = exprSet;
   const drawFace = drawFaceFn;
   const faceCanvas = faceCtx.canvas;
@@ -423,11 +429,18 @@ export function attachController({ root, joints, hips, hipY, faceCtx, faceTex, n
   let noteSym = '?';
   let pose = POSES.idle, poseName = 'idle';
   let t = 0, blinkTimer = 2 + Math.random() * 2, blink = 0;
+  const phase = Math.random() * 6.28;
   let talking = false, mouthOpen = 0, mouthTimer = 0;
   let lastFaceKey = '';
   const curQ = {}; // current quaternions for blending
   for (const k in joints) curQ[k] = joints[k].quaternion.clone();
   let curHipDrop = 0, curRootY = 0;
+  // pose transition with overshoot (anticipation/settle) instead of a linear glide
+  let poseT0 = 0;
+  let trans = null; // { t0, dur, from: {joint: Quaternion}, hip, rootY }
+  // additive acting layer: short decaying impulses on top of the pose
+  const accents = []; // { t0, dur, spineX, spineZ, headX, headY, headZ, hipsZ, squash, freq }
+  let squashNow = 0, squashVel = 0;
 
   function redrawFace(force) {
     const key = exprName + '|' + (blink > 0.5 ? 1 : 0) + '|' + (mouthOpen > 0.5 ? 1 : 0);
@@ -442,19 +455,36 @@ export function attachController({ root, joints, hips, hipY, faceCtx, faceTex, n
     expr = EXPRESSIONS[name]; exprName = name; redrawFace(true);
   }
   function setNote(sym) {
+    if (root.userData.noNote) sym = null; // side characters never wear the sticky note
     noteSym = sym; drawNote(noteCtx, sym); note.tex.needsUpdate = true; note.mesh.visible = sym !== null;
   }
-  function setPose(name, { snap = false, applyFace = true } = {}) {
+  function setPose(name, { snap = false, applyFace = true, dur = 0, overshoot } = {}) {
     if (!POSES[name]) return;
-    pose = mergePose(POSES[name], poseOverrides[name]); poseName = name;
+    pose = mergePose(POSES[name], poseOverrides[name]); poseName = name; poseT0 = t;
     if (applyFace) {
       if (pose.face) setExpression(pose.face);
       if (pose.note !== undefined) setNote(pose.note);
     }
     talking = !!pose.talk;
     root.userData.prop = pose.prop || null;
-    if (snap) applyPose(1);
+    if (snap) { trans = null; applyPose(1); }
+    else {
+      const from = {}; for (const k in joints) from[k] = curQ[k].clone();
+      trans = { t0: t, dur: dur || (pose.frame ? 0.18 : 0.26), from, hip: curHipDrop, rootY: curRootY, overshoot: overshoot ?? 1.2 };
+    }
   }
+  // accent presets: nod, shake, recoil, slump, bounce, pop (squash/stretch), lean
+  const ACCENTS = {
+    nod:    { dur: 0.35, headX: 12, freq: 1 },
+    shake:  { dur: 0.6, headY: 14, freq: 3 },
+    recoil: { dur: 0.5, spineX: -14, headX: -10, squash: -0.08, freq: 0.5 },
+    slump:  { dur: 0.6, spineX: 12, headX: 14, squash: 0.08, freq: 0.5 },
+    bounce: { dur: 0.45, squash: 0.12, freq: 1.5 },
+    pop:    { dur: 0.35, squash: -0.1, headX: -6, freq: 1 },
+    lean:   { dur: 0.7, spineX: 10, headX: -6, freq: 0.5 },
+    giggle: { dur: 0.9, spineX: 6, headZ: 8, freq: 4 },
+  };
+  function accent(name, gain = 1) { const a = ACCENTS[name]; if (a) accents.push({ ...a, t0: t, gain }); }
 
   const e = new THREE.Euler(), q = new THREE.Quaternion();
   function targetFor(p) {
@@ -480,40 +510,102 @@ export function attachController({ root, joints, hips, hipY, faceCtx, faceTex, n
     return out;
   }
 
-  function resolvePose() {
-    const base = pose.frame ? pose.frame(t) : pose;
-    // gentle breathing on static poses
+  function addAngles(p) {
+    const ad = { spineX: 0, spineZ: 0, headX: 0, headY: 0, headZ: 0, hipsZ: 0 };
+    // Subtle grounded micro-life on held poses (<=30% sway so characters hold crisp silhouettes, never floaty)
+    const life = root.userData.life ?? 1;
+    ad.hipsZ += Math.sin(t * 1.1 + phase) * 0.7 * life; ad.spineZ -= Math.sin(t * 1.1 + phase) * 0.5 * life;
+    ad.headZ += Math.sin(t * 0.7 + phase * 2) * 0.8 * life; ad.headY += Math.sin(t * 0.45 + phase) * 1.2 * life;
+    // speech: snappy head nods and turns that follow the voice envelope
+    const lv = root.userData.talkLevel || 0;
+    ad.headX += -lv * 8 + Math.sin(t * 8.2) * lv * 4.5; ad.headY += Math.sin(t * 3.4) * lv * 8; ad.spineX += -lv * 2.5;
+    for (let i = accents.length - 1; i >= 0; i--) {
+      const a = accents[i], e = (t - a.t0) / a.dur;
+      if (e >= 1) { accents.splice(i, 1); continue; }
+      const w1 = Math.sin(Math.PI * e) * a.gain;
+      const ww = a.freq > 1 ? Math.sin(e * a.freq * Math.PI * 2) * (1 - e) * a.gain : w1;
+      for (const k of ['spineX', 'spineZ', 'headX', 'headY', 'headZ', 'hipsZ']) if (a[k]) ad[k] += a[k] * ww;
+      if (a.squash) squashVel += a.squash * (a.freq > 1 ? Math.sin(e * a.freq * Math.PI * 2) : w1) * 0.9;
+    }
+    const sp = p.spine || {}, hd = p.head || {}, hp = p.hips || {};
+    return { ...p,
+      spine: { ...sp, x: (sp.x || 0) + ad.spineX, z: (sp.z || 0) + ad.spineZ },
+      head: { ...hd, x: (hd.x || 0) + ad.headX, y: (hd.y || 0) + ad.headY, z: (hd.z || 0) + ad.headZ },
+      hips: { ...hp, z: (hp.z || 0) + ad.hipsZ } };
+  }
+  function resolvePose() { return addAngles(resolveBase()); }
+  function resolveBase() {
+    const base = pose.frame ? pose.frame(t + phase * 0.37, t - poseT0) : pose; // phase: crowds never move in sync
     if (!pose.frame) {
-      const b = Math.sin(t * 2.2) * 1.2;
-      return { ...base, spine: { ...(base.spine || {}), x: ((base.spine && base.spine.x) || 0) + b * 0.4 }, head: { ...(base.head || {}), x: ((base.head && base.head.x) || 0) - b * 0.6 } };
+      const b = Math.sin(t * 2.2) * 0.45;
+      return { ...base, spine: { ...(base.spine || {}), x: ((base.spine && base.spine.x) || 0) + b * 0.35 }, head: { ...(base.head || {}), x: ((base.head && base.head.x) || 0) - b * 0.5 } };
     }
     return base;
   }
 
+  // Anticipation dip (-10% at start) -> snappy rise -> overshoot settle (crisp pose-to-pose feel!)
+  const easeOutBack = (x, s) => 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2);
+  const snapEase = (x, s) => {
+    if (x <= 0) return 0;
+    if (x >= 1) return 1;
+    if (x < 0.16) return -0.09 * Math.sin((x / 0.16) * Math.PI); // crisp 2-frame anticipation!
+    return easeOutBack((x - 0.16) / 0.84, s);
+  };
+  let prevRootY = 0;
   function applyPose(k) {
     const tgt = targetFor(resolvePose());
-    for (const name in joints) {
-      if (!tgt[name]) continue;
-      curQ[name].slerp(tgt[name], k);
-      joints[name].quaternion.copy(curQ[name]);
+    if (trans) {
+      const e = Math.min(1, (t - trans.t0) / trans.dur);
+      const kkBody = snapEase(e, trans.overshoot);
+      // 2-frame overlapping drag on arms & elbows so limbs follow core naturally (no robotic twinning!)
+      const eArm = Math.max(0, Math.min(1, (e - 0.11) / 0.89));
+      const kkArm = easeOutBack(eArm, trans.overshoot * 1.15);
+      for (const name in joints) {
+        if (!tgt[name]) continue;
+        const isLimb = name.startsWith('arm') || name.startsWith('elbow');
+        const kk = isLimb ? kkArm : kkBody;
+        curQ[name].copy(trans.from[name]).slerp(tgt[name], Math.max(-0.12, Math.min(1.18, kk)));
+        joints[name].quaternion.copy(curQ[name]);
+      }
+      curHipDrop = trans.hip + (tgt._hipDrop - trans.hip) * kkBody;
+      curRootY = trans.rootY + (tgt._rootY - trans.rootY) * kkBody;
+      if (e >= 1) trans = null;
+    } else {
+      for (const name in joints) {
+        if (!tgt[name]) continue;
+        curQ[name].slerp(tgt[name], k);
+        joints[name].quaternion.copy(curQ[name]);
+      }
+      curHipDrop += (tgt._hipDrop - curHipDrop) * k;
+      curRootY += (tgt._rootY - curRootY) * k;
     }
-    curHipDrop += (tgt._hipDrop - curHipDrop) * k;
-    curRootY += (tgt._rootY - curRootY) * k;
     hips.position.y = hipY + curHipDrop;
     hips.position.y += curRootY;
+    // Secondary follow-through swing on necktie when jumping/bouncing
+    if (tie) {
+      const vy = curRootY - prevRootY;
+      tie.rotation.x = -0.10 - Math.max(-0.28, Math.min(0.42, vy * 8.0));
+    }
+    prevRootY = curRootY;
   }
 
   function update(dt) {
     t += dt;
     blinkTimer -= dt;
     if (blinkTimer < 0) { blink = 1; if (blinkTimer < -0.12) { blink = 0; blinkTimer = 2.5 + Math.random() * 3; } }
-    if (talking || root.userData.forceTalk) {
+    if (root.userData.mouthLevel != null) {
+      mouthOpen = root.userData.mouthLevel; // external lip-sync (0..1) from the voice envelope
+    } else if (talking || root.userData.forceTalk) {
       mouthTimer -= dt;
       if (mouthTimer < 0) { mouthOpen = mouthOpen > 0.5 ? 0 : 1; mouthTimer = 0.07 + Math.random() * 0.09; }
     } else mouthOpen = 0;
     redrawFace(false);
-    const k = 1 - Math.exp(-dt * (pose.frame ? 18 : 9));
+    const k = 1 - Math.exp(-dt * (pose.frame ? 18 : 12));
     applyPose(k);
+    // squash & stretch spring on the whole body (volume-preserving)
+    squashVel += (-squashNow * 260 - squashVel * 16) * dt; squashNow += squashVel * dt;
+    const sq = Math.max(-0.25, Math.min(0.25, squashNow)), base = root.userData.baseScale || 1;
+    root.scale.set(base * (1 + sq * 0.5), base * (1 - sq), base * (1 + sq * 0.5));
   }
 
   setExpression('neutral');
@@ -521,14 +613,31 @@ export function attachController({ root, joints, hips, hipY, faceCtx, faceTex, n
   applyPose(1);
 
   return {
-    root, joints,
+    root, joints, sockets,
+    attachProp(slot, prop, pos = [0, 0, 0], rot = [0, 0, 0]) {
+      const sock = sockets[slot];
+      if (!sock) throw new Error('Unknown socket: ' + slot);
+      prop.position.set(...pos); prop.rotation.set(...rot);
+      sock.add(prop);
+      return prop;
+    },
     setPose, setExpression, setNote, update,
     get pose() { return poseName; },
     get expression() { return exprName; },
     get note() { return noteSym; },
     expressions: exprSet,
     setTalking(on) { root.userData.forceTalk = on; },
+    setMouth(level) { root.userData.mouthLevel = level; }, // null = automatic
+    setTalkLevel(v) { root.userData.talkLevel = v; },     // 0..1 voice envelope -> head bob
+    accent,
+    setScale(s) { root.userData.baseScale = s; root.scale.setScalar(s); },
+    blinkFreeze(on) { if (on) { blink = 0; blinkTimer = 999; } else blinkTimer = 1 + Math.random() * 2; },
     snap() { applyPose(1); },
+    headWorldPos(out = new THREE.Vector3()) {
+      const hm = headMesh || joints.head.getObjectByName('headMesh') || joints.head;
+      return hm.getWorldPosition(out);
+    },
+    get headWorldRadius() { return headRadius * (root.userData.baseScale || 1); },
     faceCanvas,
   };
 }

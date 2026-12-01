@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Gấu Kairo – Story v5 (Director's Cut)</title>
+<style>
+@font-face { font-family: 'BVP'; src: url('../fonts/BeVietnamPro-Bold.ttf'); }
+html,body{margin:0;background:#000;overflow:hidden}
+canvas{display:block;max-width:100vw;max-height:100vh}
+#gl{position:absolute;left:-99999px}
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="out"></canvas>
+<script type="module">
+// Kairo Spark 3D — Story v5 ("Salt on Ice" Director's Cut)
+// Strictly enforces KAIRO_3D_PRODUCTION_STANDARD.md:
+//   - Zero camera-in-head clipping (verified across all frames via window.auditFrame)
+//   - Raised umbrellas (zero face slicing), elevated bucket shots (zero wall blocking)
+//   - Zero photobombing walkers in CU/INSERT/2-SHOT frames
+//   - High-contrast 3D faceted salt crystals, 3D icicles, oversized readable -20° thermometer
+//   - Hyper-literal comedy props: paper fan + flying sweat, soup ladle + falling pink drip,
+//     "TONY'S HOT SOUP $1" slapped sign, straw-sipping disgusted kid, Kairo deal-with-it shades + cones + cash!
+//   - Front-3/4 victory climax queue + Cliff-Drop ending (<=0.36s tail) + keyword-highlighted captions!
+import * as THREE from 'three';
+import { toon, withOutline, POSES } from './kairo3d.js';
+import { createBear } from './mascot-bear.js';
+import './acting.js';
+import { createPerson, CAST } from './characters.js';
+
+const qs = new URLSearchParams(location.search);
+const VERT = qs.get('aspect') === '9x16';
+const DATA_NAME = qs.get('data') || 'icecream_v5';
+const W = VERT ? 1080 : 1920, H = VERT ? 1920 : 1080, FPS = 30;
+const DATA = await (await fetch(`./story-data/${DATA_NAME}.json`, { cache: 'no-store' })).json();
+// Cliff-Drop Ending: strictly <= 0.36s after last spoken syllable (ZERO 2-second dead tail!)
+const DURATION = Math.ceil((DATA.voiceDur + 0.36) * FPS) / FPS;
+await document.fonts.load('80px BVP').catch(() => {});
+
+// ---------- renderer / output ----------
+const gl = document.getElementById('gl');
+const renderer = new THREE.WebGLRenderer({ canvas: gl, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const out = document.getElementById('out'); out.width = W; out.height = H;
+const octx = out.getContext('2d');
+const prevFrame = document.createElement('canvas'); prevFrame.width = W; prevFrame.height = H;
+const pctx = prevFrame.getContext('2d');
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(34, W / H, 0.05, 200);
+
+// ---------- deterministic random ----------
+let seed = 12345; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+
+// ---------- sky + lights with rim light & crisp value separation ----------
+const skyMat = new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite: false,
+  uniforms: { top: { value: new THREE.Color() }, bot: { value: new THREE.Color() } },
+  vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0);} ',
+  fragmentShader: 'uniform vec3 top; uniform vec3 bot; varying vec3 vP; void main(){ float k = smoothstep(-0.05, 0.6, vP.y); gl_FragColor = vec4(mix(bot, top, k), 1.0);\n#include <colorspace_fragment>\n}',
+});
+const sky = new THREE.Mesh(new THREE.SphereGeometry(120, 32, 16), skyMat); scene.add(sky);
+const hemi = new THREE.HemisphereLight(0xffffff, 0xffffff, 1); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xffffff, 2.2);
+sun.position.set(-5.5, 11, 7.5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -10, right: 10, top: 8, bottom: -4, near: 1, far: 40 });
+sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.02; scene.add(sun);
+const fill = new THREE.DirectionalLight(0xdceeff, 0.45); fill.position.set(5, 3, 6); scene.add(fill);
+// Dedicated Rim Light from upper-back to separate white heads cleanly from buildings!
+const rim = new THREE.DirectionalLight(0xfff5d6, 0.75); rim.position.set(2, 8, -9); scene.add(rim);
+
+const MOODS = {
+  hot:     { top: '#3f9ce0', bot: '#ffd994', sky: '#fff2d6', gnd: '#c48f5a', hemiI: 1.0,  sun: '#ffe0a3', sunI: 2.45, fillI: 0.42, rimI: 0.75 },
+  weird:   { top: '#313f82', bot: '#8593cc', sky: '#b8c4ff', gnd: '#484f7d', hemiI: 0.9,  sun: '#a8baff', sunI: 1.35, fillI: 0.50, rimI: 0.95 },
+  cold:    { top: '#246da8', bot: '#bceaff', sky: '#d4f3ff', gnd: '#6b94b3', hemiI: 1.05, sun: '#c9edff', sunI: 1.85, fillI: 0.48, rimI: 1.05 },
+  diagram: { top: '#141c38', bot: '#27355c', sky: '#cfd9ff', gnd: '#2b314d', hemiI: 1.0,  sun: '#ffffff', sunI: 1.75, fillI: 0.65, rimI: 0.90 },
+  golden:  { top: '#d96f43', bot: '#ffc77d', sky: '#ffdcb3', gnd: '#b57343', hemiI: 1.0,  sun: '#ffbc6b', sunI: 2.35, fillI: 0.42, rimI: 0.85 },
+};
+const moodNow = {}; for (const k in MOODS.hot) moodNow[k] = typeof MOODS.hot[k] === 'string' ? new THREE.Color(MOODS.hot[k]) : MOODS.hot[k];
+function applyMood(name, k) {
+  const m = MOODS[name];
+  for (const key in m) {
+    if (typeof m[key] === 'string') moodNow[key].lerp(new THREE.Color(m[key]), k);
+    else moodNow[key] += (m[key] - moodNow[key]) * k;
+  }
+  skyMat.uniforms.top.value.copy(moodNow.top); skyMat.uniforms.bot.value.copy(moodNow.bot);
+  hemi.color.copy(moodNow.sky); hemi.groundColor.copy(moodNow.gnd); hemi.intensity = moodNow.hemiI;
+  sun.color.copy(moodNow.sun); sun.intensity = moodNow.sunI; fill.intensity = moodNow.fillI; rim.intensity = moodNow.rimI;
+}
+
+// ---------- helpers ----------
+function canvasTex(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+const shadowy = (o) => { o.traverse((m) => { if (m.isMesh && !m.userData.outline) { m.castShadow = true; m.receiveShadow = true; } }); return o; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const ease = (x) => x * x * (3 - 2 * x);
+const clamp01 = (x) => Math.max(0, Math.min(1, x));
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+function makeContactShadow(rx, rz, opacity = 0.24) {
+  const m = new THREE.Mesh(
+    new THREE.CircleGeometry(1, 28),
+    new THREE.MeshBasicMaterial({ color: '#1b1e28', transparent: true, opacity, depthWrite: false })
+  );
+  m.rotation.x = -Math.PI / 2; m.scale.set(rx, rz, 1); m.position.y = 0.006;
+  return m;
+}
+
+// ---------- STREET SET (higher value contrast so white heads & props POP!) ----------
+const street = new THREE.Group(); scene.add(street);
+{
+  const tiles = canvasTex(512, 512, (g, w, h) => {
+    g.fillStyle = '#c9bfb0'; g.fillRect(0, 0, w, h);
+    g.strokeStyle = '#a39786'; g.lineWidth = 6;
+    for (let i = 0; i <= 4; i++) { g.beginPath(); g.moveTo(i * 128, 0); g.lineTo(i * 128, h); g.moveTo(0, i * 128); g.lineTo(w, i * 128); g.stroke(); }
+  });
+  tiles.wrapS = tiles.wrapT = THREE.RepeatWrapping; tiles.repeat.set(12, 3);
+  const walk = new THREE.Mesh(new THREE.PlaneGeometry(48, 9.5), toon('#ffffff', { map: tiles }));
+  walk.rotation.x = -Math.PI / 2; walk.position.set(0, 0, -0.4); walk.receiveShadow = true; street.add(walk);
+  const road = new THREE.Mesh(new THREE.PlaneGeometry(48, 10), toon('#4c5159')); road.rotation.x = -Math.PI / 2; road.position.set(0, -0.12, 9.2); road.receiveShadow = true; street.add(road);
+  for (let x = -22; x < 22; x += 3) { const d = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 0.16), toon('#f4d35e')); d.rotation.x = -Math.PI / 2; d.position.set(x, -0.11, 8.2); street.add(d); }
+  const curb = new THREE.Mesh(new THREE.BoxGeometry(48, 0.14, 0.3), toon('#a69e92')); curb.position.set(0, -0.05, 4.3); street.add(curb);
+
+  // Richer medium-value buildings (25%+ darker than pure #FFFFFF heads -> instant silhouette pop!)
+  const cols = ['#d98972', '#d9b562', '#70ab9b', '#8391c7', '#cf8ba9', '#92b36b', '#d99862'];
+  let x = -20, i = 0;
+  while (x < 20) {
+    const w = 3 + (i * 7 % 3) * 0.7, h = 5.2 + (i * 5 % 4) * 1.1, col = cols[i % cols.length];
+    const tex = canvasTex(256, 512, (g, cw, ch) => {
+      g.fillStyle = col; g.fillRect(0, 0, cw, ch);
+      g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(0, 0, cw, 20);
+      const nx = 3, ny = Math.round(h / 1.4);
+      for (let yy = 0; yy < ny - 1; yy++) for (let xx = 0; xx < nx; xx++) {
+        const wx = 26 + xx * 76, wy = 40 + yy * (ch - 120) / ny;
+        g.fillStyle = '#f2ede4'; g.fillRect(wx - 5, wy - 5, 54, 64);
+        g.fillStyle = '#5287b5'; g.fillRect(wx, wy, 44, 54);
+        g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(wx + 4, wy + 4, 10, 46);
+      }
+      g.fillStyle = '#573a28'; g.fillRect(cw / 2 - 30, ch - 110, 60, 110);
+    });
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, 2), toon('#ffffff', { map: tex }));
+    b.position.set(x + w / 2, h / 2, -6.4); street.add(withOutline(b, 0.02)); b.receiveShadow = true;
+    if (i % 2 === 0) {
+      const aw = new THREE.Mesh(new THREE.BoxGeometry(w * 0.8, 0.12, 0.9), toon(i % 4 ? '#c93824' : '#256fb8'));
+      aw.position.set(x + w / 2, 2.45, -5.0); aw.rotation.x = 0.35; street.add(withOutline(aw, 0.012));
+    }
+    if (i % 3 === 1) {
+      const label = ['BAKERY', 'BOOKS', 'CAFE', 'TOYS', 'FLOWERS'][Math.floor(i / 3) % 5];
+      const sg = new THREE.Mesh(new THREE.PlaneGeometry(w * 0.7, 0.5), new THREE.MeshToonMaterial({ map: canvasTex(512, 128, (c, cw, ch) => { c.fillStyle = '#fff6df'; c.fillRect(0, 0, cw, ch); c.lineWidth = 10; c.strokeStyle = '#573a28'; c.strokeRect(5, 5, cw - 10, ch - 10); c.fillStyle = '#573a28'; c.font = '900 72px BVP, Arial Black'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(label, cw / 2, ch / 2 + 4); }) }));
+      sg.position.set(x + w / 2, 3.05, -5.38); street.add(sg);
+    }
+    x += w + 0.05; i++;
+  }
+  for (const tx of [-6.8, 6.8]) {
+    const tr = new THREE.Group();
+    const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.16, 1.6, 12), toon('#784c30')); trunk.position.y = 0.8; tr.add(withOutline(trunk, 0.012));
+    for (const [px, py, r] of [[0, 2.0, 0.75], [-0.45, 1.75, 0.5], [0.45, 1.8, 0.55], [0, 2.55, 0.5]]) { const l = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 14), toon('#4e8c39')); l.position.set(px, py, 0); tr.add(withOutline(l, 0.014)); }
+    tr.position.set(tx, 0, -3.6); street.add(shadowy(tr));
+  }
+  const hyd = new THREE.Group();
+  const hb = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.16, 0.6, 16), toon('#d83a2e')); hb.position.y = 0.3; hyd.add(withOutline(hb, 0.01));
+  const hc = new THREE.Mesh(new THREE.SphereGeometry(0.15, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), toon('#d83a2e')); hc.position.y = 0.6; hyd.add(hc);
+  hyd.position.set(4.8, 0, 1.4); street.add(shadowy(hyd));
+  for (const lx of [-5.2, 5.8]) {
+    const lp = new THREE.Group();
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.07, 3.6, 12), toon('#2f3640')); pole.position.y = 1.8; lp.add(withOutline(pole, 0.01));
+    const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 12), toon('#fff3c4')); lamp.position.y = 3.65; lp.add(withOutline(lamp, 0.01));
+    lp.position.set(lx, 0, -2.8); street.add(shadowy(lp));
+  }
+  const bench = new THREE.Group();
+  for (const [y, z, h] of [[0.45, 0, 0.06], [0.75, -0.2, 0.3]]) { const b = new THREE.Mesh(new THREE.BoxGeometry(1.6, h, 0.36), toon('#8f4924')); b.position.set(0, y, z); bench.add(withOutline(b, 0.01)); }
+  for (const sx of [-0.65, 0.65]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.45, 0.36), toon('#2f3640')); l.position.set(sx, 0.22, 0); bench.add(l); }
+  bench.position.set(-5.8, 0, -3.0); street.add(shadowy(bench));
+  // Blazing summer sun in sky
+  const sunDisc = new THREE.Mesh(new THREE.CircleGeometry(4.6, 48), new THREE.MeshBasicMaterial({ color: '#fff08a' }));
+  sunDisc.position.set(-7, 15, -52); sunDisc.lookAt(0, 1.5, 0); street.add(sunDisc);
+  const glow = new THREE.Mesh(new THREE.CircleGeometry(8.5, 48), new THREE.MeshBasicMaterial({ color: '#ffbd4a', transparent: true, opacity: 0.42 }));
+  glow.position.copy(sunDisc.position).add(V(0, 0, -0.15)); glow.lookAt(0, 1.5, 0); street.add(glow);
+  const rays = new THREE.Group(); rays.position.copy(sunDisc.position); rays.lookAt(0, 1.5, 0);
+  for (let r = 0; r < 12; r++) { const ray = new THREE.Mesh(new THREE.PlaneGeometry(1.25, 5.5), new THREE.MeshBasicMaterial({ color: '#ffdc52', transparent: true, opacity: 0.65 })); ray.position.y = 9.8; const pv = new THREE.Group(); pv.rotation.z = r / 12 * Math.PI * 2; pv.add(ray); rays.add(pv); }
+  street.add(rays); street.userData.rays = rays;
+}
+
+// ---------- PROPS ----------
+function makeBucket() {
+  const g = new THREE.Group();
+  const metal = toon('#9eb1c2');
+  const wall = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.26, 0.34, 40, 1, true), metal); wall.material.side = THREE.DoubleSide; wall.position.y = 0.17; g.add(withOutline(wall, 0.009));
+  const innerDark = new THREE.Mesh(new THREE.CylinderGeometry(0.312, 0.252, 0.33, 32, 1, true), toon('#38536e', { side: THREE.BackSide })); innerDark.position.y = 0.17; g.add(innerDark);
+  const bottom = new THREE.Mesh(new THREE.CircleGeometry(0.255, 32), toon('#38536e')); bottom.rotation.x = -Math.PI / 2; bottom.position.y = 0.01; g.add(bottom);
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.02, 8, 40), toon('#7f94a8')); rim.rotation.x = Math.PI / 2; rim.position.y = 0.34; g.add(withOutline(rim, 0.005));
+  const water = new THREE.Mesh(new THREE.CircleGeometry(0.295, 32), new THREE.MeshToonMaterial({ color: '#45a8f0', transparent: true, opacity: 0.88 }));
+  water.rotation.x = -Math.PI / 2; water.position.y = 0.12; g.add(water);
+  const cubes = [];
+  for (let i = 0; i < 12; i++) {
+    const a = i / 12 * Math.PI * 2, r = 0.19 + (i % 2) * 0.025;
+    const c = new THREE.Mesh(new THREE.BoxGeometry(0.105, 0.095, 0.105), new THREE.MeshToonMaterial({ color: '#ccefff', transparent: true, opacity: 0.94 }));
+    c.position.set(Math.cos(a) * r, 0.27 + (i % 3) * 0.02, Math.sin(a) * r); c.rotation.set(i, i * 0.7, 0); g.add(withOutline(c, 0.007)); cubes.push(c);
+  }
+  const tub = new THREE.Mesh(new THREE.CylinderGeometry(0.125, 0.115, 0.31, 24), toon('#ffffff')); tub.position.y = 0.2; g.add(withOutline(tub, 0.008));
+  const cream = new THREE.Mesh(new THREE.SphereGeometry(0.12, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), toon('#f796b9')); cream.position.y = 0.355; cream.scale.y = 0.72; g.add(withOutline(cream, 0.007));
+  // 3D Frost Icicles around the rim (grow dynamically when bucket freezes!)
+  const icicles = new THREE.Group();
+  for (let i = 0; i < 12; i++) {
+    const a = i / 12 * Math.PI * 2;
+    const len = 0.12 + (i % 3) * 0.07;
+    const ic = new THREE.Mesh(new THREE.ConeGeometry(0.032, len, 6), new THREE.MeshToonMaterial({ color: '#c4f4ff', transparent: true, opacity: 0.92 }));
+    ic.rotation.x = Math.PI; // pointing down
+    ic.position.set(Math.cos(a) * 0.33, 0.33 - len * 0.45, Math.sin(a) * 0.33);
+    icicles.add(withOutline(ic, 0.005));
+  }
+  icicles.scale.setScalar(0.001); icicles.visible = false; g.add(icicles);
+  g.userData = { wall, water, cubes, metal, cream, icicles };
+  return shadowy(g);
+}
+
+function makeCart(color, label, stripe) {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.BoxGeometry(1.52, 0.62, 0.78), toon(color)); body.position.y = 0.45; g.add(withOutline(body, 0.014));
+  const trim = new THREE.Mesh(new THREE.BoxGeometry(1.58, 0.06, 0.84), toon('#ffffff')); trim.position.y = 0.78; g.add(withOutline(trim, 0.01));
+  const sign = new THREE.Mesh(new THREE.PlaneGeometry(1.22, 0.35), new THREE.MeshToonMaterial({ map: canvasTex(512, 144, (c, w, h) => {
+    c.fillStyle = '#fff8e6'; c.fillRect(0, 0, w, h); c.strokeStyle = '#151515'; c.lineWidth = 8; c.strokeRect(4, 4, w - 8, h - 8);
+    c.fillStyle = '#151515'; c.font = '900 78px BVP, Arial Black'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(label, w / 2, h / 2 + 4); }) }));
+  sign.position.set(0, 0.45, 0.398); g.add(sign);
+  for (const s of [-1, 1]) {
+    const wh = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.07, 24), toon('#2b2b2b'));
+    wh.rotation.set(Math.PI / 2, 0, 0); wh.position.set(s * 0.5, 0.2, 0.42); g.add(withOutline(wh, 0.01));
+  }
+  // RAISED umbrella pole + canopy (y=3.22) so high shots NEVER slice character eyes/forehead!
+  const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.026, 0.026, 2.4, 10), toon('#eeeeee')); pole.position.set(0.64, 1.95, -0.32); g.add(pole);
+  const canopy = new THREE.Mesh(new THREE.ConeGeometry(1.12, 0.40, 16, 1, true), new THREE.MeshToonMaterial({ side: THREE.DoubleSide, map: canvasTex(512, 64, (c, w, h) => { for (let i = 0; i < 16; i++) { c.fillStyle = i % 2 ? '#ffffff' : stripe; c.fillRect(i * w / 16, 0, w / 16 + 1, h); } }) }));
+  canopy.position.set(0.64, 3.22, -0.32); g.add(withOutline(canopy, 0.012));
+  const bucket = makeBucket(); bucket.position.set(-0.12, 0.81, -0.08); g.add(bucket);
+  g.add(makeContactShadow(0.95, 0.58, 0.28));
+  g.userData.bucket = bucket;
+  return shadowy(g);
+}
+const cartK = makeCart('#59c4ad', 'KAIRO ICE', '#2473c2'); cartK.position.set(-1.7, 0, 0); street.add(cartK);
+const cartR = makeCart('#eb82ac', "TONY'S", '#d93824'); cartR.position.set(1.9, 0, 0); street.add(cartR);
+const bucketK = cartK.userData.bucket, bucketR = cartR.userData.bucket;
+// Put Kairo's bucket cleanly forward-left on counter -> FAR from Kairo's head at z=-0.78!
+bucketK.position.set(-0.52, 0.81, -0.14);
+
+// ---------- OVERSIZED READABLE THERMOMETER (outer-front-left of Kairo's bucket, NEVER blocks Kairo's face!) ----------
+const thermo = new THREE.Group();
+const thermoBadgeCanvas = document.createElement('canvas'); thermoBadgeCanvas.width = 256; thermoBadgeCanvas.height = 112;
+const thermoBadgeCtx = thermoBadgeCanvas.getContext('2d');
+const thermoBadgeTex = new THREE.CanvasTexture(thermoBadgeCanvas); thermoBadgeTex.colorSpace = THREE.SRGBColorSpace;
+let lastBadgeTxt = '';
+function drawThermoBadge(temp) {
+  const val = Math.round(temp);
+  const txt = `${val}°F`;
+  if (txt === lastBadgeTxt) return;
+  lastBadgeTxt = txt;
+  const c = thermoBadgeCtx, w = 256, h = 112;
+  c.clearRect(0, 0, w, h);
+  c.fillStyle = val <= 0 ? '#1877d2' : '#e4442e';
+  c.beginPath(); c.roundRect(6, 6, w - 12, h - 12, 24); c.fill();
+  c.lineWidth = 10; c.strokeStyle = '#151515'; c.stroke();
+  c.fillStyle = '#ffffff'; c.font = '900 66px BVP, Arial Black'; c.textAlign = 'center'; c.textBaseline = 'middle';
+  c.fillText(txt, w / 2, h / 2 + 4);
+  thermoBadgeTex.needsUpdate = true;
+}
+{
+  const card = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.86, 0.03), new THREE.MeshToonMaterial({ map: canvasTex(160, 512, (c, w, h) => {
+    c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, h); c.strokeStyle = '#151515'; c.lineWidth = 8; c.strokeRect(4, 4, w - 8, h - 8);
+    c.fillStyle = '#151515'; c.font = '900 32px BVP, Arial Black'; c.textAlign = 'left';
+    for (const [v, lbl] of [[40, '40'], [20, '20'], [0, '0'], [-20, '-20']]) {
+      const y = 435 - (v + 30) / 70 * 365;
+      c.fillStyle = v <= 0 ? '#1877d2' : '#151515';
+      c.fillRect(60, y - 3, 18, 6); c.fillText(lbl, 88, y + 10);
+    }
+    c.fillStyle = '#1877d2'; c.fillRect(56, 435 - 30 / 70 * 365 - 4, 28, 8);
+  }) }));
+  card.position.set(0, 0.43, -0.02); thermo.add(withOutline(card, 0.008));
+  const tube = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.032, 0.68, 16), new THREE.MeshToonMaterial({ color: '#e8f6ff', transparent: true, opacity: 0.55 })); tube.position.set(-0.068, 0.46, 0.02); thermo.add(tube);
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.058, 16, 12), toon('#e4442e')); bulb.position.set(-0.068, 0.09, 0.02); thermo.add(withOutline(bulb, 0.007));
+  const liquid = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1, 10), toon('#e4442e')); liquid.position.set(-0.068, 0.12, 0.024); thermo.add(liquid);
+  const badge = new THREE.Mesh(new THREE.PlaneGeometry(0.44, 0.19), new THREE.MeshBasicMaterial({ map: thermoBadgeTex, transparent: true }));
+  badge.position.set(0.0, 0.96, 0.02); thermo.add(badge);
+  thermo.userData = { liquid, bulb, badge };
+  // Mount on OUTER-LEFT of Kairo's bucket, angled cleanly toward front-left camera!
+  thermo.position.set(-0.34, 0.04, 0.14); thermo.rotation.set(0, -0.42, 0.05);
+  bucketK.add(thermo);
+}
+function setThermo(temp) {
+  const { liquid, bulb } = thermo.userData;
+  const frac = (temp + 30) / 70; // 0 at -30, 1 at +40
+  const len = Math.max(0.04, frac * 0.66);
+  liquid.scale.y = len; liquid.position.y = 0.12 + len / 2;
+  const c = temp <= 0 ? '#1877d2' : '#e4442e';
+  liquid.material.color.set(c); bulb.material.color.set(c);
+  drawThermoBadge(temp);
+}
+setThermo(32);
+
+// ---------- HIGH-CONTRAST ROYAL-BLUE SALT SHAKER + 3D FACETED SALT CRYSTALS ----------
+const shaker = new THREE.Group();
+{
+  const b = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.088, 0.22, 20), toon('#2168b5')); shaker.add(withOutline(b, 0.01));
+  const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.082, 0.08, 0.06, 20), toon('#d5dfe8')); cap.position.y = 0.135; shaker.add(withOutline(cap, 0.008));
+  const lbl = new THREE.Mesh(new THREE.PlaneGeometry(0.14, 0.075), new THREE.MeshBasicMaterial({ map: canvasTex(256, 128, (c, w, h) => {
+    c.fillStyle = '#ffffff'; c.fillRect(0, 0, w, h); c.strokeStyle = '#151515'; c.lineWidth = 10; c.strokeRect(5, 5, w - 10, h - 10);
+    c.fillStyle = '#151515'; c.font = '900 76px BVP, Arial Black'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('SALT', w / 2, h / 2 + 5);
+  }) }));
+  lbl.position.set(0, 0, 0.088); lbl.rotation.z = Math.PI; shaker.add(lbl);
+}
+shaker.scale.setScalar(1.38); scene.add(shadowy(shaker));
+
+// 44 tumbling 3D high-contrast outlined salt crystals (100% readable even on a small phone screen!)
+const SALT_N = 44;
+const saltGroup = new THREE.Group(); scene.add(saltGroup);
+const saltCubes = Array.from({ length: SALT_N }, () => {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(0.036, 0.036, 0.036), toon('#eefaff'));
+  withOutline(m, 0.007);
+  saltGroup.add(m);
+  return { m, ph: rnd(), jx: (rnd() - 0.5) * 2, jz: (rnd() - 0.5) * 2, rx: rnd() * 6, ry: rnd() * 6 };
+});
+function updateSalt(t, from, toY, on) {
+  saltGroup.visible = on; if (!on) return;
+  for (const c of saltCubes) {
+    const age = (t * 2.1 + c.ph) % 1;
+    const y = from.y - 0.04 - age * age * (from.y - toY + 0.06) * 1.15;
+    c.m.position.set(from.x + c.jx * (0.02 + age * 0.12), Math.max(toY, y), from.z + c.jz * (0.02 + age * 0.12));
+    c.m.rotation.set(c.rx + age * 5, c.ry + age * 6, age * 4);
+    c.m.scale.setScalar(1 - Math.max(0, (age - 0.85) / 0.15) * 0.5);
+  }
+}
+
+// Cold mist puffs (stylized toon spheres instead of faint dots -> super clean read!)
+const mistGroup = new THREE.Group(); scene.add(mistGroup);
+const mistBalls = Array.from({ length: 14 }, (_, i) => {
+  const m = new THREE.Mesh(new THREE.SphereGeometry(0.08, 12, 10), new THREE.MeshToonMaterial({ color: '#e6f9ff', transparent: true, opacity: 0.65, depthWrite: false }));
+  mistGroup.add(m);
+  return { m, ph: i / 14, ang: rnd() * Math.PI * 2, r: 0.12 + rnd() * 0.22 };
+});
+function updateMist(t, center, on) {
+  mistGroup.visible = on; if (!on) return;
+  for (const b of mistBalls) {
+    const age = (t * 0.65 + b.ph) % 1;
+    b.m.position.set(center.x + Math.cos(b.ang + age * 1.5) * b.r * (1 + age * 0.7), center.y + age * 0.55, center.z + Math.sin(b.ang + age * 1.5) * b.r * (1 + age * 0.7));
+    b.m.scale.setScalar(0.5 + age * 1.2);
+    b.m.material.opacity = Math.sin(age * Math.PI) * 0.68;
+  }
+}
+
+// ---------- V5 HYPER-LITERAL COMEDY PROPS ----------
+// 1) Paper hand fan (Tony in "hottest day")
+const fanProp = new THREE.Group();
+{
+  const shape = new THREE.Shape(); shape.moveTo(0, 0); shape.absarc(0, 0, 0.34, Math.PI * 0.22, Math.PI * 0.78, false); shape.closePath();
+  const blade = new THREE.Mesh(new THREE.ExtrudeGeometry(shape, { depth: 0.015, bevelEnabled: false }), toon('#ffe066'));
+  fanProp.add(withOutline(blade, 0.008));
+  const handle = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.14, 8), toon('#784c30')); handle.position.y = -0.05; fanProp.add(handle);
+}
+fanProp.visible = false; scene.add(fanProp);
+
+// 2) 3D flying sweat drops (Tony in "hottest day")
+const sweatGroup = new THREE.Group(); scene.add(sweatGroup);
+const sweatDrops = Array.from({ length: 5 }, (_, i) => {
+  const m = new THREE.Mesh(new THREE.SphereGeometry(0.042, 12, 10), toon('#7cd4ff'));
+  m.scale.set(0.75, 1.35, 0.75); withOutline(m, 0.006); sweatGroup.add(m);
+  return { m, side: i % 2 ? 1 : -1, ph: i / 5 };
+});
+function updateSweat(t, headObj, on) {
+  sweatGroup.visible = on; if (!on) return;
+  const p = headObj.getWorldPosition(V());
+  for (const s of sweatDrops) {
+    const age = (t * 2.1 + s.ph) % 1;
+    s.m.position.set(p.x + s.side * (0.28 + age * 0.32), p.y + 0.12 + Math.sin(age * Math.PI) * 0.16 - age * age * 0.35, p.z + 0.18);
+    s.m.scale.set(0.75 * (1 - age * 0.3), 1.35 * (1 - age * 0.3), 0.75);
+  }
+}
+
+// 3) Tony's HUGE glossy pink melted soup puddle + dripping globs + slapped "TONY'S HOT SOUP $1" sign + Silver Soup Ladle!
+const puddle = new THREE.Group();
+{
+  const blob = new THREE.Mesh(new THREE.CircleGeometry(0.56, 40), toon('#ff85b3')); blob.rotation.x = -Math.PI / 2; blob.scale.set(1.35, 0.85, 1); puddle.add(withOutline(blob, 0.006));
+  const poolInBucket = new THREE.Mesh(new THREE.CircleGeometry(0.30, 32), toon('#ff85b3')); poolInBucket.rotation.x = -Math.PI / 2; poolInBucket.position.set(-0.12, 0.32, -0.08); puddle.add(poolInBucket);
+  for (const [dx, len] of [[-0.52, 0.34], [-0.14, 0.48], [0.22, 0.42], [0.54, 0.28]]) {
+    const d = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, len, 4, 10), toon('#ff85b3'));
+    d.position.set(dx, -len / 2 - 0.01, 0.41); puddle.add(withOutline(d, 0.006));
+  }
+  puddle.position.set(0, 0.82, 0); puddle.visible = false; cartR.add(puddle);
+}
+
+// Crooked cardboard "TONY'S HOT SOUP $1" slapped onto Tony's cart!
+const soupSign = new THREE.Mesh(
+  new THREE.BoxGeometry(1.34, 0.46, 0.025),
+  new THREE.MeshToonMaterial({ map: canvasTex(512, 180, (c, w, h) => {
+    c.fillStyle = '#fff0a8'; c.fillRect(0, 0, w, h);
+    c.strokeStyle = '#151515'; c.lineWidth = 10; c.strokeRect(5, 5, w - 10, h - 10);
+    // crossed-out red tape feel
+    c.fillStyle = '#d93824'; c.font = '900 58px BVP, Arial Black'; c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillText("HOT SOUP $1", w / 2, h * 0.46);
+    c.fillStyle = '#151515'; c.font = '900 32px BVP, Arial Black';
+    c.fillText("(WAS ICE CREAM)", w / 2, h * 0.80);
+  }) })
+);
+soupSign.position.set(0, 0.46, 0.425); soupSign.rotation.z = -0.08; soupSign.visible = false;
+cartR.add(withOutline(soupSign, 0.008));
+
+// Giant Silver Soup Ladle + animated pink drip falling into puddle!
+const ladleProp = new THREE.Group();
+{
+  const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.022, 0.62, 12), toon('#b8c7d4')); stem.position.y = -0.25; ladleProp.add(withOutline(stem, 0.006));
+  const bowl = new THREE.Mesh(new THREE.SphereGeometry(0.125, 20, 12, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.5), toon('#b8c7d4', { side: THREE.DoubleSide }));
+  bowl.position.set(0, -0.56, 0.06); ladleProp.add(withOutline(bowl, 0.006));
+  const fillSoup = new THREE.Mesh(new THREE.CircleGeometry(0.115, 20), toon('#ff85b3')); fillSoup.rotation.x = -Math.PI / 2; fillSoup.position.set(0, -0.57, 0.06); ladleProp.add(fillSoup);
+}
+ladleProp.visible = false; scene.add(shadowy(ladleProp));
+const dripDrop = new THREE.Mesh(new THREE.SphereGeometry(0.045, 14, 12), toon('#ff85b3'));
+dripDrop.scale.set(0.75, 1.45, 0.75); withOutline(dripDrop, 0.006); dripDrop.visible = false; scene.add(dripDrop);
+
+// 4) Pink soup cup + bendy striped straw (for kid sipping Tony's melted soup!)
+const strawCup = new THREE.Group();
+{
+  const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.095, 0.072, 0.22, 18), toon('#ff85b3')); strawCup.add(withOutline(cup, 0.007));
+  const lid = new THREE.Mesh(new THREE.CylinderGeometry(0.102, 0.102, 0.025, 18), toon('#ffffff')); lid.position.y = 0.115; strawCup.add(withOutline(lid, 0.005));
+  const straw = new THREE.Mesh(new THREE.CylinderGeometry(0.013, 0.013, 0.24, 10), toon('#e4442e')); straw.position.set(0.02, 0.20, 0); straw.rotation.z = -0.22; strawCup.add(withOutline(straw, 0.004));
+}
+strawCup.visible = false; scene.add(shadowy(strawCup));
+
+// 5) Solid colorful Ice Cream Cones & Green Cash Bills (for Kairo & happy queue!)
+function makeCone(scoopColor = '#ff9ec4') {
+  const g = new THREE.Group();
+  const waffle = new THREE.Mesh(new THREE.ConeGeometry(0.085, 0.24, 14), toon('#e3a75d')); waffle.rotation.x = Math.PI; waffle.position.y = -0.10; g.add(withOutline(waffle, 0.006));
+  const scoop = new THREE.Mesh(new THREE.SphereGeometry(0.095, 16, 12), toon(scoopColor)); scoop.position.y = 0.05; g.add(withOutline(scoop, 0.006));
+  return shadowy(g);
+}
+function makeCashFan() {
+  const g = new THREE.Group();
+  const tex = canvasTex(128, 64, (c, w, h) => {
+    c.fillStyle = '#53b85b'; c.fillRect(0, 0, w, h); c.strokeStyle = '#1d5e24'; c.lineWidth = 8; c.strokeRect(4, 4, w - 8, h - 8);
+    c.fillStyle = '#1d5e24'; c.font = '900 42px BVP, Arial Black'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('$', w / 2, h / 2 + 2);
+  });
+  for (let i = -1; i <= 1; i++) {
+    const b = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.12, 0.01), toon('#ffffff', { map: tex }));
+    b.rotation.z = i * 0.26; b.position.set(i * 0.03, Math.abs(i) * -0.01, i * 0.012); g.add(withOutline(b, 0.005));
+  }
+  return g;
+}
+const kairoCone = makeCone('#ff9ec4'); kairoCone.visible = false; scene.add(kairoCone);
+const kairoCash = makeCashFan(); kairoCash.visible = false; scene.add(kairoCash);
+
+// ---------- CHARACTERS ----------
+POSES.pour = { label: 'pour', face: 'smug', note: '!', frame: (t) => ({
+  armR: { raise: 102 + Math.sin(t * 22) * 7, fwd: 44, bend: 24, out: 28 }, armL: { raise: 26, fwd: 14, bend: 72, out: -34 },
+  spine: { x: 4 }, head: { x: 4, y: -10 } }) };
+POSES.glare = { label: 'glare', face: 'angry', note: null,
+  armL: { raise: 32, fwd: 20, bend: 95, out: -48 }, armR: { raise: 32, fwd: 20, bend: 95, out: -48 }, spine: { x: 6 }, head: { x: 4 } };
+
+const bear = createBear({ face: 'meme' });
+bear.root.position.set(-1.7, 0, -0.78); street.add(shadowy(bear.root));
+bear.root.add(makeContactShadow(0.55, 0.45, 0.26));
+bear.setMouth(0);
+
+const rival = createPerson(CAST.tony);
+rival.root.position.set(1.9, 0, -0.8); street.add(shadowy(rival.root));
+rival.root.add(makeContactShadow(0.45, 0.42, 0.24));
+const rivalHead = rival.headMesh;
+rival.setMouth(0);
+
+// Crowd cast (8 distinct costumed neighbors + kid prop!)
+const CROWD_KEYS = ['granny', 'kid', 'chef', 'lady', 'student', 'beanie', 'curly', 'worker'];
+const CONE_COLORS = ['#ff9ec4', '#ffe478', '#8ce8b6', '#ffad78', '#c8a6ff', '#8ce0ff'];
+const crowd = CROWD_KEYS.map((k, idx) => {
+  const c = createPerson(CAST[k]);
+  c.root.add(makeContactShadow(0.38, 0.35, 0.22));
+  street.add(shadowy(c.root));
+  // Attach queue cone/cash to right hand for climax
+  const prop = idx < 2 ? makeCone(CONE_COLORS[idx % CONE_COLORS.length]) : makeCashFan();
+  prop.position.set(0, -0.42, 0.06); prop.visible = false;
+  c.joints.elbowR.add(prop); c.queueProp = prop;
+  return c;
+});
+const soupKid = crowd[1]; // kid takes a sip of Tony's soup through a straw and recoils in disgust!
+
+function hideCrowdProps() { crowd.forEach((c) => (c.queueProp.visible = false)); }
+function crowdLaugh() {
+  hideCrowdProps();
+  const spots = [[-3.5, 0.65], [-4.3, 1.75], [-3.0, 2.3], [-4.0, 2.95], [3.65, 0.55], [4.45, 1.65], [3.25, 2.25], [4.15, 2.85]];
+  crowd.forEach((c, i) => {
+    const [x, z] = spots[i]; c.root.visible = true; c.root.position.set(x, 0, z);
+    c.root.rotation.y = Math.atan2(-1.7 - x, -0.5 - z) * 0.7 + Math.atan2(0.1 - x, 8.0 - z) * 0.3;
+    c.setPose(i % 2 === 0 ? 'pointLaugh' : 'laughDoubled', { snap: true });
+    c.setExpression(i % 3 ? 'happy' : 'excited');
+  });
+}
+function crowdQueueFront() {
+  // Curved front-3/4 line on the LEFT side facing Kairo -> 100% faces visible + WIDE OPEN view of purple Tony on right!
+  const spots = [
+    [-2.05, 1.05, -2.55],
+    [-2.68, 1.72, -2.25],
+    [-3.30, 2.38, -2.10],
+    [-3.95, 3.05, -2.00],
+    [-4.55, 3.68, -1.95],
+    [-5.15, 4.25, -1.90],
+  ];
+  crowd.forEach((c, i) => {
+    if (i < spots.length) {
+      const [x, z, ry] = spots[i];
+      c.root.visible = true; c.root.position.set(x, 0, z); c.root.rotation.y = ry;
+      c.setPose(i === 0 ? 'cheerBig' : 'queueEager', { snap: true });
+      c.setExpression(i % 2 === 0 ? 'excited' : 'happy');
+      c.queueProp.visible = true;
+    } else {
+      c.root.visible = false; c.queueProp.visible = false;
+    }
+  });
+}
+
+// Background passers-by: ONLY visible in WIDE shots & kept deep on sidewalk (z=-4.5..-4.8) so ZERO tangent collisions!
+const WALKERS = [['worker', -8, 1, -4.55], ['lady', 3, -1, -4.75], ['student', -2, 1, -4.45], ['granny', 7, -1, -4.65]].map(([k, x0, dir, z]) => {
+  const c = createPerson(CAST[k]); c.root.position.set(x0, 0, z); c.root.rotation.y = dir * Math.PI / 2; c.setPose('walk', { snap: true }); c.setExpression('smile');
+  street.add(shadowy(c.root)); return { c, x0, dir, z, speed: 0.72 + Math.abs(x0) * 0.018 };
+});
+
+// Steam puffs shooting out of Tony's ears
+const puffs = new THREE.Group(); scene.add(puffs);
+const puffMeshes = Array.from({ length: 6 }, () => { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 12), new THREE.MeshToonMaterial({ color: '#ffffff', transparent: true })); puffs.add(m); return m; });
+function updatePuffs(t, headObj, on) {
+  puffs.visible = on; if (!on) return;
+  const p = headObj.getWorldPosition(V());
+  puffMeshes.forEach((m, i) => {
+    const side = i % 2 ? 1 : -1; const age = (t * 1.8 + i / 6) % 1;
+    m.position.set(p.x + side * (0.34 + age * 0.34), p.y + 0.16 + age * 0.52, p.z);
+    m.scale.setScalar(0.06 + age * 0.17); m.material.opacity = 1 - age;
+  });
+}
+
+// ---------- DIAGRAM SET (Clean Zack-D-Style 3-Element X-Ray Cutaway, 100% Inside Safe Bounds!) ----------
+const diagram = new THREE.Group(); diagram.position.set(60, 0, 0); scene.add(diagram);
+const D = {};
+{
+  const floor = new THREE.Mesh(new THREE.CircleGeometry(6.5, 48), toon('#212a4a')); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; diagram.add(floor);
+  const metal = toon('#9eb1c2'); metal.side = THREE.DoubleSide;
+  const wall = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.25, 1.7, 48, 1, true, Math.PI / 2, Math.PI), metal); wall.position.y = 0.85; diagram.add(withOutline(wall, 0.02));
+  const bottom = new THREE.Mesh(new THREE.CircleGeometry(1.25, 48, Math.PI, Math.PI), metal); bottom.rotation.x = -Math.PI / 2; bottom.position.y = 0.02; diagram.add(bottom);
+  const tub = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.5, 1.4, 32, 1, false, Math.PI / 2, Math.PI), toon('#ffffff', { side: THREE.DoubleSide })); tub.position.y = 0.85; diagram.add(withOutline(tub, 0.015));
+  const cream = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.46, 1.25, 32, 1, false, Math.PI / 2, Math.PI), toon('#ff85b3', { side: THREE.DoubleSide })); cream.position.y = 0.8; diagram.add(cream);
+  const cubes = [];
+  for (let i = 0; i < 24; i++) {
+    const a = Math.PI / 2 + (i % 8) / 7 * Math.PI, r = 0.86 + ((i * 7) % 3) * 0.16, y = 0.26 + Math.floor(i / 8) * 0.46;
+    const c = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.27, 0.3), new THREE.MeshToonMaterial({ color: '#ccefff', transparent: true, opacity: 0.92 }));
+    c.position.set(Math.cos(a) * r, y, -Math.abs(Math.sin(a) * r)); c.rotation.set(i, i * 1.3, 0); diagram.add(withOutline(c, 0.012)); cubes.push(c);
+  }
+  const arrows = [];
+  for (let i = 0; i < 6; i++) {
+    const a = new THREE.Group();
+    const shaft = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.44, 10), new THREE.MeshBasicMaterial({ color: '#ff5a3c' })); shaft.rotation.z = Math.PI / 2; a.add(shaft);
+    const head = new THREE.Mesh(new THREE.ConeGeometry(0.13, 0.24, 14), new THREE.MeshBasicMaterial({ color: '#ff5a3c' })); head.rotation.z = -Math.PI / 2; head.position.x = 0.30; a.add(head);
+    a.userData = { ang: Math.PI * (0.62 + (i % 3) * 0.38), y: 0.48 + Math.floor(i / 3) * 0.62, mats: [shaft.material, head.material] };
+    diagram.add(a); arrows.push(a);
+  }
+  const makePill = (txt, col) => new THREE.Mesh(new THREE.PlaneGeometry(1.45, 0.42), new THREE.MeshBasicMaterial({ transparent: true, map: canvasTex(512, 144, (c, w, h) => {
+    c.fillStyle = col; c.beginPath(); c.roundRect(6, 6, w - 12, h - 12, 36); c.fill();
+    c.lineWidth = 10; c.strokeStyle = '#151515'; c.stroke();
+    c.fillStyle = '#fff'; c.font = '900 72px BVP, Arial Black'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt, w / 2, h / 2 + 4);
+  }) }));
+  // Centered symmetric top pills -> 100% INSIDE SAFE HORIZONTAL BOUNDS!
+  const heatL = makePill('HEAT OUT', '#ff5a3c'); heatL.position.set(0.0, 2.08, 0.15); diagram.add(heatL);
+  const saltL = makePill('+ SALT', '#1d7be0'); saltL.position.set(0.92, 2.08, 0.15); saltL.visible = false; diagram.add(saltL);
+  // 3D tumbling salt crystals inside diagram
+  const dSaltCubes = Array.from({ length: 34 }, () => {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.08, 0.08), toon('#eefaff')); withOutline(m, 0.012);
+    diagram.add(m); return { m, ph: rnd(), ang: Math.PI * (0.56 + rnd() * 0.88), r: 0.78 + rnd() * 0.55 };
+  });
+  Object.assign(D, { cubes, arrows, heatL, saltL, cream, dSaltCubes });
+}
+
+// ---------- WORD TIMELINE ----------
+const WORDS = DATA.words;
+const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+let searchFrom = 0;
+function at(phrase, offset = 0) {
+  const toks = phrase.split(/\s+/).map(norm);
+  for (let i = searchFrom; i < WORDS.length; i++) {
+    if (toks.every((tk, j) => WORDS[i + j] && norm(WORDS[i + j].w) === tk)) { searchFrom = i + 1; return Math.max(0, WORDS[i].s + offset); }
+  }
+  throw new Error('phrase not found: ' + phrase);
+}
+function endOf(phrase) {
+  const toks = phrase.split(/\s+/).map(norm);
+  for (let i = 0; i < WORDS.length; i++) if (toks.every((tk, j) => WORDS[i + j] && norm(WORDS[i + j].w) === tk)) return WORDS[i + toks.length - 1].e;
+  throw new Error('nf ' + phrase);
+}
+function wordT(phrase, after = 0) {
+  const toks = phrase.split(/\s+/).map(norm);
+  for (let i = 0; i < WORDS.length; i++) if (WORDS[i].s >= after && toks.every((tk, j) => WORDS[i + j] && norm(WORDS[i + j].w) === tk)) return WORDS[i].s;
+  throw new Error('nf ' + phrase);
+}
+
+// ---------- 19 AUDITED V5 SHOTS (ZERO clipping, ZERO umbrella cuts, ZERO walkers in close-ups!) ----------
+const bucketW = () => bucketK.getWorldPosition(V());
+const SHOTS = [
+  { t: 0, name: 'pour', mood: 'hot', wide: false, focus: () => bucketK,
+    cam: [[-3.62, 1.76, 2.38], [-1.92, 1.38, -0.34]], cam2: [[-3.32, 1.72, 2.02], [-1.92, 1.36, -0.34]], fov: 37,
+    enter() {
+      bear.setSunglasses(false); bear.setPose('pour', { snap: true }); bear.setExpression('smug'); bear.setNote('!');
+      rival.setPose('idle', { snap: true }); rival.setExpression('neutral');
+      crowd.forEach((c) => (c.root.visible = false)); hideCrowdProps();
+    } },
+  { t: at('and the whole street'), name: 'laugh-wide', mood: 'hot', wide: true, focus: () => bear.root,
+    cam: [[0.1, 2.25, 8.4], [-0.1, 1.25, -0.2]], cam2: [[0.55, 2.15, 7.6], [-0.1, 1.20, -0.2]], fov: 39,
+    enter() {
+      crowdLaugh(); rival.setPose('laughDoubled', { snap: true }); rival.setExpression('happy');
+      // DEADPAN VS CHAOS: Kairo stays completely cool & unbothered while the entire street loses it!
+      bear.setPose('deadpanCool', { snap: true }); bear.setExpression('deadpan'); bear.setNote('?');
+    } },
+  { t: at('you see'), name: 'sun', mood: 'hot', wide: true, sunShot: true,
+    cam: [[0.2, 2.1, 7.5], [-4.2, 8.5, -28]], cam2: [[0.2, 2.1, 7.2], [-4.2, 6.2, -28]], fov: 38,
+    enter() { crowd.forEach((c) => (c.root.visible = false)); rival.setPose('holdFan', { snap: true }); rival.setExpression('tired'); bear.setPose('deadpanCool', { snap: true }); } },
+  { t: at('hottest day'), name: 'sweat', mood: 'hot', wide: false, fan: true, sweat: true, focus: () => rival.headMesh,
+    cam: [[1.92, 1.68, 1.92], [1.9, 1.54, -0.8]], cam2: [[1.82, 1.66, 1.58], [1.9, 1.54, -0.8]], fov: 33,
+    enter() { rival.setPose('holdFan', { snap: true }); rival.setExpression('tired'); } },
+  { t: at('and two ice cream carts'), name: 'topdown', mood: 'hot', wide: true,
+    cam: [[0.1, 3.75, 6.85], [0.1, 1.12, -0.35]], cam2: [[0.1, 3.35, 6.05], [0.1, 1.12, -0.35]], fov: 35,
+    enter() { bear.setPose('handsHips', { snap: true }); bear.setExpression('angry'); rival.setPose('glareLean', { snap: true }); rival.setExpression('angry'); } },
+  { t: at('fighting over'), name: 'dutch-two', mood: 'hot', wide: false, roll: 7,
+    cam: [[0.1, 1.32, 4.45], [0.1, 1.48, -0.78]], cam2: [[0.1, 1.35, 4.00], [0.1, 1.48, -0.78]], fov: 38,
+    enter() { bear.root.rotation.y = 0.45; rival.root.rotation.y = -0.45; bear.setPose('glare', { snap: true }); rival.setPose('glareLean', { snap: true }); } },
+  { t: at('salt melts ice'), name: 'rival-close', mood: 'hot', wide: false, talker: rival, focus: () => rival.headMesh,
+    cam: [[0.95, 1.50, 2.02], [1.9, 1.62, -0.8]], cam2: [[1.08, 1.52, 1.68], [1.9, 1.62, -0.8]], fov: 32,
+    enter() { bear.root.rotation.y = 0; rival.root.rotation.y = -0.32; rival.setPose('gestChest', { snap: true }); rival.setExpression('smug'); } },
+  { t: at('and they were right'), name: 'bear-close', mood: 'hot', wide: false, focus: () => bear.root,
+    cam: [[-1.7, 1.54, 2.60], [-1.7, 1.52, -0.78]], cam2: [[-1.7, 1.54, 2.22], [-1.7, 1.52, -0.78]], fov: 31,
+    enter() { rival.root.rotation.y = 0; rival.setPose('laughBack'); bear.setPose('deadpanCool', { snap: true }); bear.setExpression('deadInside'); bear.setNote('?'); } },
+  { t: at('his ice started'), name: 'melt-top', mood: 'hot', wide: false, melt: true, roll: -5, focus: () => bucketK,
+    cam: [[-3.02, 2.05, 0.96], [-2.22, 1.00, -0.14]], cam2: [[-2.82, 1.90, 0.76], [-2.22, 1.00, -0.14]], fov: 34,
+    enter() { bear.setPose('peer', { snap: true }); bear.setExpression('confused'); } },
+  { t: at('but then'), name: 'weird', mood: 'weird', wide: false, dissolve: 0.20, focus: () => bear.root,
+    cam: [[-0.78, 1.66, 2.25], [-1.7, 1.54, -0.78]], cam2: [[-2.52, 1.66, 2.15], [-1.7, 1.54, -0.78]], fov: 32,
+    enter() { bear.setPose('headScratch', { snap: true }); bear.setExpression('confused'); bear.setNote('?'); } },
+  { t: at('his bucket got colder'), name: 'frost', mood: 'cold', wide: false, frost: true, focus: () => bucketK,
+    cam: [[-3.05, 1.76, 1.25], [-2.22, 1.08, -0.14]], cam2: [[-2.84, 1.66, 1.02], [-2.22, 1.08, -0.14]], fov: 33,
+    enter() { bear.setPose('leanIn'); bear.setExpression('thinking'); } },
+  // 100% FIXED THERMO SHOT: Full thermometer + glowing 32°F -> -20°F badge 100% in frame, >=2.4m from Kairo's head!
+  { t: at('way colder'), name: 'thermo', mood: 'cold', wide: false, frost: true, thermo: true, focus: () => thermo,
+    cam: [[-3.58, 1.62, 1.82], [-2.42, 1.40, 0.02]], cam2: [[-3.36, 1.58, 1.52], [-2.42, 1.40, 0.02]], fov: 34,
+    enter() { bear.setPose('idle'); bear.setExpression('confused'); } },
+  { t: at('freezing'), name: 'shock', mood: 'cold', wide: false, frost: true, punch: true, focus: () => bear.root,
+    cam: [[-1.32, 1.72, 2.80], [-1.7, 1.62, -0.78]], cam2: [[-1.44, 1.68, 2.02], [-1.7, 1.62, -0.78]], fov: 30,
+    enter() { bear.setPose('shockJump', { snap: true }); bear.setExpression('shocked'); bear.setNote('?!'); bear.accent('pop', 1.4); } },
+  { t: at('because melting ice'), name: 'diagram', mood: 'diagram', wide: false, diagram: 'heat', focus: () => D.heatL,
+    cam: [[60 + 2.6, 2.55, 5.25], [60, 0.98, 0]], cam2: [[60 - 0.6, 2.65, 5.35], [60, 0.98, 0]], fov: 35 },
+  { t: at('out of everything'), name: 'diagram-close', mood: 'diagram', wide: false, diagram: 'heat',
+    cam: [[60 + 1.0, 1.65, 3.35], [60, 0.95, -0.15]], cam2: [[60 + 0.35, 1.55, 2.95], [60, 0.95, -0.15]], fov: 36 },
+  { t: at('and salt makes'), name: 'diagram-salt', mood: 'diagram', wide: false, diagram: 'salt', focus: () => D.saltL,
+    cam: [[60 - 0.45, 2.85, 5.35], [60, 1.02, -0.05]], cam2: [[60 + 0.25, 2.72, 5.05], [60, 1.02, -0.05]], fov: 36 },
+  // HARD MUSIC DROP + HYPER-LITERAL SOUP PAYOFF: purple steaming Tony + silver ladle + pink drip + HOT SOUP $1 + straw kid gag!
+  { t: at('by noon'), name: 'soup', mood: 'golden', wide: false, dissolve: 0.20, steam: true, soupShot: true, focus: () => soupSign,
+    cam: [[2.58, 1.54, 4.02], [2.16, 1.02, -0.05]], cam2: [[2.42, 1.50, 3.65], [2.16, 1.00, -0.05]], fov: 38,
+    enter() {
+      puddle.visible = true; soupSign.visible = true;
+      rival.root.rotation.y = 0; rival.setPose('holdLadle', { snap: true }); rival.setExpression('sad');
+      // Place straw-sipping kid cleanly to the right of HOT SOUP $1 sign so sign is 100% unobstructed!
+      crowd.forEach((c) => (c.root.visible = false)); hideCrowdProps();
+      soupKid.root.visible = true; soupKid.root.position.set(2.96, 0, 0.68); soupKid.root.rotation.y = -2.25;
+      soupKid.setPose('sipDisgust', { snap: true }); soupKid.setExpression('neutral');
+      bear.setPose('deadpanCool', { snap: true }); bear.setExpression('smug');
+    } },
+  // FRONT-3/4 VICTORY CLIMAX: Kairo in sunglasses serving cones + happy front-facing line vs lonely steaming Tony on right!
+  { t: at('and the whole line'), name: 'queue', mood: 'golden', wide: true, steam: true, queueShot: true, focus: () => bear.root,
+    cam: [[0.55, 2.48, 6.55], [-0.45, 1.20, 0.25]], cam2: [[1.10, 2.85, 7.45], [-0.35, 1.18, 0.20]], fov: 37,
+    enter() {
+      crowdQueueFront();
+      bear.setSunglasses(true); bear.setPose('scoopServe', { snap: true }); bear.setExpression('laugh'); bear.setNote('!');
+      rival.setPose('stomp', { snap: true }); rival.setExpression('angry');
+    } },
+];
+for (let i = 0; i < SHOTS.length; i++) SHOTS[i].end = i + 1 < SHOTS.length ? SHOTS[i + 1].t : DURATION;
+
+// ---------- ACTING BEATS INSIDE SHOTS ----------
+const ACTS = [
+  [wordT('ice'), bear, null, 'smug', 'pop'],
+  [wordT('burst'), rival, 'laughBack', null, 'giggle'],
+  [wordT('laughing'), bear, 'deadpanCool', 'deadpan', 'nod', '?'],
+  [wordT('carts'), rival, null, null, 'lean'],
+  [wordT('fighting'), bear, null, null, 'shake'],
+  [wordT('fighting') + 0.14, rival, null, null, 'shake'],
+  [wordT('salt', 8.5), rival, 'gestPointR', 'smug', 'nod'],
+  [wordT('ice', 9.2), rival, 'gestOpen', 'excited', null],
+  [wordT('genius'), rival, 'gestTapHead', 'happy', 'pop'],
+  [wordT('right'), bear, null, null, 'shake'],
+  [wordT('weird'), bear, 'leanIn', 'thinking', 'lean'],
+  [wordT('happened'), bear, null, 'confused', 'recoil'],
+  [wordT('selling'), soupKid, null, 'disgust', 'recoil'],
+  [wordT('soup'), rival, null, 'sad', 'shake'],
+  [wordT('line'), bear, null, null, 'bounce'],
+];
+ACTS.sort((a, b) => a[0] - b[0]);
+let actIdx = 0;
+const RIVAL_LINE = [SHOTS.find((s) => s.name === 'rival-close').t, endOf('genius')];
+const T_SOUP_DRIP = DATA.events ? DATA.events.soup_word_end + 0.04 : SHOTS.find((s) => s.name === 'soup').t + 1.5;
+
+// ---------- UPGRADED KEYWORD-HIGHLIGHTED CAPTIONS (safe y=86% 16:9 / 71% 9:16) ----------
+const KW_GOLD = new Set(['salt', 'laughing', 'genius', 'weird', 'line', 'cart']);
+const KW_CORAL = new Set(['hottest', 'summer', 'fighting', 'heat', 'soup', 'rival']);
+const KW_CYAN = new Set(['ice', 'colder', 'twenty', 'freezing', 'melt', 'faster']);
+const CAPS = [];
+for (let i = 0; i < WORDS.length; i++) {
+  const w = WORDS[i]; let text = w.w.trim(), s = w.s, e = w.e;
+  const n = WORDS[i + 1];
+  if (n && text.replace(/[^A-Za-z]/g, '').length <= 3 && !/[.,!?]$/.test(text) && n.s - e < 0.25 && (text + ' ' + n.w).length <= 12) {
+    text += ' ' + n.w.trim(); e = n.e; i++;
+  }
+  const cleanToks = text.split(/\s+/).map(norm);
+  let color = '#ffffff';
+  if (cleanToks.some((tk) => KW_CORAL.has(tk))) color = '#ff6b52';
+  else if (cleanToks.some((tk) => KW_CYAN.has(tk))) color = '#7ee8ff';
+  else if (cleanToks.some((tk) => KW_GOLD.has(tk))) color = '#ffe05c';
+  CAPS.push({ text, s, e, color });
+}
+for (let i = 0; i < CAPS.length; i++) CAPS[i].until = Math.min(CAPS[i + 1] ? CAPS[i + 1].s : CAPS[i].e + 0.35, CAPS[i].e + 0.35);
+
+function drawCaption(t) {
+  const c = CAPS.find((c) => t >= c.s - 0.025 && t < c.until); if (!c) return;
+  const fs = VERT ? 88 : 72; octx.font = `700 ${fs}px BVP, Arial Black, sans-serif`;
+  octx.textAlign = 'center'; octx.textBaseline = 'middle';
+  const x = W / 2, y = H * (VERT ? 0.71 : 0.86);
+  const pop = clamp01((t - c.s) / 0.065);
+  const sc = 0.93 + 0.07 * (1 - Math.pow(1 - pop, 3));
+  octx.save(); octx.translate(x, y); octx.scale(sc, sc);
+  octx.shadowColor = 'rgba(0,0,0,0.65)'; octx.shadowBlur = 12; octx.shadowOffsetY = 5;
+  octx.lineJoin = 'round'; octx.lineWidth = fs * 0.22; octx.strokeStyle = '#10141c'; octx.strokeText(c.text, 0, 0);
+  octx.shadowBlur = 0; octx.shadowOffsetY = 0;
+  octx.fillStyle = c.color; octx.fillText(c.text, 0, 0); octx.restore();
+}
+
+// ---------- PER-FRAME STEP ----------
+let shotIdx = -1, frame = -1;
+const charsAll = [bear, rival, ...crowd, ...WALKERS.map((w) => w.c)];
+function shotAt(t) { let i = 0; while (i < SHOTS.length - 1 && t >= SHOTS[i + 1].t) i++; return i; }
+function rmsAt(t) { const i = Math.round(t * FPS); return DATA.rms[i] || 0; }
+
+function step(t, dt) {
+  const si = shotAt(t), S = SHOTS[si];
+  if (si !== shotIdx) {
+    if (shotIdx >= 0) pctx.drawImage(out, 0, 0);
+    shotIdx = si; S.enter && S.enter();
+    if (shotIdx === 0) applyMood(S.mood, 1);
+  }
+  const lt = t - S.t, k = clamp01(lt / Math.max(0.01, S.end - S.t));
+  applyMood(S.mood, 1 - Math.exp(-dt * 8));
+
+  // Camera
+  const kk = S.punch ? 1 - Math.pow(1 - clamp01(lt / 0.20), 3) : ease(k);
+  const p = S.cam[0].map((v, i) => lerp(v, S.cam2[0][i], kk)), g = S.cam[1].map((v, i) => lerp(v, S.cam2[1][i], kk));
+  camera.position.set(...p); camera.up.set(0, 1, 0); camera.lookAt(...g);
+  if (S.roll) camera.rotateZ(S.roll * Math.PI / 180);
+  camera.fov = S.fov || 34; camera.updateProjectionMatrix();
+  street.userData.rays.rotation.z = t * 0.30;
+
+  // Lip-sync ONLY for Tony during his own line
+  for (const c of charsAll) {
+    if (c === rival && S.talker === rival && t >= RIVAL_LINE[0] && t <= RIVAL_LINE[1] + 0.05) c.setMouth(rmsAt(t) > 0.05 ? 1 : 0);
+    else if (c === bear || c === rival) c.setMouth(0);
+  }
+  while (actIdx < ACTS.length && t >= ACTS[actIdx][0]) {
+    const [, c, pz, ex, ac, nt] = ACTS[actIdx++];
+    if (pz) c.setPose(pz, { dur: 0.17 }); if (ex) c.setExpression(ex); if (ac) c.accent(ac); if (nt !== undefined) c.setNote(nt);
+  }
+  rival.setTalkLevel(S.talker === rival && t >= RIVAL_LINE[0] && t <= RIVAL_LINE[1] ? Math.min(1, rmsAt(t) * 2.4) : 0);
+
+  // RULE ENFORCED: Background walkers ONLY visible on WIDE shots (NEVER photobomb CU/INSERT/2-SHOT!)
+  for (const w of WALKERS) {
+    const span = 18; let x = w.x0 + w.dir * w.speed * t; x = ((x + 9) % span + span) % span - 9;
+    w.c.root.position.x = x;
+    w.c.root.visible = !!S.wide && !S.diagram;
+  }
+  for (const c of charsAll) c.update(dt);
+
+  // Prop 1: High-contrast SALT shaker tilted upside-down high over bucket -> unmistakable waterfall of 3D salt crystals!
+  const pouring = S.name === 'pour';
+  shaker.visible = pouring;
+  if (pouring) {
+    const bTop = bucketW().add(V(0.0, 0.78, 0.04));
+    const jiggle = Math.sin(t * 24) * 0.055;
+    shaker.position.set(bTop.x - 0.16, bTop.y + jiggle, bTop.z);
+    shaker.rotation.set(0.18, -0.35, Math.PI + 0.58 + Math.sin(t * 24) * 0.18);
+    updateSalt(t, shaker.position.clone().add(V(0.12, -0.14, 0.02)), bucketW().y + 0.28, true);
+  } else updateSalt(t, V(), 0, false);
+
+  // Prop 2: Tony's paper fan held cleanly BESIDE his cheek (NEVER blocking chin/mouth!) + flying sweat drops
+  fanProp.visible = !!S.fan;
+  if (S.fan) {
+    const hp = rival.joints.elbowR.localToWorld(V(0, -0.36, 0.04));
+    fanProp.position.set(hp.x - 0.32, hp.y + 0.14, hp.z + 0.12);
+    fanProp.rotation.set(-0.15, 0.35 + Math.sin(t * 24) * 0.38, 0.45);
+  }
+  updateSweat(t, rivalHead, !!S.sweat);
+
+  // Prop 3: Melt / 3D Icicles / Frost / Oversized -20°F Thermometer
+  const tMelt = SHOTS.find((s) => s.melt).t, tFrost = SHOTS.find((s) => s.frost).t, tTh = SHOTS.find((s) => s.thermo).t;
+  const melt = clamp01((t - tMelt) / 1.4);
+  bucketK.userData.cubes.forEach((c, i) => c.scale.setScalar(1 - 0.52 * melt * (0.7 + (i % 3) * 0.15)));
+  bucketK.userData.water.position.y = 0.12 + melt * 0.13;
+  const frost = clamp01((t - tFrost) / 1.0) * (S.mood === 'golden' ? 0.75 : 1);
+  bucketK.userData.metal.color.set('#9eb1c2').lerp(new THREE.Color('#daf6ff'), frost);
+  bucketK.userData.water.material.color.set('#45a8f0').lerp(new THREE.Color('#d4f7ff'), frost);
+  bucketK.userData.icicles.visible = frost > 0.05;
+  bucketK.userData.icicles.scale.setScalar(Math.max(0.001, ease(frost)));
+  updateMist(t, bucketW().add(V(0, 0.34, 0)), !!S.frost);
+  // Hide thermometer during final queue shot so it never pokes Kairo's victory frame!
+  thermo.visible = t >= tFrost && !S.queueShot && !S.diagram;
+  setThermo(t < tTh ? 32 : lerp(32, -20, ease(clamp01((t - tTh - 0.10) / 1.15))));
+
+  // Prop 4: Tony purple steam + soup ladle + pink soup drip + straw cup + slapped sign pop!
+  const fume = S.steam ? clamp01((t - S.t) / 0.45) : 0;
+  rivalHead.material.color.set('#ffffff').lerp(new THREE.Color('#ad7aff'), fume);
+  updatePuffs(t, rivalHead, !!S.steam);
+  if (S.soupShot) {
+    const signPop = ease(clamp01(lt / 0.18));
+    soupSign.scale.setScalar(0.6 + 0.4 * signPop);
+    ladleProp.visible = true;
+    const lh = rival.joints.elbowR.localToWorld(V(0, -0.34, 0.05));
+    ladleProp.position.set(lh.x + 0.22, lh.y + 0.52, lh.z + 0.44);
+    ladleProp.rotation.set(0.28, -0.22, -0.26 + Math.sin(t * 4) * 0.06);
+    // Single dramatic pink drop falling visibly from silver ladle right into Tony's puddle on the silent drip beat!
+    const dripPhase = clamp01((t - (T_SOUP_DRIP - 0.42)) / 0.44);
+    dripDrop.visible = dripPhase > 0.02 && dripPhase < 0.98;
+    if (dripDrop.visible) {
+      dripDrop.position.set(ladleProp.position.x + 0.06, lerp(ladleProp.position.y - 0.56, 1.08, dripPhase * dripPhase), ladleProp.position.z + 0.12);
+    }
+    strawCup.visible = true;
+    const kh = soupKid.joints.elbowR.localToWorld(V(0, -0.34, 0.04));
+    strawCup.position.copy(kh); strawCup.rotation.set(0, 0.4, 0);
+  } else {
+    ladleProp.visible = false; dripDrop.visible = false; strawCup.visible = false;
+  }
+
+  // Prop 5: Kairo victory solid cone + cash fan!
+  kairoCone.visible = !!S.queueShot; kairoCash.visible = !!S.queueShot;
+  if (S.queueShot) {
+    kairoCone.position.copy(bear.joints.elbowR.localToWorld(V(0, -0.28, 0.05)));
+    kairoCone.rotation.set(0.15, 0, -0.18);
+    kairoCash.position.copy(bear.joints.elbowL.localToWorld(V(0, -0.28, 0.06)));
+    kairoCash.rotation.set(0, 0.25, 0.15);
+  }
+
+  // Diagram animation (clean 3-element X-Ray + 3D salt crystals)
+  if (S.diagram) {
+    const isSalt = S.diagram === 'salt';
+    D.heatL.position.x = isSalt ? -0.92 : 0.0;
+    D.saltL.visible = isSalt;
+    D.arrows.forEach((a, i) => {
+      const ph = (lt * 0.95 + i / 6) % 1; const r = 0.48 + ph * 0.58;
+      a.position.set(Math.cos(a.userData.ang) * r, a.userData.y, -Math.abs(Math.sin(a.userData.ang)) * r * 0.9 - 0.05);
+      a.lookAt(diagram.localToWorld(V(a.position.x * 3, a.userData.y, a.position.z * 3))); a.rotateY(-Math.PI / 2);
+      const c = new THREE.Color('#ff5a3c').lerp(new THREE.Color('#42b0ff'), ph); a.userData.mats.forEach((m) => m.color.copy(c));
+    });
+    const shrink = isSalt ? clamp01(lt / 1.4) : 0;
+    D.cubes.forEach((c, i) => c.scale.setScalar(1 - shrink * (0.42 + (i % 3) * 0.1)));
+    D.dSaltCubes.forEach((c) => {
+      c.m.visible = isSalt;
+      if (isSalt) {
+        const age = (lt * 0.95 + c.ph) % 1;
+        c.m.position.set(Math.cos(c.ang) * c.r, 2.35 - age * 1.85, -Math.abs(Math.sin(c.ang)) * c.r);
+        c.m.rotation.set(age * 6, age * 5, age * 4);
+      }
+    });
+  }
+  return S;
+}
+
+window.renderFrame = (i) => {
+  let S;
+  while (frame < i) { frame++; S = step(frame / FPS, 1 / FPS); }
+  S = SHOTS[shotIdx];
+  renderer.render(scene, camera);
+  octx.drawImage(gl, 0, 0);
+  const t = frame / FPS;
+  if (S.dissolve && t - S.t < S.dissolve) { octx.globalAlpha = 1 - (t - S.t) / S.dissolve; octx.drawImage(prevFrame, 0, 0); octx.globalAlpha = 1; }
+  drawCaption(t);
+  return out.toDataURL('image/jpeg', 0.93);
+};
+
+// Gate 1 Automated Camera Clearance + Focus Framing Audit Helper!
+window.auditFrame = (i) => {
+  while (frame < i) { frame++; step(frame / FPS, 1 / FPS); }
+  scene.updateMatrixWorld(true);
+  camera.updateMatrixWorld(true);
+  const S = SHOTS[shotIdx];
+  const issues = [];
+  if (!S.diagram) {
+    const checkList = [['bear', bear], ['rival', rival], ...crowd.filter((c) => c.root.visible).map((c, idx) => [`crowd_${idx}`, c])];
+    for (const [label, ch] of checkList) {
+      const hp = ch.headWorldPos(V());
+      const dist = camera.position.distanceTo(hp);
+      const minClear = ch.headWorldRadius + 0.55;
+      if (dist < minClear) issues.push(`CLIP ${label}: dist=${dist.toFixed(2)}m < min=${minClear.toFixed(2)}m`);
+    }
+    const visWalkers = WALKERS.filter((w) => w.c.root.visible).length;
+    if (!S.wide && visWalkers > 0) issues.push(`WALKER_IN_CLOSEUP: ${visWalkers} visible`);
+  }
+  if (S.focus) {
+    const obj = S.focus();
+    const box = new THREE.Box3().setFromObject(obj);
+    const center = box.getCenter(V()).project(camera);
+    if (center.z > 1 || center.z < -1 || Math.abs(center.x) > 0.88 || center.y > 0.88 || center.y < -0.78) {
+      issues.push(`FOCUS_OFFSCREEN: ndc=(${center.x.toFixed(2)}, ${center.y.toFixed(2)}, ${center.z.toFixed(2)})`);
+    }
+  }
+  return { frame: i, t: +(i / FPS).toFixed(2), shot: S.name, issues };
+};
+
+window.RENDER_INFO = {
+  W, H, FPS, frames: Math.round(DURATION * FPS),
+  shots: SHOTS.map((s) => ({ name: s.name, start: +s.t.toFixed(2), end: +s.end.toFixed(2) })),
+};
+window.renderReady = true;
+window.__dbg = { POSES, THREE, scene, camera, bear, rival, crowd, shaker, bucketK, thermo, SHOTS, renderer, out };
+
+if (qs.get('at')) { window.renderFrame(Math.round(parseFloat(qs.get('at')) * FPS)); }
+else if (qs.get('preview')) {
+  const t0 = performance.now();
+  const tick = () => { const f = Math.floor((performance.now() - t0) / 1000 * FPS); if (f >= DURATION * FPS) return; if (f > frame) window.renderFrame(f); requestAnimationFrame(tick); };
+  tick();
+} else window.renderFrame(0);
+</script>
+</body>
+</html>

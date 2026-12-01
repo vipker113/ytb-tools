@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Kairo cast lineup</title>
+<style>html,body{margin:0;background:#f6e2c6;overflow:hidden}canvas{display:block;width:100vw;height:auto}</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" } }</script>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+// Lineup of the costumed side cast (characters.js) next to Gấu Kairo. ?pose=laughHold etc.
+import * as THREE from 'three';
+import { createBear } from './mascot-bear.js';
+import { createPerson, CAST } from './characters.js';
+const W = 1920, H = 820;
+const r = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H, false);
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#f6e2c6');
+scene.add(new THREE.HemisphereLight(0xffffff, 0xd8c3a5, 1.3)); const sun = new THREE.DirectionalLight(0xffffff, 2); sun.position.set(3, 6, 6); scene.add(sun);
+const cam = new THREE.PerspectiveCamera(24, W / H, 0.1, 100); cam.position.set(0, 1.3, 15); cam.lookAt(0, 1.0, 0);
+const chars = [];
+const bear = createBear({ face: 'meme' }); bear.root.position.x = -8.2; scene.add(bear.root); chars.push(bear);
+Object.entries(CAST).forEach(([name, o], i) => { const p = createPerson(o); p.root.position.x = -6.6 + i * 1.5; scene.add(p.root); p.setExpression(['smile', 'happy', 'smug', 'excited'][i % 4]); chars.push(p); });
+const pose = new URLSearchParams(location.search).get('pose');
+if (pose) chars.forEach((c) => c.setPose(pose, { snap: true }));
+let t = 0; for (let i = 0; i < 20; i++) chars.forEach((c) => c.update(1 / 30));
+r.render(scene, cam);
+</script></body></html>

@@ -1,0 +1,20 @@
+# file|startSec|gainDb|maxLenSec[|loop]
+139_city_traffic_bed.mp3|0.00|-27|29.47|loop
+96_crowd_murmur_cafe.mp3|0.00|-29|29.47|loop
+139_city_traffic_bed.mp3|47.89|-26|4.55|loop
+96_crowd_murmur_cafe.mp3|47.89|-25|4.55|loop
+/Applications/code/science-knowledge/ytb-tools/episodes/test-gau-kairo-3d/v6/salt_shake_v6.wav|0.10|-10|1.40
+02_whoosh_card.mp3|4.20|-17|0.42
+129_cartoon_pop_clean.mp3|12.83|-15|0.38
+59_cartoon_blink.mp3|14.51|-16|0.42
+122_glass_toast_clink.mp3|19.20|-15|0.48
+133_tympani_bing_reveal.mp3|21.18|-15|0.72
+121_glass_shatter_small.mp3|23.38|-15|0.60
+108_power_down_mute_sweep.mp3|26.15|-15|0.72
+128_chapter_whoosh_clean.mp3|29.47|-17|0.55
+/Applications/code/science-knowledge/ytb-tools/episodes/test-gau-kairo-3d/v6/salt_shake_v6.wav|34.74|-12|1.15
+129_cartoon_pop_clean.mp3|42.29|-16|0.35
+/Applications/code/science-knowledge/ytb-tools/episodes/test-gau-kairo-3d/v6/soup_drip_v6.wav|47.61|-8|0.28
+32_footsteps.mp3|47.94|-15|1.20
+06_cash_register.mp3|49.44|-13|0.85
+59_cartoon_blink.mp3|51.00|-14|0.42

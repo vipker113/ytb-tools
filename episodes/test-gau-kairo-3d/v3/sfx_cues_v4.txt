@@ -1,0 +1,23 @@
+# file|startSec|gainDb|maxLenSec[|loop]  (relative to public/kairo-stickman/sfx)
+# --- ambience beds: the street is never silent (benchmark noise floor ~-26 dB) ---
+139_city_traffic_bed.mp3|0.00|-22|21.28|loop
+96_crowd_murmur_cafe.mp3|0.00|-24|21.28|loop
+139_city_traffic_bed.mp3|26.40|-22|6.27|loop
+96_crowd_murmur_cafe.mp3|26.40|-22|6.27|loop
+# --- foley + gags on the actions ---
+24_coffee_pour.mp3|0.15|-16|1.3
+122_glass_toast_clink.mp3|1.48|-18|0.5
+mixkit/mk_crowd_laugh.mp3|1.95|-9|1.9
+02_whoosh_card.mp3|6.58|-15|0.5
+mixkit/mk_boing_hit.mp3|10.84|-17|0.5
+130_cartoon_deflate_fail.mp3|12.10|-13|1.0
+mixkit/mk_toy_whistle.mp3|15.05|-13|1.1
+54_sparkle_chime.mp3|16.96|-18|1.0
+mixkit/mk_falling_whistle.mp3|18.70|-12|1.5
+05_record_scratch.mp3|20.62|-6|0.55
+128_chapter_whoosh_clean.mp3|21.28|-18|0.6
+mixkit/mk_fast_splat.mp3|26.42|-10|0.6
+mixkit/mk_trombone_disappoint.mp3|27.90|-14|1.2
+32_footsteps.mp3|28.50|-16|1.6
+mixkit/mk_crowd_laugh_applause.mp3|29.40|-15|3.2
+06_cash_register.mp3|30.56|-12|1.2
