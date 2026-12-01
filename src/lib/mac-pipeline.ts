@@ -1,5 +1,6 @@
 import { execFile } from "node:child_process";
 import { randomUUID } from "node:crypto";
+import { existsSync } from "node:fs";
 import { readdir, readFile, stat, unlink, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -12,9 +13,22 @@ import type {
 
 const execFileAsync = promisify(execFile);
 
+function resolveDefaultChannelOutputRoot(): string {
+  const directSibling = path.resolve(process.cwd(), "..", "youtube-shorts-channel", "output");
+  if (existsSync(directSibling)) return directSibling;
+  const scienceRepoSibling = path.resolve(
+    process.cwd(),
+    "..",
+    "science-knowledge",
+    "youtube-shorts-channel",
+    "output"
+  );
+  if (existsSync(scienceRepoSibling)) return scienceRepoSibling;
+  return directSibling;
+}
+
 export const DEFAULT_MAC_OUTPUT_ROOT =
-  process.env.MAC_PIPELINE_OUTPUT_DIR ||
-  path.resolve(process.cwd(), "..", "youtube-shorts-channel", "output");
+  process.env.MAC_PIPELINE_OUTPUT_DIR || resolveDefaultChannelOutputRoot();
 
 export type MacThumbVariant = "primary" | "variant_b" | "variant_c";
 

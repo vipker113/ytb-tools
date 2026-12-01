@@ -1,6 +1,5 @@
 import fs from "node:fs";
 import path from "node:path";
-import { Readable } from "node:stream";
 import type { NextRequest } from "next/server";
 import {
   ensureSessionDir,
@@ -8,6 +7,52 @@ import {
   isAllowedAudioFile,
   isAllowedVideoFile,
 } from "@/lib/reup-studio-server";
+
+function createSafeFileReadableStream(
+  absPath: string,
+  opts?: { start?: number; end?: number }
+): ReadableStream<Uint8Array> {
+  let nodeStream: fs.ReadStream | null = null;
+  let closed = false;
+
+  return new ReadableStream<Uint8Array>({
+    start(controller) {
+      nodeStream = fs.createReadStream(absPath, opts);
+      nodeStream.on("data", (chunk: Buffer | string) => {
+        if (closed) return;
+        try {
+          const buf = typeof chunk === "string" ? Buffer.from(chunk) : chunk;
+          controller.enqueue(new Uint8Array(buf.buffer, buf.byteOffset, buf.byteLength));
+        } catch {
+          closed = true;
+          nodeStream?.destroy();
+        }
+      });
+      nodeStream.on("end", () => {
+        if (closed) return;
+        closed = true;
+        try {
+          controller.close();
+        } catch {
+          // Stream already closed by client abort
+        }
+      });
+      nodeStream.on("error", (err) => {
+        if (closed) return;
+        closed = true;
+        try {
+          controller.error(err);
+        } catch {
+          // Ignore post-close error
+        }
+      });
+    },
+    cancel() {
+      closed = true;
+      nodeStream?.destroy();
+    },
+  });
+}
 
 function getMimeType(filePath: string): string {
   const ext = path.extname(filePath).toLowerCase();
@@ -65,8 +110,7 @@ function streamFileWithRange(
     const start = Number.parseInt(parts[0], 10);
     const end = parts[1] ? Number.parseInt(parts[1], 10) : fileSize - 1;
     const chunkSize = end - start + 1;
-    const stream = fs.createReadStream(absPath, { start, end });
-    return new Response(Readable.toWeb(stream) as ReadableStream, {
+    return new Response(createSafeFileReadableStream(absPath, { start, end }) as BodyInit, {
       status: 206,
       headers: {
         "Content-Range": `bytes ${start}-${end}/${fileSize}`,
@@ -78,8 +122,7 @@ function streamFileWithRange(
     });
   }
 
-  const stream = fs.createReadStream(absPath);
-  return new Response(Readable.toWeb(stream) as ReadableStream, {
+  return new Response(createSafeFileReadableStream(absPath) as BodyInit, {
     status: 200,
     headers: {
       "Content-Length": String(fileSize),

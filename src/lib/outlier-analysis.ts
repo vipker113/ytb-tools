@@ -1,4 +1,5 @@
 import { execFile } from "node:child_process";
+import { existsSync } from "node:fs";
 import { mkdir, readFile, realpath, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
@@ -9,19 +10,28 @@ export const OUTLIER_VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 const SAFE_OUTLIER_MEDIA_RE =
   /^(?:contact_sheet\.jpg|keyframes\/[A-Za-z0-9_-]{1,32}\.jpg)$/;
 
-export const DEFAULT_CHANNEL_ROOT = path.resolve(
-  process.cwd(),
-  "..",
-  "youtube-shorts-channel"
-);
+function resolveDefaultChannelRoot(): string {
+  const direct = path.resolve(process.cwd(), "..", "youtube-shorts-channel");
+  if (existsSync(direct)) return direct;
+  const sibling = path.resolve(process.cwd(), "..", "science-knowledge", "youtube-shorts-channel");
+  if (existsSync(sibling)) return sibling;
+  return direct;
+}
+
+export const DEFAULT_CHANNEL_ROOT = resolveDefaultChannelRoot();
 
 export const DEFAULT_OUTLIERS_ROOT =
   process.env.POW_OUTLIERS_DIR ||
   path.join(DEFAULT_CHANNEL_ROOT, "research", "outliers");
 
-export const DEFAULT_POW_PYTHON =
-  process.env.POW_STUDIO_PYTHON ||
-  path.join(DEFAULT_CHANNEL_ROOT, ".venv", "bin", "python");
+function resolveDefaultPowPython(): string {
+  if (process.env.POW_STUDIO_PYTHON) return process.env.POW_STUDIO_PYTHON;
+  const winVenv = path.join(DEFAULT_CHANNEL_ROOT, ".venv", "Scripts", "python.exe");
+  if (existsSync(winVenv)) return winVenv;
+  return path.join(DEFAULT_CHANNEL_ROOT, ".venv", "bin", "python");
+}
+
+export const DEFAULT_POW_PYTHON = resolveDefaultPowPython();
 
 export type OutlierAnalysisMode = "download" | "transcript_only";
 

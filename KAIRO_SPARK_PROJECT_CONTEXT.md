@@ -162,3 +162,17 @@ Benchmark: `@RicksClips3000` (Shorts hoạt hình 3D toon). Chi tiết phân tí
   File cue: mỗi dòng `file|giây_bắt_đầu|gain_dB|độ_dài_tối_đa` (đường dẫn tương đối `public/kairo-stickman/sfx`). Đổi âm thanh chỉ cần sửa cue rồi encode lại, không cần render lại hình.
 - **SFX meme:** 18 file Mixkit trong `sfx/mixkit/` (giấy phép Mixkit: dùng thương mại, không cần ghi nguồn, không phân phối lẻ) — trạng thái `MACHINE_CHECKED_PENDING_EAR_AUDITION`, phải nghe duyệt trước khi dùng cho tập thật. `56_vine_boom.mp3`, `yeah-boy.mp3` chưa rõ nguồn bản quyền → thay bằng Mixkit nếu kiếm tiền.
 - **Trạng thái (01/12/2026):** bản mới nhất là v6 `episodes/test-gau-kairo-3d/v6/gau_kairo_story_v6_16x9.mp4` (52.5 giây, trang render `story_v6.html`; kịch bản 152 từ kết bằng "…including Tony.", Tony có giọng riêng, đạo cụ gắn vào khớp tay, nhạc 3 tâm trạng có cú tắt nhạc, foley tự tổng hợp, làm theo quy ước v2.0). Người dùng chưa duyệt. Chi tiết trong file handoff.
+
+---
+
+## 9. Nhánh Mới: Hoạt Ảnh 3D Kinh Dị Dài `3–5 Phút` — Phong Cách `RicksClips3000` (02/12/2026)
+
+> **Agent trên máy Mac tiếp tục render tập kinh dị đầu tiên: đọc [docs/KAIRO_3D_HORROR_HANDOFF.md](docs/KAIRO_3D_HORROR_HANDOFF.md) trước tiên**, sau đó đọc `episodes/horror-01-house-sitting-rules/PRODUCTION_SPEC.md`, `episodes/horror-01-house-sitting-rules/script_en_final.txt` và `.agents/rules/horror-storytelling-editor.md`.
+
+- **Định hướng:** Dùng lõi `three.js` sẵn có (`public/kairo-stickman/3d/kairo3d.js`, `characters.js`, `acting.js` — nhân vật người đầu tròn trắng phong cách `@RicksClips3000`, **bỏ giấy nhớ vàng**) làm truyện kinh dị dài **`3–5 phút`** (US English, *Rules Horror / True Scary Stories*, 0% gore, an toàn kiếm tiền).
+- **Tập 1 đã khóa kịch bản 100% (`episodes/horror-01-house-sitting-rules/`):** *"I Was Paid $2,500 to House-Sit for 3 Nights — With 4 Rules"* — đã qua đầy đủ 10 chuẩn biên tập (`horror-storytelling-editor.md`), Continuity Audit 6 chiều và tối ưu giọng kể American English tự nhiên.
+- **Tài liệu đi kèm:**
+  - Handoff chi tiết & lệnh/prompt chạy trên Mac: [docs/KAIRO_3D_HORROR_HANDOFF.md](docs/KAIRO_3D_HORROR_HANDOFF.md)
+  - Luật biên tập kinh dị 10 mục: [.agents/rules/horror-storytelling-editor.md](.agents/rules/horror-storytelling-editor.md)
+  - Nghiên cứu thị trường kênh 3D dài & kinh dị hoạt hình (`01/12/2026`): [docs/LONGFORM_3D_YOUTUBE_RESEARCH.md](docs/LONGFORM_3D_YOUTUBE_RESEARCH.md)
+  - Kịch bản & spec Tập 1: `episodes/horror-01-house-sitting-rules/{script_en_final.txt, script_vi_parallel.md, PRODUCTION_SPEC.md}`.

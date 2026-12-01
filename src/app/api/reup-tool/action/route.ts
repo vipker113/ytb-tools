@@ -196,8 +196,12 @@ export async function POST(request: Request) {
         }
       }
 
-      if (body.revealInFinder && process.platform === "darwin") {
-        execFile("open", [targetDir], () => {});
+      if (body.revealInFinder) {
+        if (process.platform === "darwin") {
+          execFile("open", [targetDir], () => {});
+        } else if (process.platform === "win32") {
+          execFile("explorer.exe", [targetDir], () => {});
+        }
       }
 
       return Response.json({

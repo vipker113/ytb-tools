@@ -11,25 +11,33 @@ const AUDIO_EXTS = new Set([".mp3", ".m4a", ".wav", ".aac", ".ogg", ".flac"]);
 export function expandHomePath(rawPath: string): string {
   const trimmed = rawPath.trim().replace(/^["']|["']$/g, "");
   if (trimmed === "~") return os.homedir();
-  if (trimmed.startsWith("~/")) {
+  if (trimmed.startsWith("~/") || trimmed.startsWith("~\\")) {
     return path.join(os.homedir(), trimmed.slice(2));
   }
   return path.resolve(trimmed);
 }
 
 export function resolvePythonBin(): string {
+  const envPy = process.env.REUP_STUDIO_PYTHON || process.env.POW_STUDIO_PYTHON;
+  if (envPy && fs.existsSync(/*turbopackIgnore: true*/ envPy)) {
+    return envPy;
+  }
   const candidates = [
-    path.resolve(process.cwd(), "../youtube-shorts-channel/.venv/bin/python"),
+    path.resolve(process.cwd(), ".venv/Scripts/python.exe"),
     path.resolve(process.cwd(), ".venv/bin/python"),
+    path.resolve(process.cwd(), "../youtube-shorts-channel/.venv/Scripts/python.exe"),
+    path.resolve(process.cwd(), "../youtube-shorts-channel/.venv/bin/python"),
+    path.resolve(process.cwd(), "../science-knowledge/youtube-shorts-channel/.venv/Scripts/python.exe"),
+    path.resolve(process.cwd(), "../science-knowledge/youtube-shorts-channel/.venv/bin/python"),
+    path.join(os.homedir(), ".local/bin/python.exe"),
     "/opt/homebrew/bin/python3",
-    "python3",
   ];
   for (const c of candidates) {
-    if (c === "python3" || fs.existsSync(/*turbopackIgnore: true*/ c)) {
+    if (fs.existsSync(/*turbopackIgnore: true*/ c)) {
       return c;
     }
   }
-  return "python3";
+  return process.platform === "win32" ? "python" : "python3";
 }
 
 export function resolveAnalyzerScript(): string {
@@ -65,6 +73,8 @@ export function runVideoRemaster(args: string[]): Promise<Record<string, unknown
       env: {
         ...process.env,
         OPENCV_LOG_LEVEL: "OFF",
+        PYTHONUTF8: "1",
+        PYTHONIOENCODING: "utf-8",
       },
     });
 
@@ -118,6 +128,8 @@ export async function runBeautyAnalyzer(args: string[]): Promise<Record<string, 
       env: {
         ...process.env,
         OPENCV_LOG_LEVEL: "OFF",
+        PYTHONUTF8: "1",
+        PYTHONIOENCODING: "utf-8",
       },
     });
 

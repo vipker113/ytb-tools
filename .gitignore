@@ -56,6 +56,7 @@ mcp-servers/
 # Kairo Spark heavy derived media & render caches (keep scripts, .md, .srt, .json, *_final.jpg, ref voice)
 episodes/**/*.mp4
 episodes/**/*.mov
+public/stickman-avatar-master/*.mp4
 episodes/**/*.mp3
 episodes/**/*.wav
 !episodes/pilot-01-why-5-days/audio/ref_kairo_voice_12s.wav
