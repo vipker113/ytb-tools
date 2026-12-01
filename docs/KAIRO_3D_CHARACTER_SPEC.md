@@ -182,3 +182,17 @@ Nguồn: *Why They Put Tires on a Train* (18M, 73s) và *Money Glitch in Pudding
   - **Âm nền giao thông và tiếng đám đông chạy suốt các cảnh ngoài phố**, tắt khi sang hình giải thích.
   - Thêm foley: rót, đá lách cách, vút chuyển cảnh, boing khi gõ đầu, xì hơi, lấp lánh, bước chân, máy tính tiền.
   - `encode_story_3d.sh` có thêm tùy chọn `|loop` cho âm nền.
+
+## 9. Bản v5 và v6 (01/12/2026)
+
+- **v5** (`story_v5.html`, `episodes/test-gau-kairo-3d/v5/`):
+  - Nhạc và foley tự tổng hợp theo từng cảnh, dữ liệu `icecream_v5.json`.
+  - Soi cận 1:1 phát hiện lỗi: đạo cụ bay lơ lửng, vòng nước xuyên vỏ xô, xô đâm nhiệt kế, chữ `--20`, bánh xe và kem chảy che biển, xô súp vẫn còn đá cứng.
+  - Từ các lỗi này viết ra `docs/KAIRO_3D_PRODUCTION_STANDARD.md` v2.0 và luật cứng `.agents/rules/kairo-3d-production.md`.
+- **v6** (`story_v6.html`, `episodes/test-gau-kairo-3d/v6/`, 52.5 giây) là bản mới nhất:
+  - Kịch bản 152 từ, kết bằng "…including Tony.". Tony có giọng riêng; các khoảng nghỉ hài được đặt chính xác.
+  - Đạo cụ gắn vào khớp tay; không xuyên hình; nhiệt kế sạch; xô của Tony tan thành súp hồng.
+  - Nhạc 3 tâm trạng, có cú tắt nhạc ở đoạn súp; foley tự tổng hợp.
+  - Mốc nhịp truyện được lưu trong `events` của `icecream_v6.json`.
+  - Có kiểm duyệt tự động bằng `scripts/audit_3d_scene.mjs`.
+  - Chi tiết và lệnh chạy ở `docs/KAIRO_3D_HANDOFF.md`.
