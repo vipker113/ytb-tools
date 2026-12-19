@@ -359,34 +359,6 @@ export interface CrossSubPartner {
   updatedAt: string;
 }
 
-export interface DiscoveredNichePeer {
-  channelId: string;
-  handle: string;
-  title: string;
-  description: string;
-  thumbnailUrl: string;
-  country?: string;
-  subscribers: number;
-  videoCount: number;
-  totalViews: number;
-  sampleVideoId: string;
-  sampleVideoTitle: string;
-  sampleVideoThumb: string;
-  nicheMatchScore: number;
-  nicheSafetyTier: NicheSafetyTier;
-  nicheReasonVi: string;
-  alreadySaved: boolean;
-}
-
-export interface RecentPublicSubscriberItem {
-  channelId: string;
-  title: string;
-  description: string;
-  thumbnailUrl: string;
-  subscribedAt: string;
-  alreadyInCrm: boolean;
-}
-
 export interface StoreData {
   activeChannelId: string;
   myChannels: TrackedChannel[];

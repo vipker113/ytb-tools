@@ -23,12 +23,12 @@ export function resolvePythonBin(): string {
     return envPy;
   }
   const candidates = [
-    path.resolve(process.cwd(), ".venv/Scripts/python.exe"),
-    path.resolve(process.cwd(), ".venv/bin/python"),
-    path.resolve(process.cwd(), "../youtube-shorts-channel/.venv/Scripts/python.exe"),
-    path.resolve(process.cwd(), "../youtube-shorts-channel/.venv/bin/python"),
-    path.resolve(process.cwd(), "../science-knowledge/youtube-shorts-channel/.venv/Scripts/python.exe"),
-    path.resolve(process.cwd(), "../science-knowledge/youtube-shorts-channel/.venv/bin/python"),
+    path.resolve(/*turbopackIgnore: true*/ process.cwd(), ".venv/Scripts/python.exe"),
+    path.resolve(/*turbopackIgnore: true*/ process.cwd(), ".venv/bin/python"),
+    path.resolve(/*turbopackIgnore: true*/ process.cwd(), "../youtube-shorts-channel/.venv/Scripts/python.exe"),
+    path.resolve(/*turbopackIgnore: true*/ process.cwd(), "../youtube-shorts-channel/.venv/bin/python"),
+    path.resolve(/*turbopackIgnore: true*/ process.cwd(), "../science-knowledge/youtube-shorts-channel/.venv/Scripts/python.exe"),
+    path.resolve(/*turbopackIgnore: true*/ process.cwd(), "../science-knowledge/youtube-shorts-channel/.venv/bin/python"),
     path.join(os.homedir(), ".local/bin/python.exe"),
     "/opt/homebrew/bin/python3",
   ];

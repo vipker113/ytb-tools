@@ -31,8 +31,6 @@ export interface KiLiveStats {
 
 export type KiTitleMilestone = 0 | 25 | 50 | 75 | 100;
 
-export const KI_MILESTONE_CHECKPOINTS: KiTitleMilestone[] = [25, 50, 75, 100];
-
 export function computeReachedKiMilestone(
   ki: number,
   targetKi: number
